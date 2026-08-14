@@ -32,17 +32,17 @@ export function SiteHeader() {
     <header
       className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-300 ${
         scrolled
-          ? "border-border bg-background/90 shadow-sm backdrop-blur-md"
-          : "border-transparent bg-background/70 backdrop-blur-sm"
+          ? "border-border bg-background shadow-md dark:border-white/10 dark:bg-brand-navy"
+          : "border-transparent bg-background/95 backdrop-blur-md dark:bg-brand-navy/95"
       }`}
     >
-      <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-24 max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <Link to="/" className="flex flex-shrink-0 items-center" aria-label="Voomnet Technology - Accueil">
           <img
             alt="Voomnet Technology"
-            width={220}
-            height={72}
-            className="h-10 w-auto sm:h-11"
+            width={260}
+            height={84}
+            className="h-13 w-auto sm:h-15 dark:brightness-0 dark:invert"
             src="/images/logo-voomnet-technology.png"
           />
         </Link>
@@ -51,8 +51,10 @@ export function SiteHeader() {
             <Link
               key={item.href}
               to={item.href}
-              className={`rounded-md px-3 py-2 text-sm font-medium transition-colors ${
-                pathname === item.href ? "text-primary" : "text-muted-foreground hover:text-primary"
+              className={`rounded-md px-3 py-2 text-base font-medium transition-colors ${
+                pathname === item.href
+                  ? "text-primary dark:text-primary"
+                  : "text-muted-foreground hover:text-primary dark:text-secondary-foreground/80 dark:hover:text-primary"
               }`}
             >
               {item.label}
@@ -62,14 +64,14 @@ export function SiteHeader() {
         <div className="hidden items-center gap-4 lg:flex">
           <a
             href="tel:+2250501690202"
-            className="hidden items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary xl:flex"
+            className="hidden items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary dark:text-secondary-foreground dark:hover:text-primary xl:flex"
           >
             <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
             +225 05 01 69 02 02
           </a>
           <Link
             to="/contact"
-            className="rounded-lg bg-secondary px-5 py-2.5 text-sm font-semibold text-secondary-foreground shadow-md transition-colors hover:bg-primary hover:text-primary-foreground"
+            className="rounded-lg bg-secondary px-5 py-2.5 text-sm font-semibold text-secondary-foreground shadow-md transition-colors hover:bg-primary hover:text-primary-foreground dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/85"
           >
             Demander un devis
           </Link>
@@ -79,23 +81,25 @@ export function SiteHeader() {
           aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
           aria-expanded={open}
           onClick={() => setOpen((value) => !value)}
-          className="inline-flex items-center justify-center rounded-md p-2 text-foreground lg:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 text-foreground dark:text-secondary-foreground lg:hidden"
         >
-          {open ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
+          {open ? <X className="h-7 w-7" aria-hidden="true" /> : <Menu className="h-7 w-7" aria-hidden="true" />}
         </button>
       </div>
       <div
-        className={`fixed inset-0 top-18 z-40 bg-background/95 backdrop-blur-md transition-opacity lg:hidden ${
+        className={`fixed inset-0 top-24 z-40 bg-background/30 backdrop-blur-xl transition-opacity dark:bg-brand-navy/30 lg:hidden ${
           open ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
       >
-        <nav className="flex h-[calc(100vh-4.5rem)] flex-col gap-1 overflow-y-auto px-4 py-6">
+        <nav className="flex h-[calc(100vh-6rem)] flex-col gap-1 overflow-y-auto px-4 py-6">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
               to={item.href}
               className={`rounded-lg px-4 py-3 text-base font-medium transition-colors ${
-                pathname === item.href ? "bg-primary/10 text-primary" : "text-foreground hover:bg-muted"
+                pathname === item.href
+                  ? "bg-primary/15 text-primary"
+                  : "text-foreground hover:bg-muted/60 dark:text-secondary-foreground dark:hover:bg-white/10"
               }`}
             >
               {item.label}
@@ -103,7 +107,7 @@ export function SiteHeader() {
           ))}
           <a
             href="tel:+2250501690202"
-            className="mt-4 flex items-center gap-2 rounded-lg border border-border px-4 py-3 text-sm font-semibold text-foreground"
+            className="mt-4 flex items-center gap-2 rounded-lg border border-border px-4 py-3 text-sm font-semibold text-foreground dark:text-secondary-foreground"
           >
             <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
             +225 05 01 69 02 02
