@@ -12,14 +12,6 @@ export function WhatsAppButton() {
   return (
     <>
       <a
-        href={PHONE_TEL}
-        aria-label="Appeler Voomnet Technology"
-        className="fixed bottom-5 left-5 z-50 flex items-center gap-2 rounded-full bg-primary px-4 py-3 font-semibold text-primary-foreground shadow-xl transition-transform hover:-translate-y-0.5 hover:shadow-2xl sm:bottom-7 sm:left-7"
-      >
-        <PhoneCall className="h-6 w-6" aria-hidden="true" />
-        <span className="hidden text-sm sm:inline">{PHONE_DISPLAY}</span>
-      </a>
-      <a
         href={`https://wa.me/${WHATSAPP_NUMBER}`}
         target="_blank"
         rel="noopener noreferrer"
@@ -29,6 +21,14 @@ export function WhatsAppButton() {
         <MessageCircle className="h-6 w-6" aria-hidden="true" />
         <span className="text-sm sm:hidden">Contactez-nous</span>
         <span className="hidden text-sm sm:inline">WhatsApp</span>
+      </a>
+      <a
+        href={PHONE_TEL}
+        aria-label="Appeler Voomnet Technology"
+        className="fixed bottom-5 left-5 z-[60] flex items-center gap-2 rounded-full bg-primary px-3 py-3 font-semibold text-primary-foreground shadow-xl transition-transform hover:-translate-y-0.5 hover:shadow-2xl sm:bottom-7 sm:left-7 sm:px-4"
+      >
+        <PhoneCall className="h-6 w-6" aria-hidden="true" />
+        <span className="text-xs sm:text-sm">{PHONE_DISPLAY}</span>
       </a>
     </>
   );
