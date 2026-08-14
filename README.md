@@ -156,7 +156,7 @@ Le fichier `src/routes/__root.tsx` définit le shell commun à toutes les pages 
   - Nom/prénom, société, email, téléphone.
   - Service souhaité et taille du parc IT.
   - Message détaillé.
-- Envoi via **FormSubmit** en AJAX.
+- Envoi via **Web3Forms** en AJAX.
 - Messages de succès/erreur stylisés.
 
 ---
@@ -210,15 +210,18 @@ La racine `__root.tsx` fournit les métadonnées globales et les liens vers les 
 
 ## Formulaire de contact
 
-Le formulaire de la page `/contact` est configuré avec **FormSubmit** :
+Le formulaire de la page `/contact` est configuré avec **Web3Forms** :
 
-- **Endpoint** : `https://formsubmit.co/ajax/contact@voomnettechnology.ci`
-- **Destinataire** : `contact@voomnettechnology.ci`
+- **Endpoint** : `https://api.web3forms.com/submit`
+- **Destinataire** : l'adresse email associée au formulaire Web3Forms (`contact@voomnettechnology.ci`)
+- **Clé d'accès** : `access_key` (constante `WEB3FORMS_ACCESS_KEY` dans `src/routes/contact.tsx`) — clé publique, sans risque côté client
 - **Champs cachés** :
-  - `_captcha` : `false`
-  - `_template` : `table`
-  - `_subject` : `Nouvelle demande de devis - voomnettechnology.ci`
-  - `_replyto` : dynamique, lié à l'email saisi par le visiteur
+  - `access_key` : identifiant du formulaire Web3Forms
+  - `subject` : `Nouvelle demande de devis - voomnettechnology.ci`
+  - `from_name` : `Site Voomnet Technology`
+  - `replyto` : dynamique, lié à l'email saisi par le visiteur
+  - `botcheck` : champ honeypot masqué (anti-spam)
+- **Réponse** : la requête renvoie un JSON ; le succès est validé sur `success === true`
 - **Soumission** : `fetch` en AJAX pour éviter le rechargement de la page.
 - **États du bouton** :
   - Texte par défaut : *Envoyer la demande de devis*
@@ -362,4 +365,4 @@ Le site est alors accessible sur `http://localhost:8080` (port géré par la con
 - Les images et le favicon se trouvent dans `public/`.
 - Pour modifier les textes des pages dynamiques, éditer les fichiers correspondants dans `src/data/`.
 - Le numéro de téléphone et le contact WhatsApp sont centralisés dans `src/components/WhatsAppButton.tsx`.
-- Le formulaire de contact est relié au service FormSubmit ; tout changement d'email destinataire doit être reflété dans `src/routes/contact.tsx` (`FORM_RECIPIENT`).
+- Le formulaire de contact est relié au service Web3Forms ; le changement d'email destinataire se fait dans le tableau de bord Web3Forms, et un nouveau formulaire implique de mettre à jour `WEB3FORMS_ACCESS_KEY` dans `src/routes/contact.tsx`.
