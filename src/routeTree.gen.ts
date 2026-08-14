@@ -10,33 +10,115 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AProposRouteImport } from './routes/a-propos'
+import { Route as BoutiquesRouteImport } from './routes/boutiques'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as FormationRouteImport } from './routes/formation'
+import { Route as InfogeranceRouteImport } from './routes/infogerance'
+import { Route as WebSeoRouteImport } from './routes/web-seo'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AProposRoute = AProposRouteImport.update({
+  id: '/a-propos',
+  path: '/a-propos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BoutiquesRoute = BoutiquesRouteImport.update({
+  id: '/boutiques',
+  path: '/boutiques',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationRoute = FormationRouteImport.update({
+  id: '/formation',
+  path: '/formation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const InfogeranceRoute = InfogeranceRouteImport.update({
+  id: '/infogerance',
+  path: '/infogerance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebSeoRoute = WebSeoRouteImport.update({
+  id: '/web-seo',
+  path: '/web-seo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/boutiques': typeof BoutiquesRoute
+  '/contact': typeof ContactRoute
+  '/formation': typeof FormationRoute
+  '/infogerance': typeof InfogeranceRoute
+  '/web-seo': typeof WebSeoRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/boutiques': typeof BoutiquesRoute
+  '/contact': typeof ContactRoute
+  '/formation': typeof FormationRoute
+  '/infogerance': typeof InfogeranceRoute
+  '/web-seo': typeof WebSeoRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/a-propos': typeof AProposRoute
+  '/boutiques': typeof BoutiquesRoute
+  '/contact': typeof ContactRoute
+  '/formation': typeof FormationRoute
+  '/infogerance': typeof InfogeranceRoute
+  '/web-seo': typeof WebSeoRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/a-propos'
+    | '/boutiques'
+    | '/contact'
+    | '/formation'
+    | '/infogerance'
+    | '/web-seo'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/a-propos'
+    | '/boutiques'
+    | '/contact'
+    | '/formation'
+    | '/infogerance'
+    | '/web-seo'
+  id:
+    | '__root__'
+    | '/'
+    | '/a-propos'
+    | '/boutiques'
+    | '/contact'
+    | '/formation'
+    | '/infogerance'
+    | '/web-seo'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AProposRoute: typeof AProposRoute
+  BoutiquesRoute: typeof BoutiquesRoute
+  ContactRoute: typeof ContactRoute
+  FormationRoute: typeof FormationRoute
+  InfogeranceRoute: typeof InfogeranceRoute
+  WebSeoRoute: typeof WebSeoRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +130,59 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/a-propos': {
+      id: '/a-propos'
+      path: '/a-propos'
+      fullPath: '/a-propos'
+      preLoaderRoute: typeof AProposRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/boutiques': {
+      id: '/boutiques'
+      path: '/boutiques'
+      fullPath: '/boutiques'
+      preLoaderRoute: typeof BoutiquesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/formation': {
+      id: '/formation'
+      path: '/formation'
+      fullPath: '/formation'
+      preLoaderRoute: typeof FormationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/infogerance': {
+      id: '/infogerance'
+      path: '/infogerance'
+      fullPath: '/infogerance'
+      preLoaderRoute: typeof InfogeranceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/web-seo': {
+      id: '/web-seo'
+      path: '/web-seo'
+      fullPath: '/web-seo'
+      preLoaderRoute: typeof WebSeoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AProposRoute: AProposRoute,
+  BoutiquesRoute: BoutiquesRoute,
+  ContactRoute: ContactRoute,
+  FormationRoute: FormationRoute,
+  InfogeranceRoute: InfogeranceRoute,
+  WebSeoRoute: WebSeoRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
