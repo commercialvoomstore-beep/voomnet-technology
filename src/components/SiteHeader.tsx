@@ -81,8 +81,7 @@ export function SiteHeader() {
           onClick={() => setOpen((value) => !value)}
           className="inline-flex items-center justify-center rounded-md p-2 text-foreground lg:hidden"
         >
-          {open ? <Menu className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
-          <X className="hidden" aria-hidden="true" />
+          {open ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
         </button>
       </div>
       <div
