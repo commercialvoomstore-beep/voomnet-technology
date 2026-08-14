@@ -16,6 +16,10 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FormationRouteImport } from './routes/formation'
 import { Route as InfogeranceRouteImport } from './routes/infogerance'
 import { Route as WebSeoRouteImport } from './routes/web-seo'
+import { Route as InfogeranceDomaineRouteImport } from './routes/Infogerance.$domaine'
+import { Route as WebSEOServiceRouteImport } from './routes/Web-SEO.$service'
+import { Route as FormationPoleIndexRouteImport } from './routes/Formation.$pole.index'
+import { Route as FormationPoleModuleRouteImport } from './routes/Formation.$pole.$module'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -52,6 +56,26 @@ const WebSeoRoute = WebSeoRouteImport.update({
   path: '/web-seo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InfogeranceDomaineRoute = InfogeranceDomaineRouteImport.update({
+  id: '/Infogerance/$domaine',
+  path: '/Infogerance/$domaine',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WebSEOServiceRoute = WebSEOServiceRouteImport.update({
+  id: '/Web-SEO/$service',
+  path: '/Web-SEO/$service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationPoleIndexRoute = FormationPoleIndexRouteImport.update({
+  id: '/Formation/$pole/',
+  path: '/Formation/$pole/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FormationPoleModuleRoute = FormationPoleModuleRouteImport.update({
+  id: '/Formation/$pole/$module',
+  path: '/Formation/$pole/$module',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -61,6 +85,10 @@ export interface FileRoutesByFullPath {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/web-seo': typeof WebSeoRoute
+  '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
+  '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/Formation/$pole/$module': typeof FormationPoleModuleRoute
+  '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -70,6 +98,10 @@ export interface FileRoutesByTo {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/web-seo': typeof WebSeoRoute
+  '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
+  '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/Formation/$pole/$module': typeof FormationPoleModuleRoute
+  '/Formation/$pole': typeof FormationPoleIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -80,6 +112,10 @@ export interface FileRoutesById {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/web-seo': typeof WebSeoRoute
+  '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
+  '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/Formation/$pole/$module': typeof FormationPoleModuleRoute
+  '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -91,6 +127,10 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/web-seo'
+    | '/Infogerance/$domaine'
+    | '/Web-SEO/$service'
+    | '/Formation/$pole/$module'
+    | '/Formation/$pole/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -100,6 +140,10 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/web-seo'
+    | '/Infogerance/$domaine'
+    | '/Web-SEO/$service'
+    | '/Formation/$pole/$module'
+    | '/Formation/$pole'
   id:
     | '__root__'
     | '/'
@@ -109,6 +153,10 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/web-seo'
+    | '/Infogerance/$domaine'
+    | '/Web-SEO/$service'
+    | '/Formation/$pole/$module'
+    | '/Formation/$pole/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -119,6 +167,10 @@ export interface RootRouteChildren {
   FormationRoute: typeof FormationRoute
   InfogeranceRoute: typeof InfogeranceRoute
   WebSeoRoute: typeof WebSeoRoute
+  InfogeranceDomaineRoute: typeof InfogeranceDomaineRoute
+  WebSEOServiceRoute: typeof WebSEOServiceRoute
+  FormationPoleModuleRoute: typeof FormationPoleModuleRoute
+  FormationPoleIndexRoute: typeof FormationPoleIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -172,6 +224,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebSeoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/Infogerance/$domaine': {
+      id: '/Infogerance/$domaine'
+      path: '/Infogerance/$domaine'
+      fullPath: '/Infogerance/$domaine'
+      preLoaderRoute: typeof InfogeranceDomaineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/Web-SEO/$service': {
+      id: '/Web-SEO/$service'
+      path: '/Web-SEO/$service'
+      fullPath: '/Web-SEO/$service'
+      preLoaderRoute: typeof WebSEOServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/Formation/$pole/': {
+      id: '/Formation/$pole/'
+      path: '/Formation/$pole'
+      fullPath: '/Formation/$pole/'
+      preLoaderRoute: typeof FormationPoleIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/Formation/$pole/$module': {
+      id: '/Formation/$pole/$module'
+      path: '/Formation/$pole/$module'
+      fullPath: '/Formation/$pole/$module'
+      preLoaderRoute: typeof FormationPoleModuleRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -183,6 +263,10 @@ const rootRouteChildren: RootRouteChildren = {
   FormationRoute: FormationRoute,
   InfogeranceRoute: InfogeranceRoute,
   WebSeoRoute: WebSeoRoute,
+  InfogeranceDomaineRoute: InfogeranceDomaineRoute,
+  WebSEOServiceRoute: WebSEOServiceRoute,
+  FormationPoleModuleRoute: FormationPoleModuleRoute,
+  FormationPoleIndexRoute: FormationPoleIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
