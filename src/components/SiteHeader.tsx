@@ -87,7 +87,7 @@ export function SiteHeader() {
         </button>
       </div>
       <div
-        className={`fixed inset-0 top-24 z-40 bg-background/80 backdrop-blur-2xl transition-opacity dark:bg-brand-navy/80 lg:hidden ${
+        className={`fixed bottom-0 left-0 right-0 top-24 z-40 bg-background/80 backdrop-blur-2xl transition-opacity dark:bg-brand-navy/80 lg:hidden ${
           open ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
       >
