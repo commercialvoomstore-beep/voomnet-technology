@@ -206,6 +206,19 @@ Chaque route définit son propre bloc `head()` avec :
 
 La racine `__root.tsx` fournit les métadonnées globales et les liens vers les polices Google et le favicon.
 
+### Sitemap
+
+Un sitemap dynamique est généré à l'URL `/sitemap.xml` via la route serveur `src/routes/sitemap[.]xml.ts`. Il liste l'ensemble des pages publiques et indexables du site :
+
+- 7 pages statiques (`/`, `/a-propos`, `/boutiques`, `/contact`, `/formation`, `/infogerance`, `/web-seo`).
+- 9 pages de domaines IT (`/Infogerance/$domaine`).
+- 5 pages de services d'acquisition (`/Web-SEO/$service`).
+- 2 pages de pôles de formation (`/Formation/$pole`) et 12 pages de modules (`/Formation/$pole/$module`).
+
+Soit **35 URLs** au total, avec des priorités et des fréquences de mise à jour adaptées à chaque type de contenu.
+
+Le fichier `public/robots.txt` déclare ce sitemap à Google et aux autres moteurs de recherche via la directive `Sitemap: https://voomnettechnology.ci/sitemap.xml`. Vous pouvez soumettre cette URL directement dans Google Search Console.
+
 ---
 
 ## Formulaire de contact
