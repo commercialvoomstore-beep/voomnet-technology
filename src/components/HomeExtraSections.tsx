@@ -188,11 +188,11 @@ export function HomeExtraSections() {
                   Voir les domaines d&#x27;intervention
                 </Link>
                 <a
-                  href="tel:+2250501690202"
+                  href="tel:+2250501667171"
                   className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/20 bg-white/5 px-7 py-3.5 font-semibold text-secondary-foreground transition-colors hover:bg-white/10"
                 >
                   <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
-                  +225 05 01 69 02 02
+                  +225 05 01 66 71 71
                 </a>
               </div>
             </div>
