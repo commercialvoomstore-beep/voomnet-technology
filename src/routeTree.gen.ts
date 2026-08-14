@@ -18,6 +18,7 @@ import { Route as InfogeranceRouteImport } from './routes/infogerance'
 import { Route as WebSeoRouteImport } from './routes/web-seo'
 import { Route as InfogeranceDomaineRouteImport } from './routes/Infogerance.$domaine'
 import { Route as WebSEOServiceRouteImport } from './routes/Web-SEO.$service'
+import { Route as FormationPoleIndexRouteImport } from './routes/Formation.$pole.index'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -64,6 +65,11 @@ const WebSEOServiceRoute = WebSEOServiceRouteImport.update({
   path: '/Web-SEO/$service',
   getParentRoute: () => rootRouteImport,
 } as any)
+const FormationPoleIndexRoute = FormationPoleIndexRouteImport.update({
+  id: '/Formation/$pole/',
+  path: '/Formation/$pole/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -75,6 +81,7 @@ export interface FileRoutesByFullPath {
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -86,6 +93,7 @@ export interface FileRoutesByTo {
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/Formation/$pole': typeof FormationPoleIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -98,6 +106,7 @@ export interface FileRoutesById {
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -111,6 +120,7 @@ export interface FileRouteTypes {
     | '/web-seo'
     | '/Infogerance/$domaine'
     | '/Web-SEO/$service'
+    | '/Formation/$pole/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -122,6 +132,7 @@ export interface FileRouteTypes {
     | '/web-seo'
     | '/Infogerance/$domaine'
     | '/Web-SEO/$service'
+    | '/Formation/$pole'
   id:
     | '__root__'
     | '/'
@@ -133,6 +144,7 @@ export interface FileRouteTypes {
     | '/web-seo'
     | '/Infogerance/$domaine'
     | '/Web-SEO/$service'
+    | '/Formation/$pole/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -145,6 +157,7 @@ export interface RootRouteChildren {
   WebSeoRoute: typeof WebSeoRoute
   InfogeranceDomaineRoute: typeof InfogeranceDomaineRoute
   WebSEOServiceRoute: typeof WebSEOServiceRoute
+  FormationPoleIndexRoute: typeof FormationPoleIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -212,6 +225,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebSEOServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/Formation/$pole/': {
+      id: '/Formation/$pole/'
+      path: '/Formation/$pole'
+      fullPath: '/Formation/$pole/'
+      preLoaderRoute: typeof FormationPoleIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -225,6 +245,7 @@ const rootRouteChildren: RootRouteChildren = {
   WebSeoRoute: WebSeoRoute,
   InfogeranceDomaineRoute: InfogeranceDomaineRoute,
   WebSEOServiceRoute: WebSEOServiceRoute,
+  FormationPoleIndexRoute: FormationPoleIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
