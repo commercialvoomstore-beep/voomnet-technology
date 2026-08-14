@@ -16,9 +16,9 @@ export const Route = createFileRoute("/Infogerance/$domaine")({
         { property: "og:title", content: title },
         { property: "og:description", content: description },
         { property: "og:type", content: "article" },
-        { property: "og:image", content: "https://voomnettechnology.ci/__l5e/assets-v1/645fe7ca-2bf2-4c8f-90f4-da4c53fb97d6/hero-datacenter.jpg" },
+        { property: "og:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },
         { name: "twitter:card", content: "summary_large_image" },
-        { name: "twitter:image", content: "https://voomnettechnology.ci/__l5e/assets-v1/645fe7ca-2bf2-4c8f-90f4-da4c53fb97d6/hero-datacenter.jpg" },
+        { name: "twitter:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },
       ],
     };
   },
