@@ -25,6 +25,7 @@ export const Route = createFileRoute("/contact")({
 
 function ContactPage() {
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
+  const [email, setEmail] = useState("");
 
   const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
@@ -39,6 +40,7 @@ function ContactPage() {
       if (!response.ok) throw new Error(`FormSubmit error ${response.status}`);
       setStatus("success");
       form.reset();
+      setEmail("");
     } catch {
       setStatus("error");
     }
