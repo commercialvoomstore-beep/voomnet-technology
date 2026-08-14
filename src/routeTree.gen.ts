@@ -16,6 +16,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as FormationRouteImport } from './routes/formation'
 import { Route as InfogeranceRouteImport } from './routes/infogerance'
 import { Route as WebSeoRouteImport } from './routes/web-seo'
+import { Route as InfogeranceDomaineRouteImport } from './routes/Infogerance.$domaine'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -52,6 +53,11 @@ const WebSeoRoute = WebSeoRouteImport.update({
   path: '/web-seo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InfogeranceDomaineRoute = InfogeranceDomaineRouteImport.update({
+  id: '/Infogerance/$domaine',
+  path: '/Infogerance/$domaine',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -61,6 +67,7 @@ export interface FileRoutesByFullPath {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/web-seo': typeof WebSeoRoute
+  '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -70,6 +77,7 @@ export interface FileRoutesByTo {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/web-seo': typeof WebSeoRoute
+  '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -80,6 +88,7 @@ export interface FileRoutesById {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/web-seo': typeof WebSeoRoute
+  '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -91,6 +100,7 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/web-seo'
+    | '/Infogerance/$domaine'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -100,6 +110,7 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/web-seo'
+    | '/Infogerance/$domaine'
   id:
     | '__root__'
     | '/'
@@ -109,6 +120,7 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/web-seo'
+    | '/Infogerance/$domaine'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -119,6 +131,7 @@ export interface RootRouteChildren {
   FormationRoute: typeof FormationRoute
   InfogeranceRoute: typeof InfogeranceRoute
   WebSeoRoute: typeof WebSeoRoute
+  InfogeranceDomaineRoute: typeof InfogeranceDomaineRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -172,6 +185,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebSeoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/Infogerance/$domaine': {
+      id: '/Infogerance/$domaine'
+      path: '/Infogerance/$domaine'
+      fullPath: '/Infogerance/$domaine'
+      preLoaderRoute: typeof InfogeranceDomaineRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -183,6 +203,7 @@ const rootRouteChildren: RootRouteChildren = {
   FormationRoute: FormationRoute,
   InfogeranceRoute: InfogeranceRoute,
   WebSeoRoute: WebSeoRoute,
+  InfogeranceDomaineRoute: InfogeranceDomaineRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
