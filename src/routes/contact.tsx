@@ -33,12 +33,13 @@ function ContactPage() {
     const form = event.currentTarget;
     setStatus("sending");
     try {
-      const response = await fetch(`${FORM_ENDPOINT}/ajax/${FORM_RECIPIENT}`, {
+      const response = await fetch(FORM_ENDPOINT, {
         method: "POST",
         headers: { Accept: "application/json" },
         body: new FormData(form),
       });
-      if (!response.ok) throw new Error(`FormSubmit error ${response.status}`);
+      const result = (await response.json()) as { success?: boolean };
+      if (!response.ok || !result.success) throw new Error(`Web3Forms error ${response.status}`);
       setStatus("success");
       form.reset();
       setEmail("");
