@@ -71,7 +71,7 @@ export function SiteHeader() {
           </a>
           <Link
             to="/contact"
-            className="rounded-lg bg-secondary px-5 py-2.5 text-sm font-semibold text-secondary-foreground shadow-md transition-colors hover:bg-primary hover:text-primary-foreground dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/85"
+            className="whitespace-nowrap rounded-lg bg-secondary px-5 py-2.5 text-sm font-semibold text-secondary-foreground shadow-md transition-colors hover:bg-primary hover:text-primary-foreground dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/85"
           >
             Demander un devis
           </Link>
