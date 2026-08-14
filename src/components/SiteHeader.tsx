@@ -61,11 +61,11 @@ export function SiteHeader() {
         </nav>
         <div className="hidden items-center gap-4 lg:flex">
           <a
-            href="tel:+2252722522536"
+            href="tel:+2250501690202"
             className="hidden items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary xl:flex"
           >
             <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
-            +225 27 22 52 25 36
+            +225 05 01 69 02 02
           </a>
           <Link
             to="/contact"
@@ -102,11 +102,11 @@ export function SiteHeader() {
             </Link>
           ))}
           <a
-            href="tel:+2252722522536"
+            href="tel:+2250501690202"
             className="mt-4 flex items-center gap-2 rounded-lg border border-border px-4 py-3 text-sm font-semibold text-foreground"
           >
             <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
-            +225 27 22 52 25 36
+            +225 05 01 69 02 02
           </a>
           <Link
             to="/contact"
