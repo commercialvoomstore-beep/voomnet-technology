@@ -3,7 +3,6 @@ import { useState } from "react";
 
 const FORM_ENDPOINT = "https://api.web3forms.com/submit";
 const WEB3FORMS_ACCESS_KEY = "6c1c9ca3-b2cc-4a4f-ae0d-be8402487d46";
-const FORM_RECIPIENT = "contact@voomnettechnology.ci";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
