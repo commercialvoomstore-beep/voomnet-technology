@@ -1847,3 +1847,262 @@ export const BRANDS: Brand[] = [
     "logo": "https://www.voomstore.ci/img/m/47-small_default.jpg"
   }
 ];
+
+/** Les 51 marques et partenaires phares, présents sur l'ensemble des sites de nos partenaires. */
+export const FEATURED_BRANDS: Brand[] = [
+  {
+    "name": "Apple",
+    "href": "https://www.voomstore.ci/brand/69-apple",
+    "logo": "https://www.voomstore.ci/img/m/69-small_default.jpg"
+  },
+  {
+    "name": "SAMSUNG",
+    "href": "https://www.voomstore.ci/brand/174-samsung",
+    "logo": "https://www.voomstore.ci/img/m/174-small_default.jpg"
+  },
+  {
+    "name": "HP",
+    "href": "https://www.voomstore.ci/brand/37-hp",
+    "logo": "https://www.voomstore.ci/img/m/37-small_default.jpg"
+  },
+  {
+    "name": "HPE",
+    "href": "https://www.voomstore.ci/brand/78-hpe",
+    "logo": "https://www.voomstore.ci/img/m/78-small_default.jpg"
+  },
+  {
+    "name": "Dell",
+    "href": "https://www.voomstore.ci/brand/91-dell",
+    "logo": "https://www.voomstore.ci/img/m/91-small_default.jpg"
+  },
+  {
+    "name": "LENOVO",
+    "href": "https://www.voomstore.ci/brand/41-lenovo",
+    "logo": "https://www.voomstore.ci/img/m/41-small_default.jpg"
+  },
+  {
+    "name": "ASUS",
+    "href": "https://www.voomstore.ci/brand/30-asus",
+    "logo": "https://www.voomstore.ci/img/m/30-small_default.jpg"
+  },
+  {
+    "name": "ACER",
+    "href": "https://www.voomstore.ci/brand/32-acer",
+    "logo": "https://www.voomstore.ci/img/m/32-small_default.jpg"
+  },
+  {
+    "name": "MSI",
+    "href": "https://www.voomstore.ci/brand/84-msi",
+    "logo": "https://www.voomstore.ci/img/m/84-small_default.jpg"
+  },
+  {
+    "name": "GIGABYTE",
+    "href": "https://www.voomstore.ci/brand/86-gigabyte",
+    "logo": "https://www.voomstore.ci/img/m/86-small_default.jpg"
+  },
+  {
+    "name": "Intel",
+    "href": "https://www.voomstore.ci/brand/147-intel",
+    "logo": "https://www.voomstore.ci/img/m/147-small_default.jpg"
+  },
+  {
+    "name": "AMD",
+    "href": "https://www.voomstore.ci/brand/308-amd",
+    "logo": "https://www.voomstore.ci/img/m/308-small_default.jpg"
+  },
+  {
+    "name": "MICROSOFT",
+    "href": "https://www.voomstore.ci/brand/87-microsoft",
+    "logo": "https://www.voomstore.ci/img/m/87-small_default.jpg"
+  },
+  {
+    "name": "Google",
+    "href": "https://www.voomstore.ci/brand/94-google",
+    "logo": "https://www.voomstore.ci/img/m/94-small_default.jpg"
+  },
+  {
+    "name": "CISCO",
+    "href": "https://www.voomstore.ci/brand/5-cisco",
+    "logo": "https://www.voomstore.ci/img/m/5-small_default.jpg"
+  },
+  {
+    "name": "HUAWEI",
+    "href": "https://www.voomstore.ci/brand/95-huawei",
+    "logo": "https://www.voomstore.ci/img/m/95-small_default.jpg"
+  },
+  {
+    "name": "Tp-link",
+    "href": "https://www.voomstore.ci/brand/80-tp-link",
+    "logo": "https://www.voomstore.ci/img/m/80-small_default.jpg"
+  },
+  {
+    "name": "D-link",
+    "href": "https://www.voomstore.ci/brand/7-d-link",
+    "logo": "https://www.voomstore.ci/img/m/7-small_default.jpg"
+  },
+  {
+    "name": "NETGEAR",
+    "href": "https://www.voomstore.ci/brand/42-netgear",
+    "logo": "https://www.voomstore.ci/img/m/42-small_default.jpg"
+  },
+  {
+    "name": "Ubiquiti",
+    "href": "https://www.voomstore.ci/brand/46-ubiquiti",
+    "logo": "https://www.voomstore.ci/img/m/46-small_default.jpg"
+  },
+  {
+    "name": "Mikrotik",
+    "href": "https://www.voomstore.ci/brand/274-mikrotik",
+    "logo": "https://www.voomstore.ci/img/m/274-small_default.jpg"
+  },
+  {
+    "name": "Aruba Networks",
+    "href": "https://www.voomstore.ci/brand/129-aruba-networks",
+    "logo": "https://www.voomstore.ci/img/m/129-small_default.jpg"
+  },
+  {
+    "name": "APC",
+    "href": "https://www.magasininformatique.ci/brand/14-apc-schneider-electric",
+    "logo": "https://www.magasininformatique.ci/img/m/14-small_default.jpg"
+  },
+  {
+    "name": "Eaton",
+    "href": "https://www.magasininformatique.ci/brand/81-eaton",
+    "logo": "https://www.magasininformatique.ci/img/m/81-small_default.jpg"
+  },
+  {
+    "name": "Vertiv",
+    "href": "https://www.voomstore.ci/brand/315-vertiv",
+    "logo": "https://www.voomstore.ci/img/m/315-small_default.jpg"
+  },
+  {
+    "name": "Legrand",
+    "href": "https://www.voomstore.ci/brand/266-legrand",
+    "logo": "https://www.voomstore.ci/img/m/266-small_default.jpg"
+  },
+  {
+    "name": "Hikvision",
+    "href": "https://www.voomstore.ci/brand/14-hikvision",
+    "logo": "https://www.voomstore.ci/img/m/14-small_default.jpg"
+  },
+  {
+    "name": "DAHUA Technology",
+    "href": "http://magasininformatique.ci/brand/73-dahua",
+    "logo": "https://www.magasininformatique.ci/img/m/73-small_default.jpg"
+  },
+  {
+    "name": "Axis",
+    "href": "https://www.voomstore.ci/brand/255-axis",
+    "logo": "https://www.voomstore.ci/img/m/255-small_default.jpg"
+  },
+  {
+    "name": "Bosch",
+    "href": "https://www.voomstore.ci/brand/291-bosch",
+    "logo": "https://www.voomstore.ci/img/m/291-small_default.jpg"
+  },
+  {
+    "name": "Honeywell",
+    "href": "https://www.voomstore.ci/brand/223-honeywell",
+    "logo": "https://www.voomstore.ci/img/m/223-small_default.jpg"
+  },
+  {
+    "name": "CANON",
+    "href": "https://www.voomstore.ci/brand/35-canon",
+    "logo": "https://www.voomstore.ci/img/m/35-small_default.jpg"
+  },
+  {
+    "name": "EPSON",
+    "href": "https://www.voomstore.ci/brand/33-epson",
+    "logo": "https://www.voomstore.ci/img/m/33-small_default.jpg"
+  },
+  {
+    "name": "BROTHER",
+    "href": "https://www.voomstore.ci/brand/199-brother",
+    "logo": "https://www.voomstore.ci/img/m/199-small_default.jpg"
+  },
+  {
+    "name": "LEXMARK",
+    "href": "https://www.voomstore.ci/brand/187-lexmark",
+    "logo": "https://www.voomstore.ci/img/m/187-small_default.jpg"
+  },
+  {
+    "name": "RICOH",
+    "href": "https://www.voomstore.ci/brand/113-ricoh",
+    "logo": "https://www.voomstore.ci/img/m/113-small_default.jpg"
+  },
+  {
+    "name": "ZEBRA",
+    "href": "https://www.voomstore.ci/brand/204-zebra",
+    "logo": "https://www.voomstore.ci/img/m/204-small_default.jpg"
+  },
+  {
+    "name": "LOGITECH",
+    "href": "https://www.voomstore.ci/brand/51-logitech",
+    "logo": "https://www.voomstore.ci/img/m/51-small_default.jpg"
+  },
+  {
+    "name": "Kingston",
+    "href": "https://www.voomstore.ci/brand/277-kingston",
+    "logo": "https://www.voomstore.ci/img/m/277-small_default.jpg"
+  },
+  {
+    "name": "Crucial",
+    "href": "https://www.voomstore.ci/brand/275-crucial",
+    "logo": "https://www.voomstore.ci/img/m/275-small_default.jpg"
+  },
+  {
+    "name": "Seagate",
+    "href": "https://www.magasininformatique.ci/brand/47-seagate",
+    "logo": "https://www.magasininformatique.ci/img/m/47-small_default.jpg"
+  },
+  {
+    "name": "Western Digital",
+    "href": "https://www.voomstore.ci/brand/128-western-digital",
+    "logo": "https://www.voomstore.ci/img/m/128-small_default.jpg"
+  },
+  {
+    "name": "SYNOLOGY",
+    "href": "https://www.voomstore.ci/brand/43-synology",
+    "logo": "https://www.voomstore.ci/img/m/43-small_default.jpg"
+  },
+  {
+    "name": "QNAP",
+    "href": "https://www.voomstore.ci/brand/44-qnap",
+    "logo": "https://www.voomstore.ci/img/m/44-small_default.jpg"
+  },
+  {
+    "name": "SONY",
+    "href": "https://www.voomstore.ci/brand/25-sony",
+    "logo": "https://www.voomstore.ci/img/m/25-small_default.jpg"
+  },
+  {
+    "name": "LG",
+    "href": "https://www.voomstore.ci/brand/27-lg",
+    "logo": "https://www.voomstore.ci/img/m/27-small_default.jpg"
+  },
+  {
+    "name": "PHILIPS",
+    "href": "https://www.voomstore.ci/brand/31-philips",
+    "logo": "https://www.voomstore.ci/img/m/31-small_default.jpg"
+  },
+  {
+    "name": "Panasonic",
+    "href": "https://www.voomstore.ci/brand/9-panasonic",
+    "logo": "https://www.voomstore.ci/img/m/9-small_default.jpg"
+  },
+  {
+    "name": "JBL",
+    "href": "https://www.voomstore.ci/brand/306-jbl",
+    "logo": "https://www.voomstore.ci/img/m/306-small_default.jpg"
+  },
+  {
+    "name": "Yealink",
+    "href": "https://www.voomstore.ci/brand/3-yealink",
+    "logo": "https://www.voomstore.ci/img/m/3-small_default.jpg"
+  },
+  {
+    "name": "Starlink",
+    "href": "https://www.starlinkci.ci/",
+    "logo": ""
+  }
+];
