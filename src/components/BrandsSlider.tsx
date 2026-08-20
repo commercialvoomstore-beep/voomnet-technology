@@ -1,4 +1,4 @@
-import { BRANDS } from "@/data/brands";
+import { FEATURED_BRANDS } from "@/data/brands";
 
 const SHOPS = [
   { label: "Magasin Informatique", href: "https://www.magasininformatique.ci/marques" },
@@ -7,6 +7,8 @@ const SHOPS = [
   { label: "Groupes Électrogènes", href: "https://www.groupeselectrogenes.ci/marques" },
   { label: "Licences", href: "https://www.licences.ci/marques" },
   { label: "Onduleurs", href: "https://www.onduleurs.ci/marques" },
+  { label: "Starlink CI", href: "https://www.starlinkci.ci/" },
+  { label: "Entreprise Informatique", href: "https://www.entrepriseinformatique.ci/" },
 ];
 
 const ROWS = 3;
@@ -17,18 +19,18 @@ function chunk<T>(items: T[], rows: number) {
 }
 
 export function BrandsSlider() {
-  const rows = chunk(BRANDS, ROWS);
+  const rows = chunk(FEATURED_BRANDS, ROWS);
 
   return (
     <section className="overflow-hidden bg-muted px-0 py-20">
       <div className="mx-auto mb-12 max-w-3xl px-4 text-center sm:px-6">
         <span className="mb-4 inline-block text-sm font-bold uppercase tracking-wider text-primary">Marques &amp; partenaires</span>
         <h2 className="text-balance font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-          Plus de {BRANDS.length} marques distribuées par Voomnet Technology
+          Les {FEATURED_BRANDS.length} marques phares distribuées par Voomnet Technology
         </h2>
         <p className="mt-4 text-muted-foreground">
-          Informatique, énergie, bâtiment, sécurité et licences logicielles : nos boutiques spécialisées référencent les grands
-          constructeurs et éditeurs disponibles en Côte d&#x27;Ivoire.
+          Informatique, énergie, connectivité satellite et licences logicielles : une sélection des constructeurs et éditeurs les plus
+          reconnus, disponibles chez l&#x27;ensemble de nos partenaires en Côte d&#x27;Ivoire.
         </p>
       </div>
 
@@ -39,10 +41,10 @@ export function BrandsSlider() {
               className="brand-marquee-track"
               style={{
                 animationDirection: index % 2 === 1 ? "reverse" : "normal",
-                animationDuration: `${60 + index * 12}s`,
+                animationDuration: `${110 + index * 20}s`,
               }}
             >
-              {[...row, ...row].map((brand, i) => (
+              {[...row, ...row, ...row, ...row].map((brand, i) => (
                 <a
                   key={`${brand.name}-${i}`}
                   href={brand.href}
@@ -51,15 +53,19 @@ export function BrandsSlider() {
                   title={brand.name}
                   className="flex h-24 w-40 flex-shrink-0 items-center justify-center rounded-2xl border border-border bg-card p-4 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
                 >
-                  <img
-                    src={brand.logo}
-                    alt={brand.name}
-                    loading="lazy"
-                    decoding="async"
-                    width={140}
-                    height={70}
-                    className="max-h-14 w-auto max-w-full object-contain"
-                  />
+                  {brand.logo ? (
+                    <img
+                      src={brand.logo}
+                      alt={brand.name}
+                      loading="lazy"
+                      decoding="async"
+                      width={140}
+                      height={70}
+                      className="max-h-14 w-auto max-w-full object-contain"
+                    />
+                  ) : (
+                    <span className="text-center font-display text-base font-extrabold text-foreground">{brand.name}</span>
+                  )}
                 </a>
               ))}
             </div>
