@@ -20,8 +20,8 @@ const ALL_LINKS: InternalLink[] = [
   },
   {
     to: "/boutiques",
-    title: "Nos boutiques & marques",
-    description: "6 plateformes e-commerce et plus de 360 marques partenaires distribuées.",
+    title: "Nos Partenaires & marques",
+    description: "8 partenaires en ligne et 51 marques phares distribuées en Côte d'Ivoire.",
   },
   {
     to: "/formation",
