@@ -2103,6 +2103,11 @@ export const FEATURED_BRANDS: Brand[] = [
   {
     "name": "Starlink",
     "href": "https://www.starlinkci.ci/",
-    "logo": ""
+    "logo": "/__l5e/assets-v1/8e1d045b-7bb4-4226-a72a-0f4ef41e662b/starlink.jpg"
+  },
+  {
+    "name": "Entreprise Informatique",
+    "href": "https://www.entrepriseinformatique.ci/",
+    "logo": "/__l5e/assets-v1/8236bfb3-eb7f-4175-94a3-7afc032fa1be/entreprise-informatique.png"
   }
 ];
