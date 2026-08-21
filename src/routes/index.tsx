@@ -1049,7 +1049,7 @@ function IndexPage() {
               <div className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg">
                 <div className="mb-5 flex h-16 items-center">
                   <img
-                    src="/__l5e/assets-v1/8e1d045b-7bb4-4226-a72a-0f4ef41e662b/starlink.jpg"
+                    src="/images/logo-starlink-ci.svg"
                     alt="Starlink CI"
                     loading="lazy"
                     decoding="async"
@@ -1075,7 +1075,7 @@ function IndexPage() {
               <div className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg">
                 <div className="mb-5 flex h-16 items-center gap-3">
                   <img
-                    src="/__l5e/assets-v1/8236bfb3-eb7f-4175-94a3-7afc032fa1be/entreprise-informatique.png"
+                    src="/images/logo-entreprise-informatique.svg"
                     alt="Entreprise Informatique"
                     loading="lazy"
                     decoding="async"
