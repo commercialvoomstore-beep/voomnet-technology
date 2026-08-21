@@ -644,7 +644,13 @@ function BoutiquesPage() {
               </div>
               <div className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg">
                 <div className="mb-5 flex h-16 items-center">
-                  <span className="font-display text-2xl font-extrabold text-primary">Starlink CI</span>
+                  <img
+                    src="/__l5e/assets-v1/8e1d045b-7bb4-4226-a72a-0f4ef41e662b/starlink.jpg"
+                    alt="Starlink CI"
+                    loading="lazy"
+                    decoding="async"
+                    className="max-h-12 w-auto max-w-[180px] object-contain"
+                  />
                 </div>
                 <h3 className="mb-1 font-display text-lg font-bold text-foreground">Starlink CI</h3>
                 <p className="mb-4 flex-1 text-sm leading-relaxed text-muted-foreground">
@@ -663,8 +669,15 @@ function BoutiquesPage() {
                 </div>
               </div>
               <div className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg">
-                <div className="mb-5 flex h-16 items-center">
-                  <span className="font-display text-2xl font-extrabold text-primary">Entreprise Informatique</span>
+                <div className="mb-5 flex h-16 items-center gap-3">
+                  <img
+                    src="/__l5e/assets-v1/8236bfb3-eb7f-4175-94a3-7afc032fa1be/entreprise-informatique.png"
+                    alt="Entreprise Informatique"
+                    loading="lazy"
+                    decoding="async"
+                    className="max-h-12 w-auto object-contain"
+                  />
+                  <span className="font-display text-lg font-extrabold text-primary">Entreprise Informatique</span>
                 </div>
                 <h3 className="mb-1 font-display text-lg font-bold text-foreground">Entreprise Informatique</h3>
                 <p className="mb-4 flex-1 text-sm leading-relaxed text-muted-foreground">
