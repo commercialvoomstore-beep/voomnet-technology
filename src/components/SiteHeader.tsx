@@ -53,7 +53,7 @@ export function SiteHeader() {
             <Link
               key={item.href}
               to={item.href}
-              className={`rounded-md px-1.5 py-2 text-[14.5px] font-medium whitespace-nowrap transition-colors xl:px-2.5 xl:text-[15px] ${
+              className={`rounded-md px-1.5 py-2 text-[14.5px] font-medium whitespace-nowrap transition-colors ${
                 pathname === item.href
                   ? "text-primary dark:text-primary"
                   : "text-muted-foreground hover:text-primary dark:text-secondary-foreground/80 dark:hover:text-primary"
@@ -67,9 +67,10 @@ export function SiteHeader() {
           <a
             href="tel:+2250501667171"
             className="hidden items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary dark:text-secondary-foreground dark:hover:text-primary xl:flex whitespace-nowrap"
+            aria-label="Appeler Voomnet Technology"
           >
             <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
-            +225 05 01 66 71 71
+            <span className="hidden 2xl:inline">+225 05 01 66 71 71</span>
           </a>
           <Link
             to="/contact"
