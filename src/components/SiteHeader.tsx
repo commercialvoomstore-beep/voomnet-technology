@@ -84,14 +84,14 @@ export function SiteHeader() {
           aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
           aria-expanded={open}
           onClick={() => setOpen((value) => !value)}
-          className="inline-flex items-center justify-center rounded-md p-2 text-foreground dark:text-secondary-foreground lg:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 text-foreground dark:text-secondary-foreground xl:hidden"
         >
           {open ? <X className="h-7 w-7" aria-hidden="true" /> : <Menu className="h-7 w-7" aria-hidden="true" />}
         </button>
       </div>
     </header>
       <div
-        className={`fixed bottom-0 left-0 right-0 top-24 z-40 bg-background/80 backdrop-blur-2xl transition-opacity dark:bg-brand-navy/80 lg:hidden ${
+        className={`fixed bottom-0 left-0 right-0 top-24 z-40 bg-background/80 backdrop-blur-2xl transition-opacity dark:bg-brand-navy/80 xl:hidden ${
           open ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
       >
