@@ -7,6 +7,8 @@ export type ServiceEntry = {
   intro: string;
   actions: string[];
   benefits: string[];
+  metaTitle?: string;
+  metaDescription?: string;
 };
 
 export const IT_DOMAINS: ServiceEntry[] = [
@@ -17,6 +19,9 @@ export const IT_DOMAINS: ServiceEntry[] = [
     headline: "Administration et supervision de votre infrastructure informatique",
     summary:
       "Administration de serveurs physiques et virtuels (VMware, Proxmox), architecture LAN/WAN, VPN, Wi-Fi sécurisé et supervision 24/7.",
+    metaTitle: "Gestion d'Infrastructure Informatique & Réseaux à Abidjan",
+    metaDescription:
+      "Administration de serveurs (VMware, Proxmox) et conception de réseaux LAN/WAN sécurisés à Abidjan par Voomnet Technology. Supervision proactive 24/7.",
     intro:
       "Votre infrastructure est le socle de votre activité. Nous concevons, administrons et surveillons vos serveurs, vos réseaux et vos équipements pour garantir disponibilité, performance et évolutivité, à Abidjan comme sur vos sites distants.",
     actions: [
