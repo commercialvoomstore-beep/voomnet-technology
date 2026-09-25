@@ -5,8 +5,9 @@ import { SeoServicesGrid } from "@/components/SeoServicesGrid";
 export const Route = createFileRoute("/web-seo")({
   head: () => ({
     meta: [
-      { title: "Création de sites web, e-commerce & référencement | Voomnet Technology" },
-      { name: "description", content: "Création de sites vitrines et boutiques e-commerce, hébergement sécurisé et référencement SEO, SEA, GEO, IAO et GOA avec Voomnet Technology à Abidjan." },
+      { title: "Création Site Web & Référencement SEO à Abidjan" },
+      { name: "description", content: "Conception de sites vitrines et e-commerce modernes à Abidjan. Stratégies SEO, SEA et IAO pour propulser votre entreprise en tête sur Google. Devis sous 48h." },
+
       { name: "keywords", content: "création site web Abidjan, site e-commerce Côte d'Ivoire, référencement SEO Abidjan, SEA Google Ads, GEO IAO GOA, agence web Côte d'Ivoire" },
       { property: "og:title", content: "Création de sites web, e-commerce & référencement | Voomnet Technology" },
       { property: "og:description", content: "Création de sites vitrines et boutiques e-commerce, hébergement sécurisé et référencement SEO, SEA, GEO, IAO et GOA avec Voomnet Technology à Abidjan." },
