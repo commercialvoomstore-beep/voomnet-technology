@@ -5,10 +5,15 @@ import { IT_DOMAIN_BY_SLUG, IT_DOMAINS } from "@/data/it-domains";
 export const Route = createFileRoute("/Infogerance/$domaine")({
   head: ({ params }) => {
     const domain = IT_DOMAIN_BY_SLUG[decodeURIComponent(params.domaine)];
-    const title = domain
-      ? `${domain.name} — Infogérance à Abidjan | Voomnet Technology`
-      : "Domaine d'intervention IT | Voomnet Technology";
-    const description = domain?.summary ?? "Découvrez les domaines d'intervention IT de Voomnet Technology à Abidjan.";
+    const title = domain?.metaTitle
+      ? domain.metaTitle
+      : domain
+        ? `${domain.name} — Infogérance à Abidjan | Voomnet Technology`
+        : "Domaine d'intervention IT | Voomnet Technology";
+    const description =
+      domain?.metaDescription ??
+      domain?.summary ??
+      "Découvrez les domaines d'intervention IT de Voomnet Technology à Abidjan.";
     return {
       meta: [
         { title },
