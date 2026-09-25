@@ -19,6 +19,11 @@ const ALL_LINKS: InternalLink[] = [
     description: "Sites vitrines, boutiques en ligne et acquisition SEO, SEA, GEO, IAO, GOA.",
   },
   {
+    to: "/developpement-application",
+    title: "Développement d'applications",
+    description: "Applications mobiles Android/iOS, web et logiciels de gestion sur mesure à Abidjan : React Native, Flutter, Laravel.",
+  },
+  {
     to: "/boutiques",
     title: "Nos Partenaires & marques",
     description: "8 partenaires en ligne et 51 marques phares distribuées en Côte d'Ivoire.",
