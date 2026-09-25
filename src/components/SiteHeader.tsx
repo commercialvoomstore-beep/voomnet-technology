@@ -48,12 +48,12 @@ export function SiteHeader() {
             src="/images/logo-voomnet-technology.png"
           />
         </Link>
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav className="hidden items-center gap-0.5 lg:flex">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
               to={item.href}
-              className={`rounded-md px-2.5 py-2 text-[15px] font-medium whitespace-nowrap transition-colors ${
+              className={`rounded-md px-1.5 py-2 text-[14.5px] font-medium whitespace-nowrap transition-colors xl:px-2.5 xl:text-[15px] ${
                 pathname === item.href
                   ? "text-primary dark:text-primary"
                   : "text-muted-foreground hover:text-primary dark:text-secondary-foreground/80 dark:hover:text-primary"
