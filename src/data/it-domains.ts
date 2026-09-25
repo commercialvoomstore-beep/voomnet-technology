@@ -199,6 +199,9 @@ export const IT_DOMAINS: ServiceEntry[] = [
     headline: "Une téléphonie d'entreprise moderne, sur IP",
     summary:
       "Standards téléphoniques IP (IPBX, 3CX), postes SIP, trunk opérateur, serveur vocal interactif, visioconférence et centres d'appels.",
+    metaTitle: "Installation Téléphonie IP & VoIP à Abidjan",
+    metaDescription:
+      "Déploiement de standards téléphoniques IP (IPBX, 3CX), postes SIP et trunks opérateurs à Abidjan par Voomnet Technology. SVI, visioconférence et centres d'appels.",
     intro:
       "La téléphonie IP unifie voix, mobilité et collaboration sur votre réseau. Nous déployons et administrons votre standard, vos postes et vos usages avancés, avec les marques disponibles dans nos boutiques spécialisées.",
     actions: [
