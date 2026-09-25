@@ -29,12 +29,12 @@ export const Route = createFileRoute("/developpement-application")({
       },
       {
         property: "og:title",
-        content: "Développement d'application mobile & web à Abidjan | Voomnet Technology",
+        content: "Développement d'Application Abidjan | Côte d'Ivoire",
       },
       {
         property: "og:description",
         content:
-          "Création d'applications mobiles Android/iOS, d'applications web et de solutions métiers sur mesure à Abidjan : e-commerce Mobile Money, livraison, gestion d'entreprise. Devis sous 48h.",
+          "Confiez la création de votre application web et mobile à Voomnet Technology à Abidjan. Intégration de Wave & MoMo. Demandez votre devis gratuit.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/developpement-application" },
