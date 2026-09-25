@@ -48,7 +48,7 @@ export function SiteHeader() {
             src="/images/logo-voomnet-technology.png"
           />
         </Link>
-        <nav className="hidden items-center gap-0.5 lg:flex">
+        <nav className="hidden items-center gap-0.5 xl:flex">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
@@ -63,7 +63,7 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center gap-3 xl:flex">
           <a
             href="tel:+2250501667171"
             className="hidden items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary dark:text-secondary-foreground dark:hover:text-primary xl:flex whitespace-nowrap"
