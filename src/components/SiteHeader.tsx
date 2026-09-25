@@ -7,6 +7,7 @@ const NAV_ITEMS = [
   { href: "/a-propos", label: "À propos" },
   { href: "/infogerance", label: "Infogérance" },
   { href: "/web-seo", label: "Web & SEO" },
+  { href: "/developpement-application", label: "Développement" },
   { href: "/boutiques", label: "Nos Partenaires" },
   { href: "/formation", label: "Formation" },
   { href: "/contact", label: "Contact" },
@@ -47,12 +48,12 @@ export function SiteHeader() {
             src="/images/logo-voomnet-technology.png"
           />
         </Link>
-        <nav className="hidden items-center gap-1 lg:flex">
+        <nav className="hidden items-center gap-0.5 xl:flex">
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
               to={item.href}
-              className={`rounded-md px-2.5 py-2 text-[15px] font-medium whitespace-nowrap transition-colors ${
+              className={`rounded-md px-1.5 py-2 text-[14.5px] font-medium whitespace-nowrap transition-colors ${
                 pathname === item.href
                   ? "text-primary dark:text-primary"
                   : "text-muted-foreground hover:text-primary dark:text-secondary-foreground/80 dark:hover:text-primary"
@@ -62,13 +63,14 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-        <div className="hidden items-center gap-3 lg:flex">
+        <div className="hidden items-center gap-3 xl:flex">
           <a
             href="tel:+2250501667171"
             className="hidden items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary dark:text-secondary-foreground dark:hover:text-primary xl:flex whitespace-nowrap"
+            aria-label="Appeler Voomnet Technology"
           >
             <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
-            +225 05 01 66 71 71
+            <span className="hidden 2xl:inline">+225 05 01 66 71 71</span>
           </a>
           <Link
             to="/contact"
@@ -82,14 +84,14 @@ export function SiteHeader() {
           aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
           aria-expanded={open}
           onClick={() => setOpen((value) => !value)}
-          className="inline-flex items-center justify-center rounded-md p-2 text-foreground dark:text-secondary-foreground lg:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 text-foreground dark:text-secondary-foreground xl:hidden"
         >
           {open ? <X className="h-7 w-7" aria-hidden="true" /> : <Menu className="h-7 w-7" aria-hidden="true" />}
         </button>
       </div>
     </header>
       <div
-        className={`fixed bottom-0 left-0 right-0 top-24 z-40 bg-background/80 backdrop-blur-2xl transition-opacity dark:bg-brand-navy/80 lg:hidden ${
+        className={`fixed bottom-0 left-0 right-0 top-24 z-40 bg-background/80 backdrop-blur-2xl transition-opacity dark:bg-brand-navy/80 xl:hidden ${
           open ? "opacity-100" : "pointer-events-none opacity-0"
         }`}
       >

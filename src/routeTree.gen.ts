@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AProposRouteImport } from './routes/a-propos'
 import { Route as BoutiquesRouteImport } from './routes/boutiques'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as DeveloppementApplicationRouteImport } from './routes/developpement-application'
 import { Route as FormationRouteImport } from './routes/formation'
 import { Route as InfogeranceRouteImport } from './routes/infogerance'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -42,6 +43,12 @@ const ContactRoute = ContactRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DeveloppementApplicationRoute =
+  DeveloppementApplicationRouteImport.update({
+    id: '/developpement-application',
+    path: '/developpement-application',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const FormationRoute = FormationRouteImport.update({
   id: '/formation',
   path: '/formation',
@@ -88,6 +95,7 @@ export interface FileRoutesByFullPath {
   '/a-propos': typeof AProposRoute
   '/boutiques': typeof BoutiquesRoute
   '/contact': typeof ContactRoute
+  '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -102,6 +110,7 @@ export interface FileRoutesByTo {
   '/a-propos': typeof AProposRoute
   '/boutiques': typeof BoutiquesRoute
   '/contact': typeof ContactRoute
+  '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -117,6 +126,7 @@ export interface FileRoutesById {
   '/a-propos': typeof AProposRoute
   '/boutiques': typeof BoutiquesRoute
   '/contact': typeof ContactRoute
+  '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -133,6 +143,7 @@ export interface FileRouteTypes {
     | '/a-propos'
     | '/boutiques'
     | '/contact'
+    | '/developpement-application'
     | '/formation'
     | '/infogerance'
     | '/sitemap.xml'
@@ -147,6 +158,7 @@ export interface FileRouteTypes {
     | '/a-propos'
     | '/boutiques'
     | '/contact'
+    | '/developpement-application'
     | '/formation'
     | '/infogerance'
     | '/sitemap.xml'
@@ -161,6 +173,7 @@ export interface FileRouteTypes {
     | '/a-propos'
     | '/boutiques'
     | '/contact'
+    | '/developpement-application'
     | '/formation'
     | '/infogerance'
     | '/sitemap.xml'
@@ -176,6 +189,7 @@ export interface RootRouteChildren {
   AProposRoute: typeof AProposRoute
   BoutiquesRoute: typeof BoutiquesRoute
   ContactRoute: typeof ContactRoute
+  DeveloppementApplicationRoute: typeof DeveloppementApplicationRoute
   FormationRoute: typeof FormationRoute
   InfogeranceRoute: typeof InfogeranceRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -214,6 +228,13 @@ declare module '@tanstack/react-router' {
       path: '/contact'
       fullPath: '/contact'
       preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/developpement-application': {
+      id: '/developpement-application'
+      path: '/developpement-application'
+      fullPath: '/developpement-application'
+      preLoaderRoute: typeof DeveloppementApplicationRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/formation': {
@@ -280,6 +301,7 @@ const rootRouteChildren: RootRouteChildren = {
   AProposRoute: AProposRoute,
   BoutiquesRoute: BoutiquesRoute,
   ContactRoute: ContactRoute,
+  DeveloppementApplicationRoute: DeveloppementApplicationRoute,
   FormationRoute: FormationRoute,
   InfogeranceRoute: InfogeranceRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
