@@ -928,7 +928,7 @@ function BoutiquesPage() {
                   </svg>
                 </Link>
                 <a
-                  href="tel:+2250501667171"
+                  href="tel:+2250100949494"
                   className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-7 py-3.5 font-semibold text-primary-foreground transition-colors hover:bg-white/20"
                 >
                   <svg
@@ -948,7 +948,7 @@ function BoutiquesPage() {
                     <path d="M13 6a5 5 0 0 1 5 5" />
                     <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
                   </svg>{" "}
-                  +225 05 01 66 71 71
+                  +225 01 00 94 94 94
                 </a>
               </div>
             </div>

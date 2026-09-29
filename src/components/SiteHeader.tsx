@@ -65,12 +65,12 @@ export function SiteHeader() {
         </nav>
         <div className="hidden items-center gap-3 xl:flex">
           <a
-            href="tel:+2250501667171"
+            href="tel:+2250100949494"
             className="hidden items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary dark:text-secondary-foreground dark:hover:text-primary xl:flex whitespace-nowrap"
             aria-label="Appeler Voomnet Technology"
           >
             <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
-            <span className="hidden 2xl:inline">+225 05 01 66 71 71</span>
+            <span className="hidden 2xl:inline">+225 01 00 94 94 94</span>
           </a>
           <Link
             to="/contact"
@@ -110,11 +110,11 @@ export function SiteHeader() {
             </Link>
           ))}
           <a
-            href="tel:+2250501667171"
+            href="tel:+2250100949494"
             className="mt-4 flex items-center gap-2 rounded-lg border border-border px-4 py-3 text-sm font-semibold text-foreground dark:text-secondary-foreground"
           >
             <PhoneCall className="h-4 w-4 text-primary" aria-hidden="true" />
-            +225 05 01 66 71 71
+            +225 01 00 94 94 94
           </a>
           <Link
             to="/contact"
