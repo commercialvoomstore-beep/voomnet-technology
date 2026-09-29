@@ -1,8 +1,8 @@
 import { MessageCircle, PhoneCall } from "lucide-react";
 
-export const WHATSAPP_NUMBER = "2250501667171";
-export const PHONE_DISPLAY = "+225 05 01 66 71 71";
-export const PHONE_TEL = "tel:+2250501667171";
+export const WHATSAPP_NUMBER = "2250100949494";
+export const PHONE_DISPLAY = "+225 01 00 94 94 94";
+export const PHONE_TEL = "tel:+2250100949494";
 
 export function WhatsAppButton() {
   const message = encodeURIComponent(

@@ -116,10 +116,10 @@ export function DetailPage({
                 Demander un devis <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <a
-                href="tel:+2250501667171"
+                href="tel:+2250100949494"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-7 py-3.5 font-semibold text-primary-foreground transition-colors hover:bg-white/20"
               >
-                <PhoneCall className="h-4 w-4" aria-hidden="true" /> +225 05 01 66 71 71
+                <PhoneCall className="h-4 w-4" aria-hidden="true" /> +225 01 00 94 94 94
               </a>
             </div>
           </div>

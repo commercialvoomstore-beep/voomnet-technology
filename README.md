@@ -248,8 +248,8 @@ Le formulaire de la page `/contact` est configuré avec **Web3Forms** :
 
 Le composant `WhatsAppButton` affiche deux boutons flottants en bas à droite de l'écran :
 
-1. **Appel téléphonique** (au-dessus) : `+225 05 01 66 71 71`
-2. **WhatsApp** (en dessous) : lien vers `wa.me/2250501667171`
+1. **Appel téléphonique** (au-dessus) : `+225 01 00 94 94 94`
+2. **WhatsApp** (en dessous) : lien vers `wa.me/2250100949494`
    - En mobile : texte *Contactez-nous*
    - Sur desktop : texte *WhatsApp*
 
@@ -365,7 +365,7 @@ Le site est alors accessible sur `http://localhost:8080` (port géré par la con
 
 - **Entreprise** : Voomnet Technology
 - **Adresse** : Cocody Angré, Abidjan, Côte d'Ivoire
-- **Téléphone** : +225 05 01 66 71 71
+- **Téléphone** : +225 01 00 94 94 94
 - **Email** : contact@voomnettechnology.ci
 - **Support** : 24 heures sur 24, 7 jours sur 7
 - **Site web** : https://voomnettechnology.ci
