@@ -73,6 +73,8 @@ Le site repose sur le **file-based routing** de TanStack Router : chaque fichier
 | `/Infogerance/$domaine` | `src/routes/Infogerance.$domaine.tsx` | Page détaillée d'un domaine IT (9 domaines) |
 | `/web-seo` | `src/routes/web-seo.tsx` | Création web, e-commerce et leviers d'acquisition |
 | `/Web-SEO/$service` | `src/routes/Web-SEO.$service.tsx` | Page détaillée d'un service SEO/SEA/IAO/GEO/GOA (5 services) |
+| `/developpement-application` | `src/routes/developpement-application.tsx` | Développement d'applications web et mobiles sur mesure |
+| `/microsoft-365` | `src/routes/microsoft-365.tsx` | Offres Microsoft 365 sans prix affiché, avec boutons « Demander un devis » |
 | `/formation` | `src/routes/formation.tsx` | Présentation de Voomnet Formation et catalogue des pôles |
 | `/Formation/$pole` | `src/routes/Formation.$pole.index.tsx` | Page d'un pôle de formation (2 pôles) |
 | `/Formation/$pole/$module` | `src/routes/Formation.$pole.$module.tsx` | Page d'une formation spécifique (12 modules) |
@@ -210,7 +212,7 @@ La racine `__root.tsx` fournit les métadonnées globales et les liens vers les 
 
 Un sitemap dynamique est généré à l'URL `/sitemap.xml` via la route serveur `src/routes/sitemap[.]xml.ts`. Il liste l'ensemble des pages publiques et indexables du site :
 
-- 7 pages statiques (`/`, `/a-propos`, `/boutiques`, `/contact`, `/formation`, `/infogerance`, `/web-seo`).
+- 9 pages statiques (`/`, `/a-propos`, `/boutiques`, `/contact`, `/formation`, `/infogerance`, `/web-seo`, `/developpement-application`, `/microsoft-365`).
 - 9 pages de domaines IT (`/Infogerance/$domaine`).
 - 5 pages de services d'acquisition (`/Web-SEO/$service`).
 - 2 pages de pôles de formation (`/Formation/$pole`) et 12 pages de modules (`/Formation/$pole/$module`).
