@@ -16,6 +16,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DeveloppementApplicationRouteImport } from './routes/developpement-application'
 import { Route as FormationRouteImport } from './routes/formation'
 import { Route as InfogeranceRouteImport } from './routes/infogerance'
+import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as WebSeoRouteImport } from './routes/web-seo'
 import { Route as InfogeranceDomaineRouteImport } from './routes/Infogerance.$domaine'
@@ -59,6 +60,11 @@ const InfogeranceRoute = InfogeranceRouteImport.update({
   path: '/infogerance',
   getParentRoute: () => rootRouteImport,
 } as any)
+const Microsoft365Route = Microsoft365RouteImport.update({
+  id: '/microsoft-365',
+  path: '/microsoft-365',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -98,6 +104,7 @@ export interface FileRoutesByFullPath {
   '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
+  '/microsoft-365': typeof Microsoft365Route
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
@@ -113,6 +120,7 @@ export interface FileRoutesByTo {
   '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
+  '/microsoft-365': typeof Microsoft365Route
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
@@ -129,6 +137,7 @@ export interface FileRoutesById {
   '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
+  '/microsoft-365': typeof Microsoft365Route
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
@@ -146,6 +155,7 @@ export interface FileRouteTypes {
     | '/developpement-application'
     | '/formation'
     | '/infogerance'
+    | '/microsoft-365'
     | '/sitemap.xml'
     | '/web-seo'
     | '/Infogerance/$domaine'
@@ -161,6 +171,7 @@ export interface FileRouteTypes {
     | '/developpement-application'
     | '/formation'
     | '/infogerance'
+    | '/microsoft-365'
     | '/sitemap.xml'
     | '/web-seo'
     | '/Infogerance/$domaine'
@@ -176,6 +187,7 @@ export interface FileRouteTypes {
     | '/developpement-application'
     | '/formation'
     | '/infogerance'
+    | '/microsoft-365'
     | '/sitemap.xml'
     | '/web-seo'
     | '/Infogerance/$domaine'
@@ -192,6 +204,7 @@ export interface RootRouteChildren {
   DeveloppementApplicationRoute: typeof DeveloppementApplicationRoute
   FormationRoute: typeof FormationRoute
   InfogeranceRoute: typeof InfogeranceRoute
+  Microsoft365Route: typeof Microsoft365Route
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   WebSeoRoute: typeof WebSeoRoute
   InfogeranceDomaineRoute: typeof InfogeranceDomaineRoute
@@ -251,6 +264,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InfogeranceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/microsoft-365': {
+      id: '/microsoft-365'
+      path: '/microsoft-365'
+      fullPath: '/microsoft-365'
+      preLoaderRoute: typeof Microsoft365RouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -304,6 +324,7 @@ const rootRouteChildren: RootRouteChildren = {
   DeveloppementApplicationRoute: DeveloppementApplicationRoute,
   FormationRoute: FormationRoute,
   InfogeranceRoute: InfogeranceRoute,
+  Microsoft365Route: Microsoft365Route,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   WebSeoRoute: WebSeoRoute,
   InfogeranceDomaineRoute: InfogeranceDomaineRoute,
