@@ -19,6 +19,11 @@ const ALL_LINKS: InternalLink[] = [
     description: "Sites vitrines, boutiques en ligne et acquisition SEO, SEA, GEO, IAO, GOA.",
   },
   {
+    to: "/microsoft-365",
+    title: "Microsoft 365",
+    description: "Licences Microsoft 365, messagerie professionnelle, Teams et OneDrive, déployés et supportés à Abidjan.",
+  },
+  {
     to: "/developpement-application",
     title: "Développement d'applications",
     description: "Applications mobiles Android/iOS, web et logiciels de gestion sur mesure à Abidjan : React Native, Flutter, Laravel.",
