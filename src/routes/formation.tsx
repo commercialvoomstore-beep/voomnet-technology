@@ -242,12 +242,12 @@ function FormationPage() {
             <FormationPoles />
             <div className="mt-12 text-center">
               <a
-                href="https://www.goafricaonline.com/ci/598601-cabinet-voomnet-centres-formation-abidjan-cote-ivoire"
+                href="https://www.voomnetformation.ci/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-6 py-3 font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
               >
-                Voir Voomnet Formation sur GoAfricaOnline
+                Voir Voomnet Formation
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   width={24}
