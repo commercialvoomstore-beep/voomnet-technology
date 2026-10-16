@@ -94,11 +94,11 @@ function FormationPage() {
               <img
                 alt="Logo Voomnet Formation"
                 loading="lazy"
-                width={120}
-                height={120}
+                width={288}
+                height={84}
                 decoding="async"
                 data-nimg="1"
-                className="mb-6 h-24 w-24"
+                className="mb-6 h-16 w-auto sm:h-20"
                 style={{ color: "transparent" }}
                 src="/images/logo-voomnet-formation.png"
               />
