@@ -143,7 +143,7 @@ Le fichier `src/routes/__root.tsx` définit le shell commun à toutes les pages 
   2. Hôtellerie & Restauration
 - Chaque pôle et chaque module sont cliquables et mènent à une page détaillée.
 - 12 modules au total (6 par pôle).
-- Lien externe vers GoAfricaOnline.
+- Lien externe vers le site Voomnet Formation (https://www.voomnetformation.ci/).
 
 ### Page Boutiques (`/boutiques`)
 
