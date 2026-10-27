@@ -10,7 +10,7 @@ export const Route = createFileRoute("/alarme-anti-intrusion/$service")({
   head: ({ params }) => {
     const service = ALARME_SERVICE_BY_SLUG[params.service];
     if (!service) {
-      return { meta: [{ title: "Alarme anti-intrusion | Voomnet Technology" }] };
+      return { meta: [{ title: "Alarme Anti-Intrusion à Abidjan | Côte d'Ivoire" }] };
     }
     const url = `${BASE_URL}/alarme-anti-intrusion/${service.slug}`;
     return {

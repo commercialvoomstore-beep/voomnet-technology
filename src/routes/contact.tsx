@@ -7,11 +7,11 @@ const WEB3FORMS_ACCESS_KEY = "6c1c9ca3-b2cc-4a4f-ae0d-be8402487d46";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact & demande de devis IT à Abidjan | Voomnet Technology" },
-      { name: "description", content: "Contactez Voomnet Technology à Abidjan (Cocody Angré) pour un audit IT, une infogérance, un site web ou une formation. Devis détaillé sous 48h, support IT 24/7." },
-      { name: "keywords", content: "contact Voomnet Technology, devis infogérance Abidjan, audit informatique Côte d'Ivoire, support IT 24/7 Abidjan, prestataire informatique Cocody" },
-      { property: "og:title", content: "Contact & demande de devis IT à Abidjan | Voomnet Technology" },
-      { property: "og:description", content: "Contactez Voomnet Technology à Abidjan pour un audit IT, un support technique ou un devis. Réponse claire sous 48h. Support IT 24/7." },
+      { title: "Contact & Demande de Devis IT à Abidjan | Côte d'Ivoire" },
+      { name: "description", content: "Contactez-nous à Abidjan (Cocody Angré) pour un audit IT, une infogérance, un site web ou une formation. Devis détaillé sous 48h, support IT 24/7." },
+      { name: "keywords", content: "contact entreprise informatique, devis infogérance Abidjan, audit informatique Côte d'Ivoire, support IT 24/7 Abidjan, prestataire informatique Cocody" },
+      { property: "og:title", content: "Contact & Demande de Devis IT à Abidjan | Côte d'Ivoire" },
+      { property: "og:description", content: "Contactez-nous à Abidjan pour un audit IT, un support technique ou un devis. Réponse claire sous 48h. Support IT 24/7." },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/contact" },
       { property: "og:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },

@@ -13,7 +13,7 @@ export const Route = createFileRoute("/videosurveillance/$service")({
   head: ({ params }) => {
     const service = VIDEOSURVEILLANCE_SERVICE_BY_SLUG[params.service];
     if (!service) {
-      return { meta: [{ title: "Vidéosurveillance | Voomnet Technology" }] };
+      return { meta: [{ title: "Vidéosurveillance à Abidjan | Côte d'Ivoire" }] };
     }
     const url = `${BASE_URL}/videosurveillance/${service.slug}`;
     return {

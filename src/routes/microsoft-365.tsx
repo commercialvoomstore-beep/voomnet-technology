@@ -12,9 +12,9 @@ import {
 } from "lucide-react";
 import { InternalLinks } from "@/components/InternalLinks";
 
-const TITLE = "Microsoft 365 & Messagerie Professionnelle à Abidjan | Voomnet Technology";
+const TITLE = "Microsoft 365 & Messagerie Professionnelle à Abidjan | Côte d'Ivoire";
 const DESCRIPTION =
-  "Licences Microsoft 365 pour votre entreprise à Abidjan : messagerie professionnelle, Teams, OneDrive, Word, Excel, PowerPoint. Migration, déploiement et support par Voomnet Technology. Devis gratuit sous 48h.";
+  "Licences Microsoft 365 pour votre entreprise à Abidjan : messagerie professionnelle, Teams, OneDrive, Word, Excel, PowerPoint. Migration, déploiement et support par nos experts. Devis gratuit sous 48h.";
 
 export const Route = createFileRoute("/microsoft-365")({
   head: () => ({

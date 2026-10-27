@@ -10,7 +10,7 @@ export const Route = createFileRoute("/telephonie-entreprise/$service")({
   head: ({ params }) => {
     const service = TELEPHONIE_SERVICE_BY_SLUG[params.service];
     if (!service) {
-      return { meta: [{ title: "Téléphonie d'entreprise | Voomnet Technology" }] };
+      return { meta: [{ title: "Téléphonie d'Entreprise à Abidjan | Côte d'Ivoire" }] };
     }
     const url = `${BASE_URL}/telephonie-entreprise/${service.slug}`;
     return {

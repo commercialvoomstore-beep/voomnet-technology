@@ -5,22 +5,22 @@ import { BrandsSlider } from "@/components/BrandsSlider";
 export const Route = createFileRoute("/boutiques")({
   head: () => ({
     meta: [
-      { title: "Nos Partenaires | Voomnet Technology" },
+      { title: "Nos Partenaires | Abidjan, Côte d'Ivoire" },
       {
         name: "description",
         content:
-          "Découvrez les partenaires de Voomnet Technology : Voomstore, Magasin Informatique, Onduleurs, Licences, Groupes Électrogènes, Le Grand Bâtiment, Starlink CI et Entreprise Informatique.",
+          "Découvrez nos partenaires : Voomstore, Magasin Informatique, Onduleurs, Licences, Groupes Électrogènes, Le Grand Bâtiment, Starlink CI et Entreprise Informatique.",
       },
       {
         name: "keywords",
         content:
-          "partenaires Voomnet Technology, starlinkci.ci, entrepriseinformatique.ci, boutiques en ligne Côte d'Ivoire, voomstore.ci, magasin informatique Abidjan, onduleurs Abidjan, licences logicielles Côte d'Ivoire, groupes électrogènes, marques partenaires",
+          "partenaires entreprise informatique, starlinkci.ci, entrepriseinformatique.ci, boutiques en ligne Côte d'Ivoire, voomstore.ci, magasin informatique Abidjan, onduleurs Abidjan, licences logicielles Côte d'Ivoire, groupes électrogènes, marques partenaires",
       },
-      { property: "og:title", content: "Nos Partenaires | Voomnet Technology" },
+      { property: "og:title", content: "Nos Partenaires | Abidjan, Côte d'Ivoire" },
       {
         property: "og:description",
         content:
-          "Découvrez les partenaires de Voomnet Technology : Voomstore, Magasin Informatique, Onduleurs, Licences, Groupes Électrogènes, Le Grand Bâtiment, Starlink CI et Entreprise Informatique.",
+          "Découvrez nos partenaires : Voomstore, Magasin Informatique, Onduleurs, Licences, Groupes Électrogènes, Le Grand Bâtiment, Starlink CI et Entreprise Informatique.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/boutiques" },

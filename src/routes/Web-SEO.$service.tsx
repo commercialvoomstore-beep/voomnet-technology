@@ -6,9 +6,9 @@ export const Route = createFileRoute("/Web-SEO/$service")({
   head: ({ params }) => {
     const service = SEO_SERVICE_BY_SLUG[decodeURIComponent(params.service)];
     const title = service
-      ? `${service.badge} — ${service.name} à Abidjan | Voomnet Technology`
-      : "Acquisition & référencement | Voomnet Technology";
-    const description = service?.summary ?? "SEO, SEA, IAO, GEO et GOA par Voomnet Technology à Abidjan.";
+      ? `${service.badge} — ${service.name} à Abidjan | Côte d'Ivoire`
+      : "Acquisition & Référencement à Abidjan | Côte d'Ivoire";
+    const description = service?.summary ?? "SEO, SEA, IAO, GEO et GOA par nos experts à Abidjan en Côte d'Ivoire.";
     return {
       meta: [
         { title },

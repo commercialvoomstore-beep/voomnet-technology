@@ -13,9 +13,9 @@ import { ALARME_SERVICES } from "@/data/alarme-anti-intrusion";
 import { INCENDIE_SERVICES } from "@/data/securite-incendie";
 import { SERVEURS_SERVICES } from "@/data/serveurs-systemes";
 
-const TITLE = "Nos Services Informatiques à Abidjan | Voomnet Technology";
+const TITLE = "Nos Services Informatiques à Abidjan | Côte d'Ivoire";
 const DESCRIPTION =
-  "Infogérance, support IT 24/7, cybersécurité, Microsoft 365, création web & SEO, développement d'applications et formation : tous les services de Voomnet Technology à Abidjan.";
+  "Infogérance, support IT 24/7, cybersécurité, Microsoft 365, création web & SEO, développement d'applications et formation : tous nos services informatiques à Abidjan.";
 
 type ServicePole = {
   to: string;

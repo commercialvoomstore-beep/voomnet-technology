@@ -13,7 +13,7 @@ export const Route = createFileRoute("/interconnexion-sites/$service")({
   head: ({ params }) => {
     const service = INTERCONNEXION_SERVICE_BY_SLUG[params.service];
     if (!service) {
-      return { meta: [{ title: "Interconnexion de sites | Voomnet Technology" }] };
+      return { meta: [{ title: "Interconnexion de Sites à Abidjan | Côte d'Ivoire" }] };
     }
     const url = `${BASE_URL}/interconnexion-sites/${service.slug}`;
     return {

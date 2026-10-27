@@ -17,7 +17,7 @@ import { InternalLinks } from "@/components/InternalLinks";
 import { NETWORK_FAQ, NETWORK_SERVICES, faqJsonLd } from "@/data/infrastructure-reseaux";
 
 const BASE_URL = "https://voomnettechnology.ci";
-const TITLE = "Infrastructure Informatique & Réseau en Côte d'Ivoire | Voomnet";
+const TITLE = "Infrastructure Informatique & Réseau en Côte d'Ivoire | Abidjan";
 const DESCRIPTION =
   "Intégrateur réseau en Côte d'Ivoire : installation réseau, LAN, Wi-Fi entreprise, câblage Cat6A, fibre optique, baies, configuration et maintenance à Abidjan.";
 

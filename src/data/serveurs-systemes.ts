@@ -57,7 +57,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous administrons vos serveurs Windows et Linux : supervision, mises à jour de sécurité, gestion des comptes et des droits, contrôle des sauvegardes et intervention en cas d'incident.",
     intro:
       "Un serveur installé n'est pas un serveur géré. Sans administration régulière, les mises à jour s'accumulent, les disques se remplissent, les sauvegardes échouent sans que personne ne le remarque. Nous prenons en charge l'administration de vos serveurs, sur site ou dans le cloud, avec une supervision qui alerte avant que le problème ne devienne une panne. Cette prestation peut s'intégrer à notre offre d'infogérance.",
-    metaTitle: "Administration Serveur Windows & Linux à Abidjan | Voomnet",
+    metaTitle: "Administration Serveur Windows & Linux à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Administration de serveurs à Abidjan : supervision, mises à jour, gestion des comptes, contrôle des sauvegardes et support. Serveurs Windows et Linux.",
     keywords:
@@ -103,7 +103,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous installons et administrons des serveurs Windows Server : Active Directory, stratégies de groupe, serveur de fichiers, services d'impression, bureau à distance et intégration avec Microsoft 365.",
     intro:
       "Windows Server reste la base de nombreux systèmes d'information d'entreprise. L'Active Directory centralise les comptes et les droits de tous les utilisateurs et ordinateurs, les stratégies de groupe appliquent les mêmes règles de sécurité partout, et le serveur de fichiers organise le partage des documents. Nous déployons ces services selon les bonnes pratiques et les relions à Microsoft 365 lorsque vous l'utilisez.",
-    metaTitle: "Serveur Windows & Active Directory à Abidjan | Voomnet",
+    metaTitle: "Serveur Windows & Active Directory à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Installation et administration de Windows Server à Abidjan : Active Directory, GPO, serveur de fichiers, RDS et intégration Microsoft 365.",
     keywords:
@@ -195,7 +195,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous mettons en place la virtualisation de vos serveurs avec VMware, Proxmox ou Hyper-V : consolidation, haute disponibilité, sauvegarde des machines virtuelles et migration de vos serveurs physiques.",
     intro:
       "La virtualisation fait fonctionner plusieurs serveurs virtuels sur un même serveur physique. Vous réduisez le nombre de machines à acheter, alimenter et refroidir, vous créez un nouveau serveur en quelques minutes et vous sauvegardez un serveur entier d'un seul bloc. Avec plusieurs hôtes et un stockage partagé, une machine virtuelle peut redémarrer automatiquement sur un autre hôte en cas de panne.",
-    metaTitle: "Virtualisation Serveur VMware, Proxmox & Hyper-V | Voomnet",
+    metaTitle: "Virtualisation Serveur VMware, Proxmox & Hyper-V | Abidjan",
     metaDescription:
       "Virtualisation de serveurs à Abidjan : VMware, Proxmox, Hyper-V. Consolidation, haute disponibilité, sauvegarde des VM et migration P2V.",
     keywords:
@@ -241,7 +241,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Le NAS (Network Attached Storage) centralise les fichiers de l'entreprise sur le réseau. Nous installons des NAS professionnels avec disques redondants, droits par utilisateur, accès à distance et sauvegarde.",
     intro:
       "Les fichiers éparpillés sur les ordinateurs et les clés USB se perdent et ne sont jamais sauvegardés correctement. Un NAS d'entreprise réunit tous les documents partagés en un seul endroit, protégé par des disques redondants et accessible selon les droits de chacun. Il peut aussi servir de cible de sauvegarde pour vos postes et serveurs, et se répliquer vers un second NAS ou vers le cloud.",
-    metaTitle: "NAS Entreprise : Stockage Partagé & Sauvegarde | Voomnet",
+    metaTitle: "NAS Entreprise : Stockage Partagé & Sauvegarde | Abidjan",
     metaDescription:
       "NAS entreprise à Abidjan : stockage partagé, disques redondants, droits par utilisateur, accès distant sécurisé et réplication. Installation et configuration.",
     keywords:
@@ -287,7 +287,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous mettons en place des solutions de sauvegarde informatique pour vos serveurs, postes et données Microsoft 365 : sauvegarde locale, externalisée et hors ligne, avec tests de restauration réguliers.",
     intro:
       "Panne matérielle, erreur humaine, vol, incendie ou rançongiciel : la sauvegarde est la dernière ligne de défense de vos données. Une bonne solution de sauvegarde respecte la règle 3-2-1 : trois copies des données, sur deux supports différents, dont une hors site. Elle inclut au moins une copie protégée contre la modification, pour résister aux rançongiciels, et surtout des tests de restauration, sans lesquels personne ne sait si la sauvegarde fonctionne vraiment.",
-    metaTitle: "Sauvegarde Informatique & Solution de Sauvegarde | Voomnet",
+    metaTitle: "Sauvegarde Informatique & Solution de Sauvegarde | Abidjan",
     metaDescription:
       "Sauvegarde informatique pour entreprises à Abidjan : règle 3-2-1, sauvegarde locale et externalisée, protection anti-rançongiciel, tests de restauration.",
     keywords:
@@ -333,7 +333,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Rançongiciels, hameçonnage, vol de données : nous renforçons la cybersécurité de votre entreprise avec un audit, la protection des postes et serveurs, la sécurisation des accès et la sensibilisation de vos équipes.",
     intro:
       "Les PME sont aujourd'hui des cibles fréquentes, car souvent moins protégées. Une cyberattaque peut paralyser l'activité pendant des jours. La cybersécurité ne repose pas sur un seul produit mais sur un ensemble de mesures : mises à jour, antivirus de nouvelle génération, authentification forte, pare-feu, sauvegardes protégées et vigilance des utilisateurs. Nous commençons par un audit pour identifier vos points faibles, puis mettons en œuvre un plan d'action priorisé.",
-    metaTitle: "Cybersécurité Entreprise en Côte d'Ivoire | Voomnet",
+    metaTitle: "Cybersécurité Entreprise en Côte d'Ivoire | Abidjan",
     metaDescription:
       "Cybersécurité pour entreprises en Côte d'Ivoire : audit, protection des postes (EDR), authentification forte, pare-feu, sauvegardes et sensibilisation.",
     keywords:
@@ -425,7 +425,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous mettons en place des VPN d'entreprise pour vos collaborateurs en télétravail, en déplacement ou en agence : accès chiffré, authentification forte et droits limités aux ressources nécessaires.",
     intro:
       "Accéder aux fichiers et applications de l'entreprise depuis l'extérieur ne doit pas ouvrir une porte aux attaquants. Le VPN d'entreprise crée un tunnel chiffré entre l'ordinateur du collaborateur et votre réseau. Associé à une authentification multifacteur et à des règles d'accès par profil, il garantit que seuls les bons utilisateurs accèdent aux bonnes ressources. Pour relier des sites entiers entre eux, consultez aussi notre page VPN site à site.",
-    metaTitle: "VPN Entreprise & Accès Distant Sécurisé | Voomnet",
+    metaTitle: "VPN Entreprise & Accès Distant Sécurisé | Abidjan",
     metaDescription:
       "VPN entreprise à Abidjan : accès distant chiffré pour le télétravail, authentification multifacteur, droits par profil. Mise en place et support.",
     keywords:

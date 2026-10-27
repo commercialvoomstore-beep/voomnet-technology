@@ -10,7 +10,7 @@ export const Route = createFileRoute("/serveurs-systemes/$service")({
   head: ({ params }) => {
     const service = SERVEURS_SERVICE_BY_SLUG[params.service];
     if (!service) {
-      return { meta: [{ title: "Serveurs & systèmes | Voomnet Technology" }] };
+      return { meta: [{ title: "Serveurs & Systèmes à Abidjan | Côte d'Ivoire" }] };
     }
     const url = `${BASE_URL}/serveurs-systemes/${service.slug}`;
     return {

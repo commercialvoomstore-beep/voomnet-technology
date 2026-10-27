@@ -57,7 +57,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Nous concevons des systèmes de contrôle d'accès pour les entreprises de toutes tailles : bureaux, sièges, agences, usines, hôtels et établissements de santé, du simple lecteur de badge au système multi-sites centralisé.",
     intro:
       "Les clés mécaniques ne permettent ni de savoir qui est entré, ni de retirer un droit sans changer la serrure. Un système de contrôle d'accès d'entreprise attribue à chaque collaborateur, prestataire ou visiteur des droits précis par porte et par plage horaire, révocables instantanément. Nous partons de vos flux et de vos zones sensibles pour définir les portes à équiper, le type d'identifiant et l'architecture du système.",
-    metaTitle: "Contrôle d'Accès Entreprise en Côte d'Ivoire | Voomnet",
+    metaTitle: "Contrôle d'Accès Entreprise en Côte d'Ivoire | Abidjan",
     metaDescription:
       "Contrôle d'accès pour entreprises en Côte d'Ivoire : badges, biométrie, gestion des visiteurs, droits par zone et horaire, supervision multi-sites.",
     keywords:
@@ -103,7 +103,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Nous installons des badgeuses et pointeuses à badge, empreinte ou reconnaissance faciale pour enregistrer les heures d'arrivée et de départ de vos collaborateurs, avec export vers vos outils de paie.",
     intro:
       "Les feuilles de présence papier sont longues à traiter et faciles à contester. Une badgeuse enregistre automatiquement les entrées et sorties de chaque collaborateur. Avec un modèle biométrique, le pointage pour un collègue absent devient impossible. Les données sont centralisées et exportables pour le calcul des heures, des retards et des absences.",
-    metaTitle: "Badgeuse & Pointeuse Biométrique à Abidjan | Voomnet",
+    metaTitle: "Badgeuse & Pointeuse Biométrique à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Badgeuse et pointeuse à badge, empreinte ou visage à Abidjan : suivi des présences, horaires, retards et export pour la paie. Installation et paramétrage.",
     keywords:
@@ -149,7 +149,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Gâches électriques, ventouses électromagnétiques, serrures motorisées : nous choisissons et posons le verrouillage adapté à chaque porte, raccordé à votre contrôle d'accès, interphone ou bouton de sortie.",
     intro:
       "Le lecteur de badge ou d'empreinte ne fait que donner l'ordre d'ouverture : c'est la serrure électrique qui tient la porte fermée. Son choix dépend du type de porte (bois, métal, vitrée), du niveau de sécurité, du sens d'ouverture et des règles d'évacuation. Nous installons le verrouillage, le bouton de sortie, le boîtier bris de glace si nécessaire et l'alimentation secourue.",
-    metaTitle: "Serrure Électrique, Gâche & Ventouse à Abidjan | Voomnet",
+    metaTitle: "Serrure Électrique, Gâche & Ventouse à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Installation de serrure électrique, gâche électrique et ventouse électromagnétique à Abidjan : raccordement au contrôle d'accès et à l'interphone.",
     keywords:
@@ -195,7 +195,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Le contrôle d'accès IP relie vos lecteurs et contrôleurs au réseau informatique : administration centralisée, ajout de portes et de sites sans recâblage, alertes en temps réel et intégration avec la vidéosurveillance.",
     intro:
       "Les systèmes de contrôle d'accès autonomes se gèrent porte par porte. Un contrôle d'accès IP s'appuie sur votre réseau : tous les contrôleurs remontent vers un logiciel unique, accessible depuis le siège ou à distance. Vous créez ou supprimez un badge pour tous vos sites en une seule opération et recevez une alerte en cas de porte forcée ou laissée ouverte. Nous intégrons le système à votre réseau de manière sécurisée, dans un VLAN dédié.",
-    metaTitle: "Contrôle d'Accès IP Centralisé Multi-Sites | Voomnet",
+    metaTitle: "Contrôle d'Accès IP Centralisé Multi-Sites | Abidjan",
     metaDescription:
       "Contrôle d'accès IP à Abidjan : contrôleurs en réseau, administration centralisée multi-sites, alertes et intégration vidéosurveillance. Réseau sécurisé.",
     keywords:
