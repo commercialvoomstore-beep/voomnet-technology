@@ -94,14 +94,26 @@ export function InternalLinks({
   currentPath,
   title = "Poursuivez votre visite",
   description = "Explorez les autres expertises de Voomnet Technology.",
-  limit = 3,
+  limit = 6,
+  relatedPaths,
 }: {
   currentPath: string;
   title?: string;
   description?: string;
   limit?: number;
+  relatedPaths?: string[];
 }) {
-  const links = ALL_LINKS.filter((link) => link.to !== currentPath).slice(0, limit);
+  const others = ALL_LINKS.filter((link) => link.to !== currentPath);
+  let links: InternalLink[];
+  if (relatedPaths && relatedPaths.length > 0) {
+    const related = relatedPaths
+      .map((p) => others.find((l) => l.to === p))
+      .filter((l): l is InternalLink => l != null);
+    const rest = others.filter((l) => !relatedPaths.includes(l.to));
+    links = [...related, ...rest].slice(0, limit);
+  } else {
+    links = others.slice(0, limit);
+  }
 
   return (
     <section className="border-t border-border bg-muted/40 px-4 py-16 sm:px-6 lg:px-8">

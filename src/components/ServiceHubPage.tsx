@@ -26,6 +26,7 @@ export function ServiceHubPage({
   faq,
   ctaTitle,
   ctaText,
+  relatedPaths,
 }: {
   kicker: string;
   title: string;
@@ -45,6 +46,7 @@ export function ServiceHubPage({
   faq: FaqEntry[];
   ctaTitle: string;
   ctaText: string;
+  relatedPaths?: string[];
 }) {
   return (
     <main>
@@ -235,7 +237,7 @@ export function ServiceHubPage({
         </div>
       </section>
 
-      <InternalLinks currentPath={basePath} />
+      <InternalLinks currentPath={basePath} relatedPaths={relatedPaths} />
     </main>
   );
 }

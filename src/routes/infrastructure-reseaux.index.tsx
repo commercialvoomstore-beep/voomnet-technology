@@ -173,6 +173,14 @@ function InfrastructureReseauxPage() {
                 <Link to="/infogerance" className="font-semibold text-primary hover:underline">
                   infogérance
                 </Link>
+                . Le réseau local sert aussi de fondation à l&#x27;
+                <Link to="/interconnexion-sites" className="font-semibold text-primary hover:underline">
+                  interconnexion de vos sites
+                </Link>{" "}
+                et à l&#x27;hébergement de vos{" "}
+                <Link to="/serveurs-systemes" className="font-semibold text-primary hover:underline">
+                  serveurs &amp; systèmes
+                </Link>
                 .
               </p>
             </div>
@@ -312,7 +320,7 @@ function InfrastructureReseauxPage() {
           </div>
         </section>
 
-        <InternalLinks currentPath="/infrastructure-reseaux" />
+        <InternalLinks currentPath="/infrastructure-reseaux" relatedPaths={["/interconnexion-sites", "/serveurs-systemes", "/videosurveillance"]} />
       </main>
     </>
   );

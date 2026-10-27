@@ -178,6 +178,20 @@ function VideosurveillancePage() {
                 >
                   interconnexion de sites
                 </Link>
+                . Pour une sécurité globale, la vidéosurveillance se combine avec le{" "}
+                <Link
+                  to="/controle-acces"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  contrôle d&#x27;accès
+                </Link>{" "}
+                et l&#x27;
+                <Link
+                  to="/alarme-anti-intrusion"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  alarme anti-intrusion
+                </Link>
                 .
               </p>
             </div>
@@ -317,7 +331,7 @@ function VideosurveillancePage() {
           </div>
         </section>
 
-        <InternalLinks currentPath="/videosurveillance" />
+        <InternalLinks currentPath="/videosurveillance" relatedPaths={["/controle-acces", "/alarme-anti-intrusion", "/infrastructure-reseaux"]} />
       </main>
     </>
   );

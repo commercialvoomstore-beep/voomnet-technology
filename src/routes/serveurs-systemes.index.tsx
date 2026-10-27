@@ -131,6 +131,7 @@ function ServeursSystemesPage() {
       faq={SERVEURS_FAQ}
       ctaTitle="Votre infrastructure IT est-elle prête ?"
       ctaText="Audit gratuit et devis détaillé sous 48h ouvrées, à Abidjan et partout en Côte d'Ivoire."
+      relatedPaths={["/infrastructure-reseaux", "/interconnexion-sites", "/infogerance"]}
     />
   );
 }

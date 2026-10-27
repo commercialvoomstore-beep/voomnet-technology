@@ -14,6 +14,7 @@ export const Route = createFileRoute("/Infogerance/$domaine")({
       domain?.metaDescription ??
       domain?.summary ??
       "Découvrez nos domaines d'intervention IT à Abidjan en Côte d'Ivoire.";
+    const url = `https://voomnettechnology.ci/Infogerance/${encodeURIComponent(params.domaine)}`;
     return {
       meta: [
         { title },
@@ -21,10 +22,12 @@ export const Route = createFileRoute("/Infogerance/$domaine")({
         { property: "og:title", content: title },
         { property: "og:description", content: description },
         { property: "og:type", content: "article" },
+        { property: "og:url", content: url },
         { property: "og:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },
       ],
+      links: [{ rel: "canonical", href: url }],
     };
   },
   component: DomainePage,
