@@ -6,6 +6,7 @@ import { SEO_SERVICES } from "@/data/seo-services";
 import { FORMATION_POLES } from "@/data/formation";
 import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
 import { INTERCONNEXION_SERVICES } from "@/data/interconnexion-sites";
+import { TELEPHONIE_SERVICES } from "@/data/telephonie-entreprise";
 
 const TITLE = "Nos Services Informatiques à Abidjan | Voomnet Technology";
 const DESCRIPTION =
@@ -55,6 +56,17 @@ const SERVICE_POLES: ServicePole[] = [
     imageAlt: "Équipe Voomnet Technology coordonnant l'interconnexion des sites de ses clients",
     cta: "Découvrir l'interconnexion de sites",
     highlights: INTERCONNEXION_SERVICES.map((service) => service.shortName),
+  },
+  {
+    to: "/telephonie-entreprise",
+    kicker: "Téléphonie d'entreprise",
+    title: "Téléphonie IP & standard téléphonique",
+    description:
+      "IPBX, standard téléphonique IP, postes fixes, DECT et mobilité : une solution téléphonique d'entreprise moderne, installée et maintenue par nos équipes.",
+    image: "/images/team-it-abidjan.jpg",
+    imageAlt: "Équipe Voomnet Technology déployant une solution de téléphonie IP en entreprise",
+    cta: "Découvrir la téléphonie d'entreprise",
+    highlights: TELEPHONIE_SERVICES.map((service) => service.shortName),
   },
   {
     to: "/microsoft-365",

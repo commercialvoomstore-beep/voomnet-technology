@@ -1,0 +1,262 @@
+import type { FaqEntry, NetworkService } from "./infrastructure-reseaux";
+
+export const TELEPHONIE_SERVICES: NetworkService[] = [
+  {
+    slug: "telephonie-ip-voip",
+    name: "Téléphonie IP & VoIP",
+    shortName: "Téléphonie IP / VoIP",
+    kicker: "Téléphonie d'entreprise",
+    headline: "Passez à la téléphonie sur IP et réduisez vos coûts de communication",
+    summary:
+      "La téléphonie IP (ou VoIP) transporte la voix sur votre réseau informatique et sur Internet. Voomnet Technology déploie des solutions VoIP complètes pour les entreprises en Côte d'Ivoire : standard, postes, lignes SIP et applications mobiles.",
+    intro:
+      "Avec la téléphonie IP, vos appels ne passent plus par des lignes analogiques mais par le réseau de données, via le protocole SIP. Chaque collaborateur garde son numéro direct, sur son poste de bureau, son ordinateur ou son smartphone. Les appels internes entre sites deviennent gratuits, l'ajout d'un poste se fait en quelques minutes et vous accédez à des fonctions autrefois réservées aux grandes entreprises : messagerie vocale par e-mail, transfert, conférence, statistiques d'appels.",
+    metaTitle: "Téléphonie IP & VoIP Entreprise à Abidjan | Voomnet",
+    metaDescription:
+      "Téléphonie IP et VoIP pour entreprises en Côte d'Ivoire : IPBX, postes SIP, trunk SIP, softphones et mobilité. Réduisez vos coûts d'appels. Devis sous 48h.",
+    keywords:
+      "téléphonie IP, téléphonie VoIP, VoIP entreprise Abidjan, téléphonie IP Côte d'Ivoire, trunk SIP, téléphone SIP",
+    actions: [
+      "Audit de votre téléphonie actuelle, des lignes et des usages",
+      "Choix de la solution : IPBX sur site, IPBX cloud ou hybride",
+      "Raccordement des lignes SIP opérateur et conservation de vos numéros",
+      "Déploiement des postes IP, casques et softphones",
+      "Applications mobiles pour rester joignable en déplacement",
+      "Formation des utilisateurs et support après mise en service",
+    ],
+    benefits: [
+      "Des coûts d'appels et d'abonnements réduits",
+      "Des appels internes gratuits entre tous vos sites",
+      "Une joignabilité au bureau, en télétravail et en déplacement",
+      "Une solution qui évolue avec vos effectifs",
+    ],
+    faq: [
+      {
+        question: "Quelle différence entre téléphonie IP et VoIP ?",
+        answer:
+          "Les deux termes désignent la même chose : la transmission de la voix sur un réseau IP. On parle de VoIP (Voice over IP) pour la technologie et de téléphonie IP pour la solution déployée dans l'entreprise.",
+      },
+      {
+        question: "Peut-on conserver nos numéros actuels ?",
+        answer:
+          "Dans la plupart des cas, oui. Nous accompagnons les démarches auprès de votre opérateur pour conserver vos numéros ou les rediriger vers vos nouvelles lignes SIP.",
+      },
+      {
+        question: "Que se passe-t-il en cas de coupure Internet ?",
+        answer:
+          "Les appels internes continuent de fonctionner sur le réseau local avec un IPBX sur site. Pour les appels externes, nous prévoyons un second accès Internet ou un renvoi automatique vers les mobiles.",
+      },
+    ],
+  },
+  {
+    slug: "installation-ipbx",
+    name: "IPBX & installation d'IPBX",
+    shortName: "Installation IPBX",
+    kicker: "Téléphonie d'entreprise",
+    headline: "Un autocommutateur IP fiable, installé et configuré pour votre entreprise",
+    summary:
+      "L'IPBX est le cœur de votre téléphonie IP : il gère les postes, les lignes et le routage des appels. Nous installons et configurons des IPBX 3CX, Asterisk ou cloud, dimensionnés pour votre nombre d'utilisateurs et de sites.",
+    intro:
+      "Un IPBX (IP Private Branch Exchange) remplace l'ancien autocommutateur téléphonique. Il peut être installé sur un serveur dans vos locaux, sur une machine virtuelle ou hébergé dans le cloud. Nous choisissons avec vous l'architecture la plus adaptée, puis nous réalisons l'installation complète : serveur, licences, lignes SIP, plan de numérotation, postes et règles d'acheminement, avec une sauvegarde de la configuration.",
+    metaTitle: "IPBX & Installation IPBX à Abidjan (3CX, Asterisk)",
+    metaDescription:
+      "Installation d'IPBX à Abidjan : 3CX, Asterisk ou IPBX cloud. Serveur, lignes SIP, plan de numérotation, postes IP et maintenance par Voomnet Technology.",
+    keywords:
+      "IPBX, installation IPBX, IPBX Abidjan, autocommutateur IP, 3CX Côte d'Ivoire, Asterisk entreprise, PABX IP",
+    actions: [
+      "Dimensionnement : nombre d'utilisateurs, d'appels simultanés et de sites",
+      "Installation sur serveur dédié, machine virtuelle ou en cloud",
+      "Configuration des lignes SIP et du plan de numérotation",
+      "Enregistrement et provisionnement automatique des postes IP",
+      "Sécurisation de l'IPBX contre la fraude téléphonique",
+      "Sauvegarde, mises à jour et maintenance",
+    ],
+    benefits: [
+      "Un système téléphonique centralisé pour tous vos sites",
+      "Une administration simple depuis une interface web",
+      "Une sécurité renforcée contre les appels frauduleux",
+    ],
+    faq: [
+      {
+        question: "Quelle différence entre un PABX et un IPBX ?",
+        answer:
+          "Le PABX est l'autocommutateur traditionnel, relié à des postes analogiques ou numériques. L'IPBX fait le même travail sur le réseau IP : il est plus souple, moins coûteux à faire évoluer et offre davantage de fonctionnalités.",
+      },
+      {
+        question: "IPBX sur site ou dans le cloud ?",
+        answer:
+          "L'IPBX sur site garde les appels internes actifs même sans Internet et convient aux sites importants. L'IPBX cloud évite l'achat d'un serveur et convient aux structures multi-sites ou en télétravail. Nous vous conseillons selon votre contexte.",
+      },
+      {
+        question: "Peut-on réutiliser nos anciens téléphones ?",
+        answer:
+          "Les postes analogiques peuvent être conservés grâce à des passerelles. Nous évaluons au cas par cas s'il est plus rentable de les garder ou de passer à des postes IP.",
+      },
+    ],
+  },
+  {
+    slug: "standard-telephonique-ip",
+    name: "Standard téléphonique IP",
+    shortName: "Standard téléphonique IP",
+    kicker: "Accueil téléphonique",
+    headline: "Un accueil téléphonique professionnel, sans appel perdu",
+    summary:
+      "Nous configurons votre standard téléphonique IP pour un accueil efficace : serveur vocal interactif, files d'attente, horaires d'ouverture, renvois, messagerie et statistiques d'appels.",
+    intro:
+      "Le standard téléphonique est souvent le premier contact de vos clients avec votre entreprise. Un standard IP bien configuré oriente chaque appel vers le bon service, gère les pics d'appels sans saturer, informe les appelants en dehors des heures d'ouverture et vous donne une vision claire des appels reçus, traités et manqués.",
+    metaTitle: "Standard Téléphonique IP pour Entreprise | Voomnet",
+    metaDescription:
+      "Standard téléphonique IP à Abidjan : SVI, files d'attente, horaires, renvois, messagerie et statistiques. Un accueil téléphonique professionnel sans appel perdu.",
+    keywords:
+      "standard téléphonique IP, standard téléphonique entreprise Abidjan, serveur vocal interactif, SVI, file d'attente téléphonique, accueil téléphonique",
+    actions: [
+      "Serveur vocal interactif (SVI) avec messages personnalisés",
+      "Files d'attente et répartition des appels entre agents",
+      "Gestion des horaires d'ouverture, jours fériés et fermetures",
+      "Renvois vers les mobiles et messagerie vocale par e-mail",
+      "Enregistrement des appels selon vos besoins",
+      "Tableaux de bord et statistiques d'appels",
+    ],
+    benefits: [
+      "Moins d'appels perdus et des clients mieux orientés",
+      "Une image professionnelle dès le premier contact",
+      "Des indicateurs pour piloter votre accueil",
+    ],
+    faq: [
+      {
+        question: "Qu'est-ce qu'un serveur vocal interactif (SVI) ?",
+        answer:
+          "C'est le menu vocal qui accueille l'appelant (« tapez 1 pour le service commercial… ») et l'oriente automatiquement vers le bon service ou la bonne personne.",
+      },
+      {
+        question: "Peut-on modifier soi-même les messages et les horaires ?",
+        answer:
+          "Oui. Nous vous formons à l'interface d'administration pour mettre à jour les messages d'accueil, les horaires et les renvois sans faire appel à nous.",
+      },
+      {
+        question: "Le standard convient-il à un centre d'appels ?",
+        answer:
+          "Oui. Les files d'attente, la répartition des appels, l'enregistrement et les statistiques permettent de gérer un service client ou un centre d'appels.",
+      },
+    ],
+  },
+  {
+    slug: "telephonie-lan",
+    name: "Téléphonie sur réseau LAN",
+    shortName: "Téléphonie LAN",
+    kicker: "Téléphonie & réseau",
+    headline: "Un réseau local préparé pour une voix claire et sans coupure",
+    summary:
+      "La qualité de la téléphonie IP dépend de votre réseau local. Nous préparons votre LAN pour la voix : switchs PoE, VLAN voix dédié, qualité de service et câblage adapté.",
+    intro:
+      "Hachures, échos, coupures : la plupart des problèmes de téléphonie IP viennent du réseau, pas des téléphones. La voix est sensible à la latence et à la gigue ; elle doit être prioritaire sur les autres flux. Nous auditons et adaptons votre réseau local pour que chaque appel soit clair, en isolant la voix dans un VLAN dédié, en alimentant les postes par PoE et en configurant la qualité de service sur toute la chaîne.",
+    metaTitle: "Téléphonie LAN : Réseau Local pour la Voix sur IP | Voomnet",
+    metaDescription:
+      "Téléphonie LAN à Abidjan : switchs PoE, VLAN voix, QoS et câblage pour une téléphonie IP claire et sans coupure. Audit de réseau avant migration.",
+    keywords:
+      "téléphonie LAN, réseau téléphonie IP, VLAN voix, switch PoE téléphone IP, QoS VoIP, qualité appels VoIP",
+    actions: [
+      "Audit du réseau local avant le passage à la téléphonie IP",
+      "Switchs PoE pour alimenter les postes sans adaptateur",
+      "VLAN voix dédié et attribution automatique aux postes",
+      "Qualité de service (QoS) pour prioriser les flux voix",
+      "Câblage et prises réseau pour chaque poste",
+      "Mesures de latence, de gigue et de perte de paquets",
+    ],
+    benefits: [
+      "Des appels clairs, sans écho ni coupure",
+      "Des postes alimentés et installés simplement",
+      "Une voix protégée même quand le réseau est chargé",
+    ],
+    faq: [
+      {
+        question: "Faut-il un câblage séparé pour les téléphones ?",
+        answer:
+          "Non. Le téléphone IP se branche sur une prise réseau et l'ordinateur peut souvent se brancher derrière le téléphone. C'est la configuration du réseau (VLAN et QoS) qui sépare et protège la voix.",
+      },
+      {
+        question: "Qu'est-ce que le PoE ?",
+        answer:
+          "Le Power over Ethernet permet d'alimenter le téléphone par le câble réseau, sans bloc d'alimentation. Avec un onduleur sur les switchs, les téléphones continuent de fonctionner pendant une coupure de courant.",
+      },
+      {
+        question: "Mes appels VoIP sont de mauvaise qualité, que faire ?",
+        answer:
+          "Nous mesurons la latence, la gigue et les pertes sur votre réseau et sur votre accès Internet, identifions la cause et corrigeons la configuration ou les équipements concernés.",
+      },
+    ],
+  },
+  {
+    slug: "telephonie-dect",
+    name: "Téléphonie DECT IP sans fil",
+    shortName: "Téléphonie DECT",
+    kicker: "Mobilité sur site",
+    headline: "Des téléphones sans fil pour vos équipes mobiles sur site",
+    summary:
+      "La téléphonie DECT IP offre des combinés sans fil reliés à votre IPBX, avec une couverture étendue par plusieurs bases. Idéale pour les entrepôts, hôtels, cliniques, ateliers et grands bureaux.",
+    intro:
+      "Certains collaborateurs ne sont jamais à leur bureau : magasiniers, personnel d'hôtel, soignants, techniciens. La téléphonie DECT leur donne un combiné sans fil qui fonctionne partout sur le site, avec leur numéro et les mêmes fonctions que les postes fixes. Plusieurs bases DECT reliées au réseau couvrent les grands bâtiments, et les appels passent d'une base à l'autre sans coupure.",
+    metaTitle: "Téléphonie DECT IP Sans Fil pour Entreprise | Voomnet",
+    metaDescription:
+      "Téléphonie DECT IP à Abidjan : combinés sans fil, bases multicellulaires et itinérance pour entrepôts, hôtels, cliniques et ateliers. Intégration à votre IPBX.",
+    keywords:
+      "téléphonie DECT, DECT IP, téléphone sans fil entreprise, DECT multicellulaire, téléphonie hôtel Abidjan, combiné DECT",
+    actions: [
+      "Étude de couverture et placement des bases DECT",
+      "Installation de bases multicellulaires reliées au réseau",
+      "Combinés standards, durcis ou adaptés aux milieux exigeants",
+      "Intégration à votre IPBX avec numéros directs",
+      "Itinérance des appels entre les bases sans coupure",
+      "Mesures de couverture après installation",
+    ],
+    benefits: [
+      "Des collaborateurs joignables partout sur le site",
+      "Une couverture radio dédiée à la voix, distincte du Wi-Fi",
+      "Une autonomie importante des combinés",
+    ],
+    faq: [
+      {
+        question: "Pourquoi le DECT plutôt que des téléphones Wi-Fi ?",
+        answer:
+          "Le DECT utilise une bande de fréquences réservée à la voix, sans concurrence avec le Wi-Fi. Il offre en général une meilleure qualité d'appel, une plus grande portée par base et une autonomie plus longue.",
+      },
+      {
+        question: "Combien de bases DECT faut-il ?",
+        answer:
+          "Cela dépend de la surface, des matériaux et du nombre d'appels simultanés. L'étude de couverture permet de placer le bon nombre de bases, sans zone blanche.",
+      },
+      {
+        question: "Les combinés DECT fonctionnent-ils avec notre IPBX ?",
+        answer:
+          "Les bases DECT IP s'enregistrent sur l'IPBX comme des postes SIP. Nous vérifions la compatibilité avant de vous proposer un modèle.",
+      },
+    ],
+  },
+];
+
+export const TELEPHONIE_SERVICE_BY_SLUG = Object.fromEntries(
+  TELEPHONIE_SERVICES.map((s) => [s.slug, s]),
+);
+
+export const TELEPHONIE_FAQ: FaqEntry[] = [
+  {
+    question: "Quelle solution téléphonique choisir pour mon entreprise ?",
+    answer:
+      "Cela dépend de votre nombre d'utilisateurs, de sites et de vos usages (accueil, centre d'appels, mobilité). Nous réalisons un audit gratuit et vous proposons la solution adaptée : IPBX sur site, IPBX cloud, postes fixes, DECT ou softphones.",
+  },
+  {
+    question: "La téléphonie IP est-elle adaptée aux petites entreprises ?",
+    answer:
+      "Oui. Dès quelques postes, la téléphonie IP permet de professionnaliser l'accueil et de réduire les coûts, avec une solution qui grandit avec l'entreprise.",
+  },
+  {
+    question: "Intervenez-vous partout en Côte d'Ivoire ?",
+    answer:
+      "Oui. Basés à Abidjan, nous installons des solutions de téléphonie IP dans toute la Côte d'Ivoire et relions vos agences sur un même standard.",
+  },
+  {
+    question: "Assurez-vous la maintenance de la téléphonie ?",
+    answer:
+      "Oui. Nous proposons la supervision, les mises à jour, l'ajout de postes et l'assistance aux utilisateurs dans le cadre d'un contrat de maintenance.",
+  },
+];
