@@ -34,6 +34,11 @@ const ALL_LINKS: InternalLink[] = [
     description: "Téléphonie IP et VoIP, installation IPBX, standard téléphonique IP et téléphonie DECT.",
   },
   {
+    to: "/videosurveillance",
+    title: "Vidéosurveillance",
+    description: "Caméras IP, installation CCTV, enregistreur NVR, surveillance à distance et maintenance.",
+  },
+  {
     to: "/microsoft-365",
     title: "Microsoft 365",
     description: "Licences Microsoft 365, messagerie professionnelle, Teams et OneDrive, déployés et supportés à Abidjan.",

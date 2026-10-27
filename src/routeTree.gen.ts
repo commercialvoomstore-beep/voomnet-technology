@@ -28,6 +28,8 @@ import { Route as InterconnexionSitesIndexRouteImport } from './routes/interconn
 import { Route as InterconnexionSitesServiceRouteImport } from './routes/interconnexion-sites.$service'
 import { Route as TelephonieEntrepriseIndexRouteImport } from './routes/telephonie-entreprise.index'
 import { Route as TelephonieEntrepriseServiceRouteImport } from './routes/telephonie-entreprise.$service'
+import { Route as VideosurveillanceIndexRouteImport } from './routes/videosurveillance.index'
+import { Route as VideosurveillanceServiceRouteImport } from './routes/videosurveillance.$service'
 import { Route as FormationPoleIndexRouteImport } from './routes/Formation.$pole.index'
 import { Route as FormationPoleModuleRouteImport } from './routes/Formation.$pole.$module'
 
@@ -133,6 +135,17 @@ const TelephonieEntrepriseServiceRoute =
     path: '/telephonie-entreprise/$service',
     getParentRoute: () => rootRouteImport,
   } as any)
+const VideosurveillanceIndexRoute = VideosurveillanceIndexRouteImport.update({
+  id: '/videosurveillance/',
+  path: '/videosurveillance/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VideosurveillanceServiceRoute =
+  VideosurveillanceServiceRouteImport.update({
+    id: '/videosurveillance/$service',
+    path: '/videosurveillance/$service',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const FormationPoleIndexRoute = FormationPoleIndexRouteImport.update({
   id: '/Formation/$pole/',
   path: '/Formation/$pole/',
@@ -161,9 +174,11 @@ export interface FileRoutesByFullPath {
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
+  '/videosurveillance/$service': typeof VideosurveillanceServiceRoute
   '/infrastructure-reseaux/': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites/': typeof InterconnexionSitesIndexRoute
   '/telephonie-entreprise/': typeof TelephonieEntrepriseIndexRoute
+  '/videosurveillance/': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
   '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
@@ -184,9 +199,11 @@ export interface FileRoutesByTo {
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
+  '/videosurveillance/$service': typeof VideosurveillanceServiceRoute
   '/infrastructure-reseaux': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites': typeof InterconnexionSitesIndexRoute
   '/telephonie-entreprise': typeof TelephonieEntrepriseIndexRoute
+  '/videosurveillance': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
   '/Formation/$pole': typeof FormationPoleIndexRoute
 }
@@ -208,9 +225,11 @@ export interface FileRoutesById {
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
+  '/videosurveillance/$service': typeof VideosurveillanceServiceRoute
   '/infrastructure-reseaux/': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites/': typeof InterconnexionSitesIndexRoute
   '/telephonie-entreprise/': typeof TelephonieEntrepriseIndexRoute
+  '/videosurveillance/': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
   '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
@@ -233,9 +252,11 @@ export interface FileRouteTypes {
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
     | '/telephonie-entreprise/$service'
+    | '/videosurveillance/$service'
     | '/infrastructure-reseaux/'
     | '/interconnexion-sites/'
     | '/telephonie-entreprise/'
+    | '/videosurveillance/'
     | '/Formation/$pole/$module'
     | '/Formation/$pole/'
   fileRoutesByTo: FileRoutesByTo
@@ -256,9 +277,11 @@ export interface FileRouteTypes {
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
     | '/telephonie-entreprise/$service'
+    | '/videosurveillance/$service'
     | '/infrastructure-reseaux'
     | '/interconnexion-sites'
     | '/telephonie-entreprise'
+    | '/videosurveillance'
     | '/Formation/$pole/$module'
     | '/Formation/$pole'
   id:
@@ -279,9 +302,11 @@ export interface FileRouteTypes {
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
     | '/telephonie-entreprise/$service'
+    | '/videosurveillance/$service'
     | '/infrastructure-reseaux/'
     | '/interconnexion-sites/'
     | '/telephonie-entreprise/'
+    | '/videosurveillance/'
     | '/Formation/$pole/$module'
     | '/Formation/$pole/'
   fileRoutesById: FileRoutesById
@@ -303,9 +328,11 @@ export interface RootRouteChildren {
   InfrastructureReseauxServiceRoute: typeof InfrastructureReseauxServiceRoute
   InterconnexionSitesServiceRoute: typeof InterconnexionSitesServiceRoute
   TelephonieEntrepriseServiceRoute: typeof TelephonieEntrepriseServiceRoute
+  VideosurveillanceServiceRoute: typeof VideosurveillanceServiceRoute
   InfrastructureReseauxIndexRoute: typeof InfrastructureReseauxIndexRoute
   InterconnexionSitesIndexRoute: typeof InterconnexionSitesIndexRoute
   TelephonieEntrepriseIndexRoute: typeof TelephonieEntrepriseIndexRoute
+  VideosurveillanceIndexRoute: typeof VideosurveillanceIndexRoute
   FormationPoleModuleRoute: typeof FormationPoleModuleRoute
   FormationPoleIndexRoute: typeof FormationPoleIndexRoute
 }
@@ -445,6 +472,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof TelephonieEntrepriseServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/videosurveillance/': {
+      id: '/videosurveillance/'
+      path: '/videosurveillance'
+      fullPath: '/videosurveillance/'
+      preLoaderRoute: typeof VideosurveillanceIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/videosurveillance/$service': {
+      id: '/videosurveillance/$service'
+      path: '/videosurveillance/$service'
+      fullPath: '/videosurveillance/$service'
+      preLoaderRoute: typeof VideosurveillanceServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/Formation/$pole/': {
       id: '/Formation/$pole/'
       path: '/Formation/$pole'
@@ -479,9 +520,11 @@ const rootRouteChildren: RootRouteChildren = {
   InfrastructureReseauxServiceRoute: InfrastructureReseauxServiceRoute,
   InterconnexionSitesServiceRoute: InterconnexionSitesServiceRoute,
   TelephonieEntrepriseServiceRoute: TelephonieEntrepriseServiceRoute,
+  VideosurveillanceServiceRoute: VideosurveillanceServiceRoute,
   InfrastructureReseauxIndexRoute: InfrastructureReseauxIndexRoute,
   InterconnexionSitesIndexRoute: InterconnexionSitesIndexRoute,
   TelephonieEntrepriseIndexRoute: TelephonieEntrepriseIndexRoute,
+  VideosurveillanceIndexRoute: VideosurveillanceIndexRoute,
   FormationPoleModuleRoute: FormationPoleModuleRoute,
   FormationPoleIndexRoute: FormationPoleIndexRoute,
 }
