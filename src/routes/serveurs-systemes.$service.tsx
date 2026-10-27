@@ -58,6 +58,7 @@ function ServeursSystemesServicePage() {
   }
 
   return (
+    <>
     <DetailPage
       kicker={service.kicker}
       title={service.name}
@@ -99,5 +100,7 @@ function ServeursSystemesServicePage() {
         </div>
       </div>
     </DetailPage>
+    <InternalLinks currentPath="/serveurs-systemes" relatedPaths={["/infrastructure-reseaux", "/interconnexion-sites", "/infogerance"]} />
+    </>
   );
 }
