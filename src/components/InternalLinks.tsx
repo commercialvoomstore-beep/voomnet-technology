@@ -19,6 +19,11 @@ const ALL_LINKS: InternalLink[] = [
     description: "Sites vitrines, boutiques en ligne et acquisition SEO, SEA, GEO, IAO, GOA.",
   },
   {
+    to: "/infrastructure-reseaux",
+    title: "Infrastructure & réseaux",
+    description: "Installation réseau, câblage Cat6A, fibre optique, Wi-Fi entreprise, baies et maintenance réseau.",
+  },
+  {
     to: "/microsoft-365",
     title: "Microsoft 365",
     description: "Licences Microsoft 365, messagerie professionnelle, Teams et OneDrive, déployés et supportés à Abidjan.",

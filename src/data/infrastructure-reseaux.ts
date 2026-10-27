@@ -1,0 +1,478 @@
+export type FaqEntry = { question: string; answer: string };
+
+export type NetworkService = {
+  slug: string;
+  name: string;
+  shortName: string;
+  kicker: string;
+  headline: string;
+  summary: string;
+  intro: string;
+  metaTitle: string;
+  metaDescription: string;
+  keywords: string;
+  actions: string[];
+  benefits: string[];
+  faq: FaqEntry[];
+};
+
+export const NETWORK_SERVICES: NetworkService[] = [
+  {
+    slug: "installation-reseau-informatique",
+    name: "Installation de réseau informatique",
+    shortName: "Installation réseau",
+    kicker: "Infrastructure & réseaux",
+    headline: "Un réseau informatique d'entreprise conçu, installé et documenté de A à Z",
+    summary:
+      "Voomnet Technology réalise l'installation de réseaux informatiques clés en main pour les bureaux, commerces, entrepôts et sites industriels à Abidjan et partout en Côte d'Ivoire.",
+    intro:
+      "Une installation réseau réussie commence par une étude du site et des usages : nombre de postes, téléphonie IP, vidéosurveillance, Wi-Fi, besoins futurs. Nous dimensionnons ensuite le câblage, les équipements actifs et la baie, puis nous livrons un réseau testé, étiqueté et documenté, prêt à évoluer avec votre entreprise.",
+    metaTitle: "Installation Réseau Informatique à Abidjan | Voomnet",
+    metaDescription:
+      "Installation de réseau informatique clé en main à Abidjan : étude, câblage, switchs, Wi-Fi, baie et configuration. Réseau testé et documenté. Devis sous 48h.",
+    keywords:
+      "installation réseau informatique, installation réseau informatique Abidjan, installation réseau entreprise Côte d'Ivoire, mise en place réseau bureau",
+    actions: [
+      "Visite technique et relevé des besoins (postes, imprimantes, caméras, téléphonie IP, Wi-Fi)",
+      "Conception de l'architecture et plan d'implantation des prises et équipements",
+      "Câblage structuré cuivre et fibre, pose des goulottes et chemins de câbles",
+      "Fourniture et installation des switchs, routeurs, pare-feu et bornes Wi-Fi",
+      "Installation et organisation de la baie informatique",
+      "Configuration, tests de chaque lien et remise du dossier technique",
+    ],
+    benefits: [
+      "Un interlocuteur unique du câblage à la mise en service",
+      "Un réseau dimensionné pour vos usages actuels et votre croissance",
+      "Une documentation complète : plans, repérage des prises, configurations",
+      "Un démarrage sans coupure grâce à une bascule planifiée",
+    ],
+    faq: [
+      {
+        question: "Combien de temps dure l'installation d'un réseau informatique ?",
+        answer:
+          "Pour un bureau de 10 à 30 postes, comptez généralement quelques jours entre le câblage, l'installation des équipements et les tests. Le planning précis est fixé après la visite technique, selon la surface et l'accessibilité des locaux.",
+      },
+      {
+        question: "Pouvez-vous intervenir dans des locaux déjà occupés ?",
+        answer:
+          "Oui. Nous organisons les travaux par zones ou en dehors des heures d'activité afin de limiter la gêne pour vos équipes et d'éviter toute coupure de service.",
+      },
+      {
+        question: "Fournissez-vous le matériel réseau ?",
+        answer:
+          "Oui, nous fournissons et installons les switchs, routeurs, pare-feu, bornes Wi-Fi, baies et accessoires de câblage, en sélectionnant des équipements professionnels adaptés à votre budget.",
+      },
+    ],
+  },
+  {
+    slug: "reseau-lan",
+    name: "Réseau LAN d'entreprise",
+    shortName: "Réseau LAN",
+    kicker: "Infrastructure & réseaux",
+    headline: "Un réseau local rapide, segmenté et fiable pour vos équipes",
+    summary:
+      "Nous concevons et déployons des réseaux LAN d'entreprise performants : switchs administrables, VLAN, PoE, redondance et supervision, pour des échanges rapides et sécurisés entre vos postes, serveurs et équipements.",
+    intro:
+      "Le réseau local (LAN) relie l'ensemble de vos postes de travail, serveurs, imprimantes, téléphones IP et caméras. Un LAN mal conçu se traduit par des lenteurs, des coupures et des failles de sécurité. Nous construisons une architecture hiérarchisée et segmentée, capable d'absorber la croissance de votre activité.",
+    metaTitle: "Réseau LAN d'Entreprise à Abidjan : Conception & Déploiement",
+    metaDescription:
+      "Conception et déploiement de réseaux LAN à Abidjan : switchs administrables, VLAN, PoE, redondance et supervision. Un réseau local rapide et sécurisé.",
+    keywords:
+      "réseau LAN, réseau LAN entreprise, réseau local Abidjan, switch administrable, VLAN entreprise Côte d'Ivoire",
+    actions: [
+      "Architecture LAN hiérarchisée (cœur, distribution, accès) adaptée à la taille du site",
+      "Déploiement de switchs administrables et PoE pour téléphones IP, bornes Wi-Fi et caméras",
+      "Segmentation en VLAN : utilisateurs, invités, VoIP, vidéosurveillance, serveurs",
+      "Liens redondants et agrégation pour éviter les points de défaillance uniques",
+      "Interconnexion des étages et bâtiments en fibre optique",
+      "Supervision des ports, du trafic et des équipements",
+    ],
+    benefits: [
+      "Des transferts rapides et une meilleure qualité des appels et visioconférences",
+      "Une sécurité renforcée grâce à l'isolement des flux sensibles",
+      "Des incidents localisés plus vite et un réseau plus simple à administrer",
+    ],
+    faq: [
+      {
+        question: "Quelle est la différence entre un réseau LAN et un réseau WAN ?",
+        answer:
+          "Le LAN est le réseau local d'un site (bureaux, bâtiment). Le WAN relie plusieurs sites distants entre eux, par exemple votre siège d'Abidjan et vos agences en région, via des liaisons opérateur ou des VPN.",
+      },
+      {
+        question: "Pourquoi segmenter son réseau en VLAN ?",
+        answer:
+          "Les VLAN séparent logiquement les flux (invités, téléphonie, caméras, serveurs). Une machine compromise ne voit pas tout le réseau, la qualité de la téléphonie est préservée et l'administration devient plus claire.",
+      },
+      {
+        question: "Mon réseau actuel est lent : pouvez-vous l'auditer ?",
+        answer:
+          "Oui. Nous analysons le câblage, les switchs, la configuration et le trafic pour identifier les goulots d'étranglement, puis nous proposons un plan de correction chiffré.",
+      },
+    ],
+  },
+  {
+    slug: "wifi-professionnel",
+    name: "Réseau Wi-Fi professionnel",
+    shortName: "Wi-Fi professionnel",
+    kicker: "Wi-Fi entreprise",
+    headline: "Un Wi-Fi d'entreprise stable, sécurisé et sans zone blanche",
+    summary:
+      "Voomnet Technology déploie des réseaux Wi-Fi professionnels pour les bureaux, hôtels, écoles, cliniques et entrepôts : étude de couverture, bornes gérées centralement, accès invités et sécurité WPA3.",
+    intro:
+      "Une box grand public ne suffit pas à couvrir une entreprise. Un Wi-Fi professionnel repose sur plusieurs bornes coordonnées, placées à partir d'une étude de couverture, alimentées en PoE et administrées depuis une console unique. Vos collaborateurs se déplacent sans coupure, vos visiteurs disposent d'un accès isolé et vous gardez le contrôle sur les usages.",
+    metaTitle: "Wi-Fi Professionnel & Wi-Fi Entreprise à Abidjan | Voomnet",
+    metaDescription:
+      "Installation de Wi-Fi professionnel à Abidjan : étude de couverture, bornes Wi-Fi 6/7, roaming, portail invités et sécurité WPA3. Wi-Fi entreprise sans zone blanche.",
+    keywords:
+      "réseau Wi-Fi professionnel, Wi-Fi entreprise, Wi-Fi entreprise Abidjan, borne Wi-Fi professionnelle, Wi-Fi hôtel Côte d'Ivoire, portail captif",
+    actions: [
+      "Étude de couverture radio et plan de placement des bornes",
+      "Installation de bornes Wi-Fi 6, 6E ou 7 alimentées en PoE",
+      "Contrôle centralisé et roaming transparent entre les bornes",
+      "Réseaux séparés collaborateurs / invités avec portail captif",
+      "Sécurité WPA3, authentification 802.1X et filtrage",
+      "Mesures après installation et ajustement des puissances et canaux",
+    ],
+    benefits: [
+      "Une connexion stable dans tous vos espaces, y compris en forte densité",
+      "Un accès invités isolé de votre réseau interne",
+      "Une gestion simple depuis une console unique",
+      "Une solution adaptée aux hôtels, restaurants, écoles et espaces de coworking",
+    ],
+    faq: [
+      {
+        question: "Combien de bornes Wi-Fi faut-il pour mes locaux ?",
+        answer:
+          "Cela dépend de la surface, des murs, du nombre d'utilisateurs simultanés et des usages. C'est précisément l'objet de l'étude de couverture : elle évite les zones blanches comme le surinvestissement.",
+      },
+      {
+        question: "Peut-on proposer un Wi-Fi invités sans risque pour notre réseau ?",
+        answer:
+          "Oui. Le réseau invités est isolé dans un VLAN dédié avec un portail captif, une limitation de débit et une durée de connexion paramétrables. Les visiteurs n'accèdent jamais à vos postes ni à vos serveurs.",
+      },
+      {
+        question: "Quelle différence entre Wi-Fi 6 et Wi-Fi 7 ?",
+        answer:
+          "Le Wi-Fi 6 gère déjà très bien les environnements denses. Le Wi-Fi 7 augmente encore les débits et réduit la latence. Nous vous conseillons la norme la plus pertinente selon vos usages et votre budget.",
+      },
+    ],
+  },
+  {
+    slug: "cablage-informatique",
+    name: "Câblage informatique & câblage structuré",
+    shortName: "Câblage informatique",
+    kicker: "Câblage réseau",
+    headline: "Un câblage structuré propre, certifié et pensé pour durer",
+    summary:
+      "Nous réalisons le câblage informatique de vos bureaux et bâtiments : prises RJ45, chemins de câbles, brassage en baie, repérage et recette, dans le respect des normes de câblage structuré.",
+    intro:
+      "Le câblage est la fondation physique de votre réseau : il reste en place 15 à 20 ans alors que les équipements changent plusieurs fois. Un câblage structuré bien conçu évite les pannes intermittentes, facilite les déménagements de postes et supporte les débits de demain. Nous intervenons aussi bien en construction neuve qu'en rénovation ou remise en ordre d'un câblage existant.",
+    metaTitle: "Câblage Informatique & Réseau à Abidjan | Voomnet",
+    metaDescription:
+      "Câblage informatique structuré à Abidjan : prises RJ45, Cat6/Cat6A, fibre, baie de brassage, repérage et recette. Un câblage réseau propre et durable.",
+    keywords:
+      "câblage informatique, câblage informatique Abidjan, câblage réseau, câblage structuré Côte d'Ivoire, prise RJ45, brassage baie",
+    actions: [
+      "Relevé des besoins et plan de câblage par bureau et par étage",
+      "Pose de câbles cuivre Cat6 ou Cat6A et de liaisons fibre optique",
+      "Installation des prises RJ45, goulottes, chemins de câbles et passages",
+      "Raccordement sur panneaux de brassage en baie",
+      "Repérage normalisé de chaque prise et de chaque port",
+      "Recette et tests de chaque lien avec rapport remis au client",
+      "Remise en ordre et rangement de baies existantes",
+    ],
+    benefits: [
+      "Moins de pannes physiques et des débits garantis",
+      "Des changements de postes réalisés en quelques minutes au brassage",
+      "Un câblage prêt pour les futures évolutions du réseau",
+    ],
+    faq: [
+      {
+        question: "Faut-il choisir du Cat6 ou du Cat6A ?",
+        answer:
+          "Le Cat6 suffit pour du 1 Gb/s jusqu'au poste. Le Cat6A supporte le 10 Gb/s sur 100 mètres et convient mieux aux bornes Wi-Fi récentes et aux installations conçues pour durer. Nous vous conseillons selon vos usages et votre budget.",
+      },
+      {
+        question: "Pouvez-vous reprendre un câblage existant désorganisé ?",
+        answer:
+          "Oui. Nous identifions et testons les liens existants, remplaçons les câbles défectueux, réorganisons le brassage et étiquetons l'ensemble pour repartir sur une base saine.",
+      },
+      {
+        question: "Les liens sont-ils testés après installation ?",
+        answer:
+          "Oui, chaque lien est testé à la fin du chantier et les résultats vous sont remis avec le plan de repérage des prises.",
+      },
+    ],
+  },
+  {
+    slug: "cablage-reseau-cat6a",
+    name: "Câblage réseau Cat6A",
+    shortName: "Câblage Cat6A",
+    kicker: "Câblage réseau",
+    headline: "Le câblage cuivre Cat6A pour un réseau 10 Gb/s prêt pour l'avenir",
+    summary:
+      "Voomnet Technology installe du câblage réseau Cat6A blindé pour les entreprises, data centers et bâtiments neufs à Abidjan : jusqu'à 10 Gb/s sur 100 mètres, idéal pour le Wi-Fi récent et le PoE haute puissance.",
+    intro:
+      "La catégorie 6A (Classe EA) est aujourd'hui la référence pour un câblage cuivre durable. Avec une bande passante de 500 MHz, elle transporte le 10GBASE-T sur un lien complet de 100 mètres, résiste mieux aux perturbations électromagnétiques et dissipe mieux la chaleur des alimentations PoE. C'est le choix recommandé pour les bâtiments neufs, les salles serveurs et l'alimentation des bornes Wi-Fi 6E et 7.",
+    metaTitle: "Câblage Réseau Cat6A à Abidjan : 10 Gb/s | Voomnet",
+    metaDescription:
+      "Installation de câblage réseau Cat6A à Abidjan : 10 Gb/s sur 100 m, blindage, PoE haute puissance, recette et repérage. Le câblage cuivre prêt pour l'avenir.",
+    keywords:
+      "câblage réseau Cat6A, câble Cat6A, câblage Cat6A Abidjan, câblage 10 Gigabit, câblage blindé Côte d'Ivoire",
+    actions: [
+      "Fourniture et pose de câble Cat6A blindé (F/UTP ou S/FTP)",
+      "Prises RJ45 et panneaux de brassage Cat6A de même catégorie",
+      "Respect des rayons de courbure, des longueurs et de la séparation avec les courants forts",
+      "Mise à la terre et continuité du blindage",
+      "Tests de chaque lien et rapport de recette",
+      "Repérage normalisé et plan de câblage",
+    ],
+    benefits: [
+      "Des débits jusqu'à 10 Gb/s sur chaque prise",
+      "Une meilleure immunité aux perturbations électriques",
+      "Un support optimal du PoE pour bornes Wi-Fi, caméras et téléphones IP",
+      "Un investissement durable pour les 15 à 20 prochaines années",
+    ],
+    faq: [
+      {
+        question: "Le Cat6A est-il beaucoup plus cher que le Cat6 ?",
+        answer:
+          "Le câble et la connectique Cat6A coûtent plus cher et demandent plus de soin à la pose, mais la main-d'œuvre représente une grande partie du coût total. Sur la durée de vie du câblage, le surcoût reste modéré au regard des débits gagnés.",
+      },
+      {
+        question: "Tous les composants doivent-ils être en Cat6A ?",
+        answer:
+          "Oui. Un lien n'atteint les performances Cat6A que si le câble, les prises, les panneaux et les cordons sont de la même catégorie et posés selon les règles de l'art.",
+      },
+      {
+        question: "Le Cat6A remplace-t-il la fibre optique ?",
+        answer:
+          "Non, ils sont complémentaires. Le Cat6A dessert les postes et bornes sur 100 mètres maximum, la fibre relie les baies entre étages et bâtiments sur de plus longues distances.",
+      },
+    ],
+  },
+  {
+    slug: "fibre-optique",
+    name: "Fibre optique d'entreprise",
+    shortName: "Fibre optique",
+    kicker: "Câblage réseau",
+    headline: "Des liaisons fibre optique pour relier vos étages, bâtiments et sites",
+    summary:
+      "Nous installons des liaisons fibre optique multimode et monomode pour interconnecter vos baies, étages et bâtiments : tirage, soudure par fusion, tiroirs optiques et mesures de recette.",
+    intro:
+      "Au-delà de 100 mètres, ou dès qu'il faut relier deux bâtiments, la fibre optique s'impose. Elle offre des débits très élevés, n'est pas sensible aux perturbations électriques et isole galvaniquement les bâtiments, un atout face aux surtensions et à la foudre. Nous réalisons des rocades fibre entre étages, des liaisons inter-bâtiments sur campus, sites industriels et hôtels, ainsi que le raccordement de vos baies.",
+    metaTitle: "Installation Fibre Optique Entreprise à Abidjan | Voomnet",
+    metaDescription:
+      "Fibre optique d'entreprise à Abidjan : rocades entre étages, liaisons inter-bâtiments, soudure par fusion, tiroirs optiques et mesures de recette.",
+    keywords:
+      "fibre optique, fibre optique entreprise Abidjan, installation fibre optique Côte d'Ivoire, soudure fibre optique, liaison inter-bâtiments",
+    actions: [
+      "Étude des distances et choix multimode (OM3, OM4) ou monomode (OS2)",
+      "Tirage en chemins de câbles, fourreaux ou en aérien selon le site",
+      "Soudure par fusion des connecteurs",
+      "Installation de tiroirs optiques et jarretières en baie",
+      "Mesures de recette par photométrie et réflectométrie",
+      "Intégration avec les switchs et modules SFP",
+    ],
+    benefits: [
+      "Des débits élevés et évolutifs sur de longues distances",
+      "Une insensibilité aux perturbations électriques",
+      "Une protection de vos bâtiments contre la propagation des surtensions",
+    ],
+    faq: [
+      {
+        question: "Quelle différence entre fibre multimode et monomode ?",
+        answer:
+          "La fibre multimode (OM3, OM4) convient aux distances courtes à moyennes, typiquement à l'intérieur d'un bâtiment. La monomode (OS2) couvre plusieurs kilomètres et sert aux liaisons longues ou inter-bâtiments.",
+      },
+      {
+        question: "Proposez-vous l'abonnement Internet fibre ?",
+        answer:
+          "L'accès Internet est fourni par un opérateur. Nous vous accompagnons pour choisir l'offre, puis nous raccordons et configurons votre routeur et votre pare-feu. Pour les sites isolés, une solution satellite peut aussi être étudiée.",
+      },
+      {
+        question: "Comment vérifiez-vous la qualité d'une liaison fibre ?",
+        answer:
+          "Chaque liaison est mesurée en fin de chantier : atténuation et réflectométrie. Les résultats sont consignés dans le rapport de recette.",
+      },
+    ],
+  },
+  {
+    slug: "baie-informatique",
+    name: "Baie informatique & installation de baie réseau",
+    shortName: "Baie informatique",
+    kicker: "Infrastructure & réseaux",
+    headline: "Des baies informatiques organisées, ventilées et sécurisées",
+    summary:
+      "Voomnet Technology fournit et installe vos baies informatiques et baies réseau : choix du format, brassage, alimentation électrique, onduleur, ventilation et rangement, pour une salle technique fiable et lisible.",
+    intro:
+      "La baie concentre vos équipements critiques : switchs, routeur, pare-feu, serveurs, NVR et panneaux de brassage. Une baie surchargée, mal ventilée ou mal alimentée multiplie les pannes et rend chaque intervention risquée. Nous dimensionnons la baie selon vos équipements et votre croissance, puis nous organisons le brassage et l'alimentation pour une exploitation sereine.",
+    metaTitle: "Baie Informatique & Installation Baie Réseau à Abidjan",
+    metaDescription:
+      "Fourniture et installation de baie informatique et baie réseau à Abidjan : brassage, PDU, onduleur, ventilation, rangement et repérage. Devis sous 48h.",
+    keywords:
+      "baie informatique, installation baie réseau, baie réseau Abidjan, armoire informatique Côte d'Ivoire, baie de brassage, rack 19 pouces",
+    actions: [
+      "Dimensionnement de la baie : hauteur en U, profondeur, murale ou au sol",
+      "Installation et fixation de la baie 19 pouces",
+      "Panneaux de brassage, passe-câbles et cordons de longueur adaptée",
+      "Alimentation électrique : bandeaux PDU et onduleur dimensionné",
+      "Ventilation, gestion thermique et fermeture à clé",
+      "Rangement, repérage et documentation de la baie existante",
+    ],
+    benefits: [
+      "Des équipements protégés contre la chaleur, la poussière et les coupures",
+      "Des interventions plus rapides grâce à un brassage lisible",
+      "Un local technique propre et prêt pour les extensions",
+    ],
+    faq: [
+      {
+        question: "Quelle taille de baie choisir ?",
+        answer:
+          "La hauteur, exprimée en U, dépend du nombre de panneaux de brassage, de switchs et de serveurs, avec une réserve pour les évolutions. Une baie murale suffit souvent pour un petit bureau ; une baie au sol s'impose dès qu'il y a des serveurs.",
+      },
+      {
+        question: "Un onduleur est-il indispensable ?",
+        answer:
+          "Avec les micro-coupures et délestages, l'onduleur protège vos équipements et laisse le temps d'un arrêt propre ou d'un relais par groupe électrogène. Nous le dimensionnons selon la consommation de la baie.",
+      },
+      {
+        question: "Pouvez-vous ranger une baie existante ?",
+        answer:
+          "Oui. Nous réalisons des remises en ordre complètes : identification des liens, remplacement des cordons, organisation du brassage et étiquetage, en planifiant l'intervention pour limiter les coupures.",
+      },
+    ],
+  },
+  {
+    slug: "configuration-reseau",
+    name: "Configuration réseau",
+    shortName: "Configuration réseau",
+    kicker: "Infrastructure & réseaux",
+    headline: "Des équipements réseau configurés avec méthode et sécurité",
+    summary:
+      "Nous configurons vos routeurs, pare-feu, switchs et bornes Wi-Fi : VLAN, routage, VPN, DHCP, DNS, qualité de service et règles de sécurité, avec une documentation claire de chaque paramètre.",
+    intro:
+      "Du matériel haut de gamme mal configuré offre de mauvaises performances et des failles de sécurité. La configuration réseau consiste à traduire vos besoins en règles précises : qui accède à quoi, quels flux sont prioritaires, comment relier vos sites et vos collaborateurs à distance. Nous appliquons les bonnes pratiques de sécurité et sauvegardons chaque configuration.",
+    metaTitle: "Configuration Réseau Entreprise à Abidjan | Voomnet",
+    metaDescription:
+      "Configuration réseau à Abidjan : routeurs, pare-feu, switchs, VLAN, VPN, DHCP, DNS et QoS. Paramétrage sécurisé et documenté par Voomnet Technology.",
+    keywords:
+      "configuration réseau, configuration routeur entreprise, configuration pare-feu Abidjan, configuration VLAN, VPN entreprise Côte d'Ivoire",
+    actions: [
+      "Plan d'adressage IP, DHCP et DNS",
+      "Configuration des VLAN et du routage inter-VLAN",
+      "Paramétrage du pare-feu et des règles de filtrage",
+      "VPN site à site et accès distant pour le télétravail",
+      "Qualité de service (QoS) pour la téléphonie IP et la visioconférence",
+      "Basculement sur une seconde connexion Internet",
+      "Sauvegarde et documentation des configurations",
+    ],
+    benefits: [
+      "Un réseau plus sûr, fermé par défaut et ouvert seulement au nécessaire",
+      "Des flux prioritaires toujours fluides",
+      "Des sites et des collaborateurs nomades reliés de façon sécurisée",
+      "Une remise en service rapide grâce aux configurations sauvegardées",
+    ],
+    faq: [
+      {
+        question: "Intervenez-vous sur du matériel que nous possédons déjà ?",
+        answer:
+          "Oui. Nous reprenons la configuration de vos équipements existants, sous réserve qu'ils soient encore supportés par leur constructeur, et nous vous signalons ceux qu'il vaut mieux remplacer.",
+      },
+      {
+        question: "Peut-on configurer un accès distant pour le télétravail ?",
+        answer:
+          "Oui, nous mettons en place un VPN d'accès distant avec authentification forte, afin que vos collaborateurs accèdent aux ressources de l'entreprise de façon sécurisée.",
+      },
+      {
+        question: "Comment éviter qu'une panne Internet bloque l'activité ?",
+        answer:
+          "Nous configurons un basculement automatique vers une seconde connexion (autre opérateur, 4G/5G ou satellite) pour maintenir l'accès aux services essentiels.",
+      },
+    ],
+  },
+  {
+    slug: "maintenance-reseau",
+    name: "Maintenance réseau",
+    shortName: "Maintenance réseau",
+    kicker: "Infrastructure & réseaux",
+    headline: "Un réseau surveillé, entretenu et réparé rapidement",
+    summary:
+      "Nos contrats de maintenance réseau couvrent la supervision, la maintenance préventive, les mises à jour de sécurité et le dépannage de vos équipements, à Abidjan et en Côte d'Ivoire.",
+    intro:
+      "Un réseau se dégrade avec le temps : firmwares obsolètes, ports défectueux, câbles endommagés, configurations modifiées sans suivi. La maintenance réseau anticipe ces problèmes et garantit une intervention rapide en cas d'incident. Nous adaptons le contrat à la criticité de votre activité, du simple dépannage à la supervision continue.",
+    metaTitle: "Maintenance Réseau Informatique à Abidjan | Voomnet",
+    metaDescription:
+      "Maintenance réseau à Abidjan : supervision, maintenance préventive, mises à jour, dépannage sur site et à distance. Contrats adaptés à votre activité.",
+    keywords:
+      "maintenance réseau, maintenance réseau informatique Abidjan, dépannage réseau entreprise, contrat maintenance réseau Côte d'Ivoire, supervision réseau",
+    actions: [
+      "Supervision des équipements et alertes en cas d'anomalie",
+      "Maintenance préventive : visites, contrôle des baies et des onduleurs",
+      "Mises à jour des firmwares et correctifs de sécurité",
+      "Dépannage à distance et intervention sur site",
+      "Remplacement de matériel défectueux",
+      "Rapports d'état et recommandations d'évolution",
+    ],
+    benefits: [
+      "Moins d'interruptions grâce à la détection précoce des pannes",
+      "Des équipements à jour et mieux protégés",
+      "Un budget informatique prévisible",
+      "Une équipe qui connaît votre réseau et intervient vite",
+    ],
+    faq: [
+      {
+        question: "Quels types de contrats de maintenance proposez-vous ?",
+        answer:
+          "Nous proposons des interventions ponctuelles et des contrats annuels avec maintenance préventive, supervision et délais d'intervention définis selon vos besoins. Le contenu est précisé dans le devis.",
+      },
+      {
+        question: "Pouvez-vous maintenir un réseau installé par un autre prestataire ?",
+        answer:
+          "Oui. Nous commençons par un audit pour inventorier et documenter l'existant, puis nous prenons le relais de la maintenance.",
+      },
+      {
+        question: "Intervenez-vous en dehors d'Abidjan ?",
+        answer:
+          "Oui, nous intervenons partout en Côte d'Ivoire. De nombreux incidents sont aussi résolus à distance, sans attendre un déplacement.",
+      },
+    ],
+  },
+];
+
+export const NETWORK_SERVICE_BY_SLUG = Object.fromEntries(NETWORK_SERVICES.map((s) => [s.slug, s]));
+
+export const NETWORK_FAQ: FaqEntry[] = [
+  {
+    question: "Qu'est-ce qu'un intégrateur réseau ?",
+    answer:
+      "Un intégrateur réseau conçoit, fournit, installe et configure l'ensemble de l'infrastructure réseau d'une entreprise : câblage, fibre, baies, switchs, Wi-Fi, routeurs et pare-feu. Il assure ensuite la maintenance. Avec Voomnet Technology, vous avez un seul interlocuteur pour tout le projet.",
+  },
+  {
+    question: "Intervenez-vous partout en Côte d'Ivoire ?",
+    answer:
+      "Oui. Notre équipe est basée à Abidjan (Cocody Angré) et intervient dans toute la Côte d'Ivoire, pour un site unique comme pour des agences multi-sites.",
+  },
+  {
+    question: "Comment obtenir un devis pour mon infrastructure réseau ?",
+    answer:
+      "Contactez-nous par téléphone ou via le formulaire. Après une visite technique gratuite ou un échange sur plans, nous vous remettons un devis détaillé sous 48h ouvrées.",
+  },
+  {
+    question: "Travaillez-vous sur des bâtiments neufs comme existants ?",
+    answer:
+      "Oui. Nous intervenons dès la conception sur les bâtiments neufs, et en rénovation ou extension sur des locaux occupés, en planifiant les travaux pour limiter les coupures.",
+  },
+];
+
+export function faqJsonLd(faq: FaqEntry[]) {
+  return JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((entry) => ({
+      "@type": "Question",
+      name: entry.question,
+      acceptedAnswer: { "@type": "Answer", text: entry.answer },
+    })),
+  });
+}

@@ -1,0 +1,105 @@
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { DetailPage } from "@/components/DetailPage";
+import { FaqList } from "@/components/FaqList";
+import {
+  NETWORK_SERVICE_BY_SLUG,
+  NETWORK_SERVICES,
+  faqJsonLd,
+} from "@/data/infrastructure-reseaux";
+
+const BASE_URL = "https://voomnettechnology.ci";
+
+export const Route = createFileRoute("/infrastructure-reseaux/$service")({
+  head: ({ params }) => {
+    const service = NETWORK_SERVICE_BY_SLUG[params.service];
+    if (!service) {
+      return { meta: [{ title: "Infrastructure & réseaux | Voomnet Technology" }] };
+    }
+    const url = `${BASE_URL}/infrastructure-reseaux/${service.slug}`;
+    return {
+      meta: [
+        { title: service.metaTitle },
+        { name: "description", content: service.metaDescription },
+        { name: "keywords", content: service.keywords },
+        { property: "og:title", content: service.metaTitle },
+        { property: "og:description", content: service.metaDescription },
+        { property: "og:type", content: "article" },
+        { property: "og:url", content: url },
+        { property: "og:image", content: `${BASE_URL}/images/infogerance-africa.jpg` },
+        { name: "twitter:card", content: "summary_large_image" },
+        { name: "twitter:image", content: `${BASE_URL}/images/infogerance-africa.jpg` },
+      ],
+      links: [{ rel: "canonical", href: url }],
+      scripts: [{ type: "application/ld+json", children: faqJsonLd(service.faq) }],
+    };
+  },
+  component: NetworkServicePage,
+});
+
+function NetworkServicePage() {
+  const { service: slug } = Route.useParams();
+  const service = NETWORK_SERVICE_BY_SLUG[slug];
+
+  if (!service) {
+    return (
+      <main className="mx-auto max-w-3xl px-4 pt-40 pb-24 text-center sm:px-6">
+        <h1 className="font-display text-3xl font-extrabold text-foreground">
+          Service introuvable
+        </h1>
+        <p className="mt-4 text-muted-foreground">
+          Retrouvez l&#x27;ensemble de nos services sur la page Infrastructure & réseaux.
+        </p>
+        <Link
+          to="/infrastructure-reseaux"
+          className="mt-8 inline-flex rounded-xl bg-primary px-6 py-3 font-semibold text-primary-foreground"
+        >
+          Voir l&#x27;infrastructure & réseaux
+        </Link>
+      </main>
+    );
+  }
+
+  return (
+    <DetailPage
+      kicker={service.kicker}
+      title={service.name}
+      headline={service.headline}
+      summary={service.summary}
+      intro={service.intro}
+      sections={[
+        { title: "Nos prestations", items: service.actions },
+        { title: "Ce que cela vous apporte", items: service.benefits },
+      ]}
+      crumbs={[
+        { label: "Accueil", to: "/" },
+        { label: "Infrastructure & réseaux", to: "/infrastructure-reseaux" },
+      ]}
+      backLabel="Retour à l'infrastructure & réseaux"
+      backTo="/infrastructure-reseaux"
+    >
+      <div className="mt-12">
+        <h2 className="mb-6 border-b border-border pb-4 font-display text-2xl font-bold text-foreground">
+          Questions fréquentes
+        </h2>
+        <FaqList faq={service.faq} />
+      </div>
+      <div className="mt-12">
+        <h2 className="mb-6 border-b border-border pb-4 font-display text-2xl font-bold text-foreground">
+          Nos autres services réseau
+        </h2>
+        <div className="flex flex-wrap gap-3">
+          {NETWORK_SERVICES.filter((s) => s.slug !== service.slug).map((s) => (
+            <Link
+              key={s.slug}
+              to="/infrastructure-reseaux/$service"
+              params={{ service: s.slug }}
+              className="rounded-xl border border-border bg-card px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+            >
+              {s.shortName}
+            </Link>
+          ))}
+        </div>
+      </div>
+    </DetailPage>
+  );
+}
