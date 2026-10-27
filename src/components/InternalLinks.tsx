@@ -39,6 +39,26 @@ const ALL_LINKS: InternalLink[] = [
     description: "Caméras IP, installation CCTV, enregistreur NVR, surveillance à distance et maintenance.",
   },
   {
+    to: "/controle-acces",
+    title: "Contrôle d'accès",
+    description: "Contrôle d'accès biométrique, badges, badgeuse, serrure électrique et contrôle d'accès IP.",
+  },
+  {
+    to: "/alarme-anti-intrusion",
+    title: "Alarme anti-intrusion",
+    description: "Installation d'alarme maison et entreprise, détecteurs de mouvement et alarme périmétrique.",
+  },
+  {
+    to: "/securite-incendie",
+    title: "Sécurité incendie",
+    description: "Détection incendie, centrale, détecteurs de fumée et thermiques, alarme et maintenance.",
+  },
+  {
+    to: "/serveurs-systemes",
+    title: "Serveurs & systèmes",
+    description: "Serveurs Windows et Linux, virtualisation, NAS, sauvegarde, cybersécurité, firewall et VPN.",
+  },
+  {
     to: "/microsoft-365",
     title: "Microsoft 365",
     description: "Licences Microsoft 365, messagerie professionnelle, Teams et OneDrive, déployés et supportés à Abidjan.",

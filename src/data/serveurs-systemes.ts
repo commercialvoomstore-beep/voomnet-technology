@@ -1,0 +1,491 @@
+import type { FaqEntry, NetworkService } from "./infrastructure-reseaux";
+
+export const SERVEURS_SERVICES: NetworkService[] = [
+  {
+    slug: "installation-serveur",
+    name: "Serveur informatique & installation de serveur",
+    shortName: "Installation serveur",
+    kicker: "Serveurs & systèmes",
+    headline: "Un serveur informatique dimensionné, installé et prêt pour la production",
+    summary:
+      "Nous fournissons et installons des serveurs informatiques pour les PME et grandes entreprises : serveurs de fichiers, d'applications, de messagerie ou de bases de données, en salle serveur ou en baie.",
+    intro:
+      "Le serveur héberge vos fichiers, vos applications métiers et vos comptes utilisateurs. Un serveur mal dimensionné ralentit toute l'entreprise ; un serveur mal installé expose vos données. Nous définissons avec vous les besoins (nombre d'utilisateurs, applications, volume de données, disponibilité attendue), choisissons le matériel, puis réalisons l'installation complète : montage en baie, système d'exploitation, stockage redondant, onduleur, sauvegarde et documentation.",
+    metaTitle: "Serveur Informatique & Installation Serveur à Abidjan",
+    metaDescription:
+      "Serveur informatique pour entreprise à Abidjan : dimensionnement, fourniture, installation en baie, stockage redondant, onduleur et sauvegarde. Devis sous 48h.",
+    keywords:
+      "serveur informatique, installation serveur, serveur entreprise Abidjan, serveur PME Côte d'Ivoire, serveur de fichiers, mise en place serveur",
+    actions: [
+      "Analyse des besoins : utilisateurs, applications, volume de données",
+      "Choix du serveur : tour, rack, stockage, mémoire, redondance",
+      "Montage en baie, alimentation secourue et ventilation",
+      "Installation du système Windows Server ou Linux",
+      "Configuration du stockage en RAID et des partages",
+      "Mise en place de la sauvegarde et documentation",
+    ],
+    benefits: [
+      "Un serveur adapté à votre charge actuelle et future",
+      "Des données centralisées et protégées",
+      "Une installation propre et documentée",
+    ],
+    faq: [
+      {
+        question: "Serveur sur site ou cloud ?",
+        answer:
+          "Le serveur sur site convient aux applications locales et aux gros volumes de fichiers ; le cloud évite l'achat de matériel. Une approche hybride est souvent la plus pertinente. Nous vous conseillons selon vos usages et votre connexion Internet.",
+      },
+      {
+        question: "Faut-il une salle serveur ?",
+        answer:
+          "Pas forcément. Une baie fermée, ventilée et protégée par un onduleur suffit souvent pour une PME. Nous adaptons l'installation à vos locaux.",
+      },
+      {
+        question: "Pouvez-vous migrer nos données depuis un ancien serveur ?",
+        answer:
+          "Oui. Nous planifions la migration des fichiers, des droits et des applications pour basculer avec une interruption minimale.",
+      },
+    ],
+  },
+  {
+    slug: "administration-serveur",
+    name: "Administration de serveurs",
+    shortName: "Administration serveur",
+    kicker: "Serveurs & systèmes",
+    headline: "Des serveurs surveillés, à jour et sécurisés en permanence",
+    summary:
+      "Nous administrons vos serveurs Windows et Linux : supervision, mises à jour de sécurité, gestion des comptes et des droits, contrôle des sauvegardes et intervention en cas d'incident.",
+    intro:
+      "Un serveur installé n'est pas un serveur géré. Sans administration régulière, les mises à jour s'accumulent, les disques se remplissent, les sauvegardes échouent sans que personne ne le remarque. Nous prenons en charge l'administration de vos serveurs, sur site ou dans le cloud, avec une supervision qui alerte avant que le problème ne devienne une panne. Cette prestation peut s'intégrer à notre offre d'infogérance.",
+    metaTitle: "Administration Serveur Windows & Linux à Abidjan | Voomnet",
+    metaDescription:
+      "Administration de serveurs à Abidjan : supervision, mises à jour, gestion des comptes, contrôle des sauvegardes et support. Serveurs Windows et Linux.",
+    keywords:
+      "administration serveur, administrateur système, gestion serveur entreprise, supervision serveur, maintenance serveur Abidjan",
+    actions: [
+      "Supervision des ressources, services et disques",
+      "Application des mises à jour et correctifs de sécurité",
+      "Gestion des utilisateurs, groupes et droits d'accès",
+      "Contrôle quotidien des sauvegardes",
+      "Analyse des journaux et des alertes",
+      "Intervention à distance ou sur site en cas d'incident",
+    ],
+    benefits: [
+      "Des pannes anticipées plutôt que subies",
+      "Des serveurs protégés contre les failles connues",
+      "Une équipe d'administrateurs sans recrutement interne",
+    ],
+    faq: [
+      {
+        question: "Administrez-vous des serveurs que vous n'avez pas installés ?",
+        answer:
+          "Oui. Nous commençons par un audit pour inventorier et documenter les serveurs, puis prenons en charge leur administration.",
+      },
+      {
+        question: "L'administration se fait-elle à distance ?",
+        answer:
+          "La majorité des tâches se font à distance via un accès sécurisé. Nous intervenons sur site lorsque c'est nécessaire, à Abidjan et en Côte d'Ivoire.",
+      },
+      {
+        question: "Gérez-vous aussi les serveurs dans le cloud ?",
+        answer:
+          "Oui, nous administrons les serveurs physiques, virtuels et hébergés dans le cloud.",
+      },
+    ],
+  },
+  {
+    slug: "serveur-windows",
+    name: "Serveur Windows",
+    shortName: "Serveur Windows",
+    kicker: "Serveurs & systèmes",
+    headline: "Windows Server, Active Directory et services Microsoft pour votre entreprise",
+    summary:
+      "Nous installons et administrons des serveurs Windows Server : Active Directory, stratégies de groupe, serveur de fichiers, services d'impression, bureau à distance et intégration avec Microsoft 365.",
+    intro:
+      "Windows Server reste la base de nombreux systèmes d'information d'entreprise. L'Active Directory centralise les comptes et les droits de tous les utilisateurs et ordinateurs, les stratégies de groupe appliquent les mêmes règles de sécurité partout, et le serveur de fichiers organise le partage des documents. Nous déployons ces services selon les bonnes pratiques et les relions à Microsoft 365 lorsque vous l'utilisez.",
+    metaTitle: "Serveur Windows & Active Directory à Abidjan | Voomnet",
+    metaDescription:
+      "Installation et administration de Windows Server à Abidjan : Active Directory, GPO, serveur de fichiers, RDS et intégration Microsoft 365.",
+    keywords:
+      "serveur Windows, Windows Server, Active Directory, contrôleur de domaine, GPO, serveur de fichiers Windows, Windows Server Abidjan",
+    actions: [
+      "Installation de Windows Server et des licences associées",
+      "Active Directory, DNS et DHCP",
+      "Stratégies de groupe pour la sécurité des postes",
+      "Serveur de fichiers avec droits par service",
+      "Bureau à distance et applications publiées",
+      "Synchronisation des comptes avec Microsoft 365",
+    ],
+    benefits: [
+      "Une gestion centralisée des utilisateurs et des ordinateurs",
+      "Des règles de sécurité appliquées partout",
+      "Un environnement Microsoft cohérent du poste au cloud",
+    ],
+    faq: [
+      {
+        question: "Pourquoi un Active Directory ?",
+        answer:
+          "Il permet de créer un compte unique par utilisateur, valable sur tous les ordinateurs et services, et de retirer tous ses accès en une seule action lors d'un départ.",
+      },
+      {
+        question: "Peut-on migrer depuis une ancienne version de Windows Server ?",
+        answer:
+          "Oui. Les versions qui ne reçoivent plus de mises à jour de sécurité doivent être remplacées ; nous planifions la migration sans perte de données.",
+      },
+      {
+        question: "Fournissez-vous les licences ?",
+        answer:
+          "Oui, nous vous accompagnons sur le choix et la fourniture des licences Windows Server et des licences d'accès client.",
+      },
+    ],
+  },
+  {
+    slug: "serveur-linux",
+    name: "Serveur Linux",
+    shortName: "Serveur Linux",
+    kicker: "Serveurs & systèmes",
+    headline: "Des serveurs Linux robustes pour vos applications et services web",
+    summary:
+      "Nous installons et administrons des serveurs Linux (Ubuntu, Debian, Red Hat et dérivés) pour vos applications web, bases de données, messagerie, IPBX, supervision et services réseau.",
+    intro:
+      "Linux est réputé pour sa stabilité, sa sécurité et l'absence de coût de licence pour de nombreuses distributions. Il fait tourner une grande partie des serveurs web, des bases de données et des outils d'infrastructure. Nous déployons vos serveurs Linux avec une configuration durcie, des services correctement isolés et une supervision adaptée, sur matériel physique, en machine virtuelle ou dans le cloud.",
+    metaTitle: "Serveur Linux Entreprise : Installation & Administration",
+    metaDescription:
+      "Serveurs Linux à Abidjan : Ubuntu, Debian, Red Hat. Hébergement d'applications web, bases de données, services réseau. Installation sécurisée et administration.",
+    keywords:
+      "serveur Linux, administration Linux, serveur Ubuntu, serveur Debian, Red Hat entreprise, hébergement application Linux Abidjan",
+    actions: [
+      "Choix de la distribution selon vos applications",
+      "Installation et durcissement de la configuration",
+      "Serveurs web, bases de données et conteneurs",
+      "Pare-feu local, accès SSH sécurisé et journaux",
+      "Mises à jour et supervision",
+      "Sauvegarde des données et des configurations",
+    ],
+    benefits: [
+      "Une plateforme stable et performante",
+      "Des coûts de licence réduits",
+      "Une sécurité renforcée dès l'installation",
+    ],
+    faq: [
+      {
+        question: "Linux ou Windows Server ?",
+        answer:
+          "Le choix dépend de vos applications : certaines ne fonctionnent que sous Windows, d'autres sont conçues pour Linux. Beaucoup d'entreprises utilisent les deux. Nous vous conseillons selon vos logiciels.",
+      },
+      {
+        question: "Linux est-il gratuit ?",
+        answer:
+          "De nombreuses distributions sont gratuites. Certaines distributions d'entreprise proposent un support éditeur payant, utile pour les applications critiques.",
+      },
+      {
+        question: "Pouvez-vous héberger notre site ou application web ?",
+        answer:
+          "Oui, sur un serveur Linux dans vos locaux ou dans le cloud, avec certificat de sécurité, sauvegardes et supervision.",
+      },
+    ],
+  },
+  {
+    slug: "virtualisation-serveur",
+    name: "Virtualisation de serveurs",
+    shortName: "Virtualisation",
+    kicker: "Serveurs & systèmes",
+    headline: "Plusieurs serveurs sur une même machine, plus souples et plus faciles à protéger",
+    summary:
+      "Nous mettons en place la virtualisation de vos serveurs avec VMware, Proxmox ou Hyper-V : consolidation, haute disponibilité, sauvegarde des machines virtuelles et migration de vos serveurs physiques.",
+    intro:
+      "La virtualisation fait fonctionner plusieurs serveurs virtuels sur un même serveur physique. Vous réduisez le nombre de machines à acheter, alimenter et refroidir, vous créez un nouveau serveur en quelques minutes et vous sauvegardez un serveur entier d'un seul bloc. Avec plusieurs hôtes et un stockage partagé, une machine virtuelle peut redémarrer automatiquement sur un autre hôte en cas de panne.",
+    metaTitle: "Virtualisation Serveur VMware, Proxmox & Hyper-V | Voomnet",
+    metaDescription:
+      "Virtualisation de serveurs à Abidjan : VMware, Proxmox, Hyper-V. Consolidation, haute disponibilité, sauvegarde des VM et migration P2V.",
+    keywords:
+      "virtualisation serveur, VMware, Proxmox, Hyper-V, machine virtuelle entreprise, haute disponibilité, consolidation serveurs",
+    actions: [
+      "Étude des serveurs existants et de la charge",
+      "Choix de l'hyperviseur : VMware, Proxmox ou Hyper-V",
+      "Installation des hôtes et du stockage",
+      "Migration des serveurs physiques en machines virtuelles",
+      "Haute disponibilité et répartition de charge",
+      "Sauvegarde et réplication des machines virtuelles",
+    ],
+    benefits: [
+      "Moins de matériel, moins d'énergie, moins de maintenance",
+      "De nouveaux serveurs disponibles en quelques minutes",
+      "Une reprise plus rapide après une panne",
+    ],
+    faq: [
+      {
+        question: "Quel hyperviseur choisir ?",
+        answer:
+          "VMware est très répandu en entreprise, Hyper-V s'intègre naturellement aux environnements Microsoft et Proxmox est une solution open source sans coût de licence. Nous comparons selon votre budget et vos besoins.",
+      },
+      {
+        question: "La virtualisation est-elle utile pour une PME ?",
+        answer:
+          "Oui. Même avec un seul serveur physique, la virtualisation simplifie la sauvegarde, la restauration et l'ajout de nouveaux services.",
+      },
+      {
+        question: "Peut-on virtualiser nos serveurs actuels ?",
+        answer:
+          "Oui. Nous convertissons vos serveurs physiques en machines virtuelles et planifions la bascule pour limiter l'interruption.",
+      },
+    ],
+  },
+  {
+    slug: "nas-entreprise",
+    name: "NAS entreprise",
+    shortName: "NAS entreprise",
+    kicker: "Stockage",
+    headline: "Un stockage partagé simple et fiable pour vos fichiers",
+    summary:
+      "Le NAS (Network Attached Storage) centralise les fichiers de l'entreprise sur le réseau. Nous installons des NAS professionnels avec disques redondants, droits par utilisateur, accès à distance et sauvegarde.",
+    intro:
+      "Les fichiers éparpillés sur les ordinateurs et les clés USB se perdent et ne sont jamais sauvegardés correctement. Un NAS d'entreprise réunit tous les documents partagés en un seul endroit, protégé par des disques redondants et accessible selon les droits de chacun. Il peut aussi servir de cible de sauvegarde pour vos postes et serveurs, et se répliquer vers un second NAS ou vers le cloud.",
+    metaTitle: "NAS Entreprise : Stockage Partagé & Sauvegarde | Voomnet",
+    metaDescription:
+      "NAS entreprise à Abidjan : stockage partagé, disques redondants, droits par utilisateur, accès distant sécurisé et réplication. Installation et configuration.",
+    keywords:
+      "NAS entreprise, NAS Synology, NAS QNAP, stockage partagé entreprise, serveur de fichiers NAS, NAS Abidjan",
+    actions: [
+      "Dimensionnement de la capacité et choix des disques",
+      "Configuration RAID pour la tolérance aux pannes",
+      "Dossiers partagés et droits par service",
+      "Accès à distance sécurisé",
+      "Sauvegarde des postes et serveurs vers le NAS",
+      "Réplication vers un second site ou le cloud",
+    ],
+    benefits: [
+      "Tous les fichiers de l'entreprise au même endroit",
+      "Une panne de disque sans perte de données",
+      "Une solution économique et simple à administrer",
+    ],
+    faq: [
+      {
+        question: "Un NAS remplace-t-il une sauvegarde ?",
+        answer:
+          "Non. Le RAID protège contre la panne d'un disque, pas contre une suppression, un rançongiciel ou un incendie. Le NAS doit lui-même être sauvegardé vers un autre support ou un autre site.",
+      },
+      {
+        question: "NAS ou serveur de fichiers ?",
+        answer:
+          "Le NAS est plus simple et économique pour le partage de fichiers. Un serveur est préférable si vous avez aussi besoin d'un Active Directory ou d'applications métiers.",
+      },
+      {
+        question: "Peut-on accéder aux fichiers depuis l'extérieur ?",
+        answer:
+          "Oui, via un accès sécurisé ou un VPN, sans exposer directement le NAS sur Internet.",
+      },
+    ],
+  },
+  {
+    slug: "sauvegarde-informatique",
+    name: "Sauvegarde informatique & solution de sauvegarde",
+    shortName: "Sauvegarde informatique",
+    kicker: "Protection des données",
+    headline: "Des sauvegardes qui permettent vraiment de restaurer vos données",
+    summary:
+      "Nous mettons en place des solutions de sauvegarde informatique pour vos serveurs, postes et données Microsoft 365 : sauvegarde locale, externalisée et hors ligne, avec tests de restauration réguliers.",
+    intro:
+      "Panne matérielle, erreur humaine, vol, incendie ou rançongiciel : la sauvegarde est la dernière ligne de défense de vos données. Une bonne solution de sauvegarde respecte la règle 3-2-1 : trois copies des données, sur deux supports différents, dont une hors site. Elle inclut au moins une copie protégée contre la modification, pour résister aux rançongiciels, et surtout des tests de restauration, sans lesquels personne ne sait si la sauvegarde fonctionne vraiment.",
+    metaTitle: "Sauvegarde Informatique & Solution de Sauvegarde | Voomnet",
+    metaDescription:
+      "Sauvegarde informatique pour entreprises à Abidjan : règle 3-2-1, sauvegarde locale et externalisée, protection anti-rançongiciel, tests de restauration.",
+    keywords:
+      "sauvegarde informatique, solution de sauvegarde, sauvegarde entreprise Abidjan, sauvegarde externalisée, sauvegarde serveur, sauvegarde Microsoft 365",
+    actions: [
+      "Inventaire des données critiques et des objectifs de restauration",
+      "Sauvegarde des serveurs, machines virtuelles et postes",
+      "Sauvegarde des données Microsoft 365",
+      "Copie externalisée sur un autre site ou dans le cloud",
+      "Copie immuable ou hors ligne contre les rançongiciels",
+      "Tests de restauration et rapports réguliers",
+    ],
+    benefits: [
+      "Des données récupérables après n'importe quel incident",
+      "Une protection efficace contre les rançongiciels",
+      "Des sauvegardes vérifiées, pas seulement lancées",
+    ],
+    faq: [
+      {
+        question: "Qu'est-ce que la règle 3-2-1 ?",
+        answer:
+          "Conserver trois copies de vos données, sur deux types de supports différents, dont une copie hors du site principal. C'est la base d'une stratégie de sauvegarde fiable.",
+      },
+      {
+        question: "Microsoft 365 sauvegarde-t-il mes données ?",
+        answer:
+          "Microsoft assure la disponibilité du service, mais une suppression ou un chiffrement par un utilisateur peut se propager. Une sauvegarde indépendante de vos boîtes mail et fichiers est recommandée.",
+      },
+      {
+        question: "À quelle fréquence tester la restauration ?",
+        answer:
+          "Des tests réguliers, au moins plusieurs fois par an et après chaque changement important, permettent de s'assurer que les sauvegardes sont exploitables.",
+      },
+    ],
+  },
+  {
+    slug: "cybersecurite-entreprise",
+    name: "Cybersécurité entreprise",
+    shortName: "Cybersécurité",
+    kicker: "Sécurité informatique",
+    headline: "Protégez votre entreprise contre les cyberattaques",
+    summary:
+      "Rançongiciels, hameçonnage, vol de données : nous renforçons la cybersécurité de votre entreprise avec un audit, la protection des postes et serveurs, la sécurisation des accès et la sensibilisation de vos équipes.",
+    intro:
+      "Les PME sont aujourd'hui des cibles fréquentes, car souvent moins protégées. Une cyberattaque peut paralyser l'activité pendant des jours. La cybersécurité ne repose pas sur un seul produit mais sur un ensemble de mesures : mises à jour, antivirus de nouvelle génération, authentification forte, pare-feu, sauvegardes protégées et vigilance des utilisateurs. Nous commençons par un audit pour identifier vos points faibles, puis mettons en œuvre un plan d'action priorisé.",
+    metaTitle: "Cybersécurité Entreprise en Côte d'Ivoire | Voomnet",
+    metaDescription:
+      "Cybersécurité pour entreprises en Côte d'Ivoire : audit, protection des postes (EDR), authentification forte, pare-feu, sauvegardes et sensibilisation.",
+    keywords:
+      "cybersécurité entreprise, sécurité informatique entreprise, protection rançongiciel, audit cybersécurité Abidjan, EDR, authentification multifacteur",
+    actions: [
+      "Audit de sécurité et plan d'action priorisé",
+      "Protection des postes et serveurs (antivirus, EDR)",
+      "Authentification multifacteur sur les accès sensibles",
+      "Gestion des mises à jour et des correctifs",
+      "Sécurisation de la messagerie contre le hameçonnage",
+      "Sensibilisation des collaborateurs",
+    ],
+    benefits: [
+      "Un risque de cyberattaque nettement réduit",
+      "Une reprise plus rapide en cas d'incident",
+      "Des équipes capables de repérer les tentatives d'arnaque",
+    ],
+    faq: [
+      {
+        question: "Par quoi commencer ?",
+        answer:
+          "Par un audit : il identifie les failles les plus critiques et permet de traiter d'abord les mesures qui réduisent le plus le risque, comme l'authentification multifacteur et les sauvegardes protégées.",
+      },
+      {
+        question: "Un antivirus suffit-il ?",
+        answer:
+          "Non. L'antivirus est une couche parmi d'autres. Les attaques passent souvent par un mot de passe volé ou un e-mail piégé : la sécurité doit couvrir les accès, la messagerie, le réseau et les sauvegardes.",
+      },
+      {
+        question: "Que faire en cas de cyberattaque ?",
+        answer:
+          "Isolez les machines touchées du réseau, ne payez pas de rançon dans l'urgence et contactez-nous rapidement pour contenir l'attaque et restaurer les données.",
+      },
+    ],
+  },
+  {
+    slug: "firewall-entreprise",
+    name: "Firewall entreprise",
+    shortName: "Firewall entreprise",
+    kicker: "Sécurité réseau",
+    headline: "Un pare-feu de nouvelle génération pour filtrer ce qui entre et sort",
+    summary:
+      "Nous installons et configurons des firewalls d'entreprise : filtrage des flux, inspection du trafic, filtrage web, prévention d'intrusion, segmentation du réseau et accès VPN sécurisés.",
+    intro:
+      "La box opérateur ne protège pas un réseau d'entreprise. Un firewall de nouvelle génération contrôle chaque flux entre Internet et votre réseau, mais aussi entre les différentes parties de votre réseau. Il bloque les sites malveillants, détecte les tentatives d'intrusion, applique des règles par application et par utilisateur, et sert de point d'entrée sécurisé pour les VPN. Sa configuration doit être rigoureuse : un pare-feu trop permissif ne protège rien.",
+    metaTitle: "Firewall Entreprise & Pare-feu Nouvelle Génération",
+    metaDescription:
+      "Firewall entreprise à Abidjan : pare-feu nouvelle génération, filtrage web, prévention d'intrusion, segmentation et VPN. Installation et configuration.",
+    keywords:
+      "firewall entreprise, pare-feu entreprise, firewall nouvelle génération, UTM, pare-feu Abidjan, filtrage web entreprise",
+    actions: [
+      "Choix du firewall selon le débit et le nombre d'utilisateurs",
+      "Politique de filtrage fermée par défaut",
+      "Filtrage web et contrôle des applications",
+      "Prévention d'intrusion et antivirus de flux",
+      "Segmentation du réseau interne",
+      "Haute disponibilité et revue régulière des règles",
+    ],
+    benefits: [
+      "Un réseau protégé des menaces venant d'Internet",
+      "Une propagation limitée en cas d'infection interne",
+      "Une visibilité sur l'usage d'Internet dans l'entreprise",
+    ],
+    faq: [
+      {
+        question: "La box de l'opérateur ne suffit-elle pas ?",
+        answer:
+          "Non. La box offre une protection de base. Un firewall d'entreprise inspecte le trafic, filtre les menaces, segmente le réseau et journalise les événements.",
+      },
+      {
+        question: "Faut-il un firewall dans chaque agence ?",
+        answer:
+          "Oui, chaque site relié à Internet doit être protégé. Les firewalls des agences servent aussi à établir les VPN vers le siège.",
+      },
+      {
+        question: "Gérez-vous la configuration dans le temps ?",
+        answer:
+          "Oui. Les règles, les mises à jour et les journaux doivent être suivis. Nous pouvons administrer votre firewall dans le cadre d'un contrat.",
+      },
+    ],
+  },
+  {
+    slug: "vpn-entreprise",
+    name: "VPN entreprise & accès distant",
+    shortName: "VPN entreprise",
+    kicker: "Sécurité réseau",
+    headline: "Un accès sécurisé au réseau de l'entreprise, depuis n'importe où",
+    summary:
+      "Nous mettons en place des VPN d'entreprise pour vos collaborateurs en télétravail, en déplacement ou en agence : accès chiffré, authentification forte et droits limités aux ressources nécessaires.",
+    intro:
+      "Accéder aux fichiers et applications de l'entreprise depuis l'extérieur ne doit pas ouvrir une porte aux attaquants. Le VPN d'entreprise crée un tunnel chiffré entre l'ordinateur du collaborateur et votre réseau. Associé à une authentification multifacteur et à des règles d'accès par profil, il garantit que seuls les bons utilisateurs accèdent aux bonnes ressources. Pour relier des sites entiers entre eux, consultez aussi notre page VPN site à site.",
+    metaTitle: "VPN Entreprise & Accès Distant Sécurisé | Voomnet",
+    metaDescription:
+      "VPN entreprise à Abidjan : accès distant chiffré pour le télétravail, authentification multifacteur, droits par profil. Mise en place et support.",
+    keywords:
+      "VPN entreprise, VPN accès distant, VPN télétravail, VPN nomade, accès distant sécurisé, VPN Abidjan",
+    actions: [
+      "Choix de la solution VPN intégrée au firewall ou dédiée",
+      "Authentification multifacteur des utilisateurs",
+      "Droits d'accès limités selon le profil",
+      "Déploiement des clients VPN sur les postes",
+      "Journalisation des connexions",
+      "Support des utilisateurs nomades",
+    ],
+    benefits: [
+      "Un télétravail sécurisé et confortable",
+      "Des accès révocables instantanément",
+      "Aucun service interne exposé directement sur Internet",
+    ],
+    faq: [
+      {
+        question: "Quelle différence avec un VPN grand public ?",
+        answer:
+          "Le VPN grand public masque votre navigation. Le VPN d'entreprise donne accès au réseau interne de l'entreprise de façon sécurisée et contrôlée.",
+      },
+      {
+        question: "Faut-il une authentification multifacteur ?",
+        answer:
+          "Oui, c'est fortement recommandé : un mot de passe volé ne suffit alors plus pour accéder au réseau.",
+      },
+      {
+        question: "Peut-on relier une agence entière par VPN ?",
+        answer:
+          "Oui, c'est le VPN site à site, présenté dans notre section Interconnexion de sites.",
+      },
+    ],
+  },
+];
+
+export const SERVEURS_SERVICE_BY_SLUG = Object.fromEntries(
+  SERVEURS_SERVICES.map((s) => [s.slug, s]),
+);
+
+export const SERVEURS_FAQ: FaqEntry[] = [
+  {
+    question: "Qu'est-ce qu'une infrastructure IT ?",
+    answer:
+      "C'est l'ensemble des serveurs, du stockage, des systèmes, du réseau et des outils de sécurité qui font fonctionner l'informatique de l'entreprise. Une infrastructure bien conçue est fiable, sécurisée et évolutive.",
+  },
+  {
+    question: "Intervenez-vous pour les PME ?",
+    answer:
+      "Oui. Nous dimensionnons chaque solution selon la taille de l'entreprise, du simple NAS avec sauvegarde à l'infrastructure virtualisée multi-sites.",
+  },
+  {
+    question: "Intervenez-vous partout en Côte d'Ivoire ?",
+    answer:
+      "Oui. Basés à Abidjan, nous intervenons sur site dans toute la Côte d'Ivoire et à distance pour l'administration courante.",
+  },
+  {
+    question: "Proposez-vous un suivi après l'installation ?",
+    answer:
+      "Oui. Nous assurons l'administration, la supervision et la maintenance de vos serveurs et systèmes, dans le cadre d'un contrat ou de notre offre d'infogérance.",
+  },
+];

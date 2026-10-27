@@ -8,6 +8,10 @@ import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
 import { INTERCONNEXION_SERVICES } from "@/data/interconnexion-sites";
 import { TELEPHONIE_SERVICES } from "@/data/telephonie-entreprise";
 import { VIDEOSURVEILLANCE_SERVICES } from "@/data/videosurveillance";
+import { CONTROLE_ACCES_SERVICES } from "@/data/controle-acces";
+import { ALARME_SERVICES } from "@/data/alarme-anti-intrusion";
+import { INCENDIE_SERVICES } from "@/data/securite-incendie";
+import { SERVEURS_SERVICES } from "@/data/serveurs-systemes";
 
 const TITLE = "Nos Services Informatiques à Abidjan | Voomnet Technology";
 const DESCRIPTION =
@@ -79,6 +83,50 @@ const SERVICE_POLES: ServicePole[] = [
     imageAlt: "Techniciens Voomnet Technology installant un système de vidéosurveillance",
     cta: "Découvrir la vidéosurveillance",
     highlights: VIDEOSURVEILLANCE_SERVICES.map((service) => service.shortName),
+  },
+  {
+    to: "/controle-acces",
+    kicker: "Contrôle d'accès",
+    title: "Contrôle d'accès & biométrie",
+    description:
+      "Badges, lecteurs biométriques, badgeuses et serrures électriques : nous sécurisons les accès de vos locaux et gardons une trace de chaque passage.",
+    image: "/images/team-office.png",
+    imageAlt: "Bureaux d'entreprise équipés d'un système de contrôle d'accès",
+    cta: "Découvrir le contrôle d'accès",
+    highlights: CONTROLE_ACCES_SERVICES.slice(0, 6).map((service) => service.shortName),
+  },
+  {
+    to: "/alarme-anti-intrusion",
+    kicker: "Alarme anti-intrusion",
+    title: "Alarme anti-intrusion",
+    description:
+      "Alarmes pour maisons et entreprises, détecteurs de mouvement et protection périmétrique, avec alertes immédiates sur votre smartphone.",
+    image: "/images/infogerance-africa.jpg",
+    imageAlt: "Techniciens Voomnet Technology installant un système de sécurité électronique",
+    cta: "Découvrir l'alarme anti-intrusion",
+    highlights: ALARME_SERVICES.slice(0, 6).map((service) => service.shortName),
+  },
+  {
+    to: "/securite-incendie",
+    kicker: "Sécurité incendie",
+    title: "Sécurité incendie",
+    description:
+      "Systèmes de détection incendie : centrales, détecteurs, déclencheurs manuels et alarmes d'évacuation, installés et maintenus par nos équipes.",
+    image: "/images/team-it-abidjan.jpg",
+    imageAlt: "Équipe technique Voomnet Technology spécialisée en sécurité incendie",
+    cta: "Découvrir la sécurité incendie",
+    highlights: INCENDIE_SERVICES.slice(0, 6).map((service) => service.shortName),
+  },
+  {
+    to: "/serveurs-systemes",
+    kicker: "Serveurs & systèmes",
+    title: "Serveurs, systèmes & cybersécurité",
+    description:
+      "Serveurs Windows et Linux, virtualisation, NAS, sauvegarde, firewall et VPN : une infrastructure IT fiable, sauvegardée et protégée.",
+    image: "/images/hero-datacenter.jpg",
+    imageAlt: "Salle serveurs et supervision d'une infrastructure IT d'entreprise",
+    cta: "Découvrir serveurs & systèmes",
+    highlights: SERVEURS_SERVICES.slice(0, 6).map((service) => service.shortName),
   },
   {
     to: "/microsoft-365",
