@@ -3,6 +3,7 @@ import type {} from "@tanstack/react-start";
 import { IT_DOMAINS } from "@/data/it-domains";
 import { SEO_SERVICES } from "@/data/seo-services";
 import { FORMATION_POLES } from "@/data/formation";
+import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
 
 const BASE_URL = "https://voomnettechnology.ci";
 
@@ -27,6 +28,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/web-seo", changefreq: "weekly", priority: "0.9" },
           { path: "/developpement-application", changefreq: "weekly", priority: "0.9" },
           { path: "/microsoft-365", changefreq: "weekly", priority: "0.9" },
+          { path: "/infrastructure-reseaux", changefreq: "weekly", priority: "0.9" },
+          ...NETWORK_SERVICES.map((service) => ({
+            path: `/infrastructure-reseaux/${service.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+          })),
           ...IT_DOMAINS.map((domain) => ({
             path: `/Infogerance/${encodeURIComponent(domain.slug)}`,
             changefreq: "monthly" as const,

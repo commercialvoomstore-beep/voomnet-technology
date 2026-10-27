@@ -4,6 +4,7 @@ import { InternalLinks } from "@/components/InternalLinks";
 import { IT_DOMAINS } from "@/data/it-domains";
 import { SEO_SERVICES } from "@/data/seo-services";
 import { FORMATION_POLES } from "@/data/formation";
+import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
 
 const TITLE = "Nos Services Informatiques à Abidjan | Voomnet Technology";
 const DESCRIPTION =
@@ -31,6 +32,17 @@ const SERVICE_POLES: ServicePole[] = [
     imageAlt: "Techniciens Voomnet Technology intervenant sur une infrastructure réseau à Abidjan",
     cta: "Découvrir l'infogérance",
     highlights: IT_DOMAINS.slice(0, 6).map((domain) => domain.name),
+  },
+  {
+    to: "/infrastructure-reseaux",
+    kicker: "Infrastructure & réseaux",
+    title: "Infrastructure informatique & réseaux",
+    description:
+      "Intégrateur réseau en Côte d'Ivoire, nous concevons, installons et maintenons votre infrastructure : câblage, fibre optique, baies, LAN et Wi-Fi professionnel.",
+    image: "/images/team-it-abidjan.jpg",
+    imageAlt: "Équipe technique Voomnet Technology spécialisée en infrastructure réseau à Abidjan",
+    cta: "Découvrir l'infrastructure réseau",
+    highlights: NETWORK_SERVICES.slice(0, 6).map((service) => service.shortName),
   },
   {
     to: "/microsoft-365",
