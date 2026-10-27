@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { DetailPage } from "@/components/DetailPage";
 import { FaqList } from "@/components/FaqList";
+import { InternalLinks } from "@/components/InternalLinks";
 import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { ALARME_SERVICE_BY_SLUG, ALARME_SERVICES } from "@/data/alarme-anti-intrusion";
 
@@ -57,6 +58,7 @@ function AlarmeAntiIntrusionServicePage() {
   }
 
   return (
+    <>
     <DetailPage
       kicker={service.kicker}
       title={service.name}
@@ -98,5 +100,7 @@ function AlarmeAntiIntrusionServicePage() {
         </div>
       </div>
     </DetailPage>
+    <InternalLinks currentPath="/alarme-anti-intrusion" relatedPaths={["/videosurveillance", "/controle-acces", "/securite-incendie"]} />
+    </>
   );
 }

@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { DetailPage } from "@/components/DetailPage";
 import { FaqList } from "@/components/FaqList";
+import { InternalLinks } from "@/components/InternalLinks";
 import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { INCENDIE_SERVICE_BY_SLUG, INCENDIE_SERVICES } from "@/data/securite-incendie";
 
@@ -57,6 +58,7 @@ function SecuriteIncendieServicePage() {
   }
 
   return (
+    <>
     <DetailPage
       kicker={service.kicker}
       title={service.name}
@@ -98,5 +100,7 @@ function SecuriteIncendieServicePage() {
         </div>
       </div>
     </DetailPage>
+    <InternalLinks currentPath="/securite-incendie" relatedPaths={["/alarme-anti-intrusion", "/controle-acces", "/videosurveillance"]} />
+    </>
   );
 }

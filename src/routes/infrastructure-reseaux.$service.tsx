@@ -61,6 +61,7 @@ function NetworkServicePage() {
   }
 
   return (
+    <>
     <DetailPage
       kicker={service.kicker}
       title={service.name}
@@ -102,5 +103,7 @@ function NetworkServicePage() {
         </div>
       </div>
     </DetailPage>
+    <InternalLinks currentPath="/infrastructure-reseaux" relatedPaths={["/interconnexion-sites", "/serveurs-systemes", "/telephonie-entreprise"]} />
+    </>
   );
 }

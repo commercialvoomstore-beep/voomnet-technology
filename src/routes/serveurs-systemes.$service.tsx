@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { DetailPage } from "@/components/DetailPage";
 import { FaqList } from "@/components/FaqList";
+import { InternalLinks } from "@/components/InternalLinks";
 import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { SERVEURS_SERVICE_BY_SLUG, SERVEURS_SERVICES } from "@/data/serveurs-systemes";
 
@@ -57,6 +58,7 @@ function ServeursSystemesServicePage() {
   }
 
   return (
+    <>
     <DetailPage
       kicker={service.kicker}
       title={service.name}
@@ -98,5 +100,7 @@ function ServeursSystemesServicePage() {
         </div>
       </div>
     </DetailPage>
+    <InternalLinks currentPath="/serveurs-systemes" relatedPaths={["/infrastructure-reseaux", "/interconnexion-sites", "/infogerance"]} />
+    </>
   );
 }

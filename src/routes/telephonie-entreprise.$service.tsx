@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { DetailPage } from "@/components/DetailPage";
 import { FaqList } from "@/components/FaqList";
+import { InternalLinks } from "@/components/InternalLinks";
 import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { TELEPHONIE_SERVICE_BY_SLUG, TELEPHONIE_SERVICES } from "@/data/telephonie-entreprise";
 
@@ -57,6 +58,7 @@ function TelephonieServicePage() {
   }
 
   return (
+    <>
     <DetailPage
       kicker={service.kicker}
       title={service.name}
@@ -98,5 +100,7 @@ function TelephonieServicePage() {
         </div>
       </div>
     </DetailPage>
+    <InternalLinks currentPath="/telephonie-entreprise" relatedPaths={["/infrastructure-reseaux", "/interconnexion-sites", "/videosurveillance"]} />
+    </>
   );
 }

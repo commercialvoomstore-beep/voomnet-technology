@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { DetailPage } from "@/components/DetailPage";
 import { FaqList } from "@/components/FaqList";
+import { InternalLinks } from "@/components/InternalLinks";
 import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { CONTROLE_ACCES_SERVICE_BY_SLUG, CONTROLE_ACCES_SERVICES } from "@/data/controle-acces";
 
@@ -57,6 +58,7 @@ function ControleAccesServicePage() {
   }
 
   return (
+    <>
     <DetailPage
       kicker={service.kicker}
       title={service.name}
@@ -98,5 +100,7 @@ function ControleAccesServicePage() {
         </div>
       </div>
     </DetailPage>
+    <InternalLinks currentPath="/controle-acces" relatedPaths={["/videosurveillance", "/alarme-anti-intrusion", "/securite-incendie"]} />
+    </>
   );
 }
