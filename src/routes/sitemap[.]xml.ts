@@ -7,6 +7,10 @@ import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
 import { INTERCONNEXION_SERVICES } from "@/data/interconnexion-sites";
 import { TELEPHONIE_SERVICES } from "@/data/telephonie-entreprise";
 import { VIDEOSURVEILLANCE_SERVICES } from "@/data/videosurveillance";
+import { CONTROLE_ACCES_SERVICES } from "@/data/controle-acces";
+import { ALARME_SERVICES } from "@/data/alarme-anti-intrusion";
+import { INCENDIE_SERVICES } from "@/data/securite-incendie";
+import { SERVEURS_SERVICES } from "@/data/serveurs-systemes";
 
 const BASE_URL = "https://voomnettechnology.ci";
 
@@ -52,6 +56,30 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/videosurveillance", changefreq: "weekly", priority: "0.9" },
           ...VIDEOSURVEILLANCE_SERVICES.map((service) => ({
             path: `/videosurveillance/${service.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+          })),
+          { path: "/controle-acces", changefreq: "weekly", priority: "0.9" },
+          ...CONTROLE_ACCES_SERVICES.map((service) => ({
+            path: `/controle-acces/${service.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+          })),
+          { path: "/alarme-anti-intrusion", changefreq: "weekly", priority: "0.9" },
+          ...ALARME_SERVICES.map((service) => ({
+            path: `/alarme-anti-intrusion/${service.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+          })),
+          { path: "/securite-incendie", changefreq: "weekly", priority: "0.9" },
+          ...INCENDIE_SERVICES.map((service) => ({
+            path: `/securite-incendie/${service.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+          })),
+          { path: "/serveurs-systemes", changefreq: "weekly", priority: "0.9" },
+          ...SERVEURS_SERVICES.map((service) => ({
+            path: `/serveurs-systemes/${service.slug}`,
             changefreq: "monthly" as const,
             priority: "0.8",
           })),

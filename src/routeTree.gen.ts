@@ -22,10 +22,18 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as WebSeoRouteImport } from './routes/web-seo'
 import { Route as InfogeranceDomaineRouteImport } from './routes/Infogerance.$domaine'
 import { Route as WebSEOServiceRouteImport } from './routes/Web-SEO.$service'
+import { Route as AlarmeAntiIntrusionIndexRouteImport } from './routes/alarme-anti-intrusion.index'
+import { Route as AlarmeAntiIntrusionServiceRouteImport } from './routes/alarme-anti-intrusion.$service'
+import { Route as ControleAccesIndexRouteImport } from './routes/controle-acces.index'
+import { Route as ControleAccesServiceRouteImport } from './routes/controle-acces.$service'
 import { Route as InfrastructureReseauxIndexRouteImport } from './routes/infrastructure-reseaux.index'
 import { Route as InfrastructureReseauxServiceRouteImport } from './routes/infrastructure-reseaux.$service'
 import { Route as InterconnexionSitesIndexRouteImport } from './routes/interconnexion-sites.index'
 import { Route as InterconnexionSitesServiceRouteImport } from './routes/interconnexion-sites.$service'
+import { Route as SecuriteIncendieIndexRouteImport } from './routes/securite-incendie.index'
+import { Route as SecuriteIncendieServiceRouteImport } from './routes/securite-incendie.$service'
+import { Route as ServeursSystemesIndexRouteImport } from './routes/serveurs-systemes.index'
+import { Route as ServeursSystemesServiceRouteImport } from './routes/serveurs-systemes.$service'
 import { Route as TelephonieEntrepriseIndexRouteImport } from './routes/telephonie-entreprise.index'
 import { Route as TelephonieEntrepriseServiceRouteImport } from './routes/telephonie-entreprise.$service'
 import { Route as VideosurveillanceIndexRouteImport } from './routes/videosurveillance.index'
@@ -99,6 +107,28 @@ const WebSEOServiceRoute = WebSEOServiceRouteImport.update({
   path: '/Web-SEO/$service',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AlarmeAntiIntrusionIndexRoute =
+  AlarmeAntiIntrusionIndexRouteImport.update({
+    id: '/alarme-anti-intrusion/',
+    path: '/alarme-anti-intrusion/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AlarmeAntiIntrusionServiceRoute =
+  AlarmeAntiIntrusionServiceRouteImport.update({
+    id: '/alarme-anti-intrusion/$service',
+    path: '/alarme-anti-intrusion/$service',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ControleAccesIndexRoute = ControleAccesIndexRouteImport.update({
+  id: '/controle-acces/',
+  path: '/controle-acces/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ControleAccesServiceRoute = ControleAccesServiceRouteImport.update({
+  id: '/controle-acces/$service',
+  path: '/controle-acces/$service',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const InfrastructureReseauxIndexRoute =
   InfrastructureReseauxIndexRouteImport.update({
     id: '/infrastructure-reseaux/',
@@ -123,6 +153,26 @@ const InterconnexionSitesServiceRoute =
     path: '/interconnexion-sites/$service',
     getParentRoute: () => rootRouteImport,
   } as any)
+const SecuriteIncendieIndexRoute = SecuriteIncendieIndexRouteImport.update({
+  id: '/securite-incendie/',
+  path: '/securite-incendie/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SecuriteIncendieServiceRoute = SecuriteIncendieServiceRouteImport.update({
+  id: '/securite-incendie/$service',
+  path: '/securite-incendie/$service',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServeursSystemesIndexRoute = ServeursSystemesIndexRouteImport.update({
+  id: '/serveurs-systemes/',
+  path: '/serveurs-systemes/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServeursSystemesServiceRoute = ServeursSystemesServiceRouteImport.update({
+  id: '/serveurs-systemes/$service',
+  path: '/serveurs-systemes/$service',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TelephonieEntrepriseIndexRoute =
   TelephonieEntrepriseIndexRouteImport.update({
     id: '/telephonie-entreprise/',
@@ -171,12 +221,20 @@ export interface FileRoutesByFullPath {
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/alarme-anti-intrusion/$service': typeof AlarmeAntiIntrusionServiceRoute
+  '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
+  '/securite-incendie/$service': typeof SecuriteIncendieServiceRoute
+  '/serveurs-systemes/$service': typeof ServeursSystemesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
   '/videosurveillance/$service': typeof VideosurveillanceServiceRoute
+  '/alarme-anti-intrusion/': typeof AlarmeAntiIntrusionIndexRoute
+  '/controle-acces/': typeof ControleAccesIndexRoute
   '/infrastructure-reseaux/': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites/': typeof InterconnexionSitesIndexRoute
+  '/securite-incendie/': typeof SecuriteIncendieIndexRoute
+  '/serveurs-systemes/': typeof ServeursSystemesIndexRoute
   '/telephonie-entreprise/': typeof TelephonieEntrepriseIndexRoute
   '/videosurveillance/': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
@@ -196,12 +254,20 @@ export interface FileRoutesByTo {
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/alarme-anti-intrusion/$service': typeof AlarmeAntiIntrusionServiceRoute
+  '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
+  '/securite-incendie/$service': typeof SecuriteIncendieServiceRoute
+  '/serveurs-systemes/$service': typeof ServeursSystemesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
   '/videosurveillance/$service': typeof VideosurveillanceServiceRoute
+  '/alarme-anti-intrusion': typeof AlarmeAntiIntrusionIndexRoute
+  '/controle-acces': typeof ControleAccesIndexRoute
   '/infrastructure-reseaux': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites': typeof InterconnexionSitesIndexRoute
+  '/securite-incendie': typeof SecuriteIncendieIndexRoute
+  '/serveurs-systemes': typeof ServeursSystemesIndexRoute
   '/telephonie-entreprise': typeof TelephonieEntrepriseIndexRoute
   '/videosurveillance': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
@@ -222,12 +288,20 @@ export interface FileRoutesById {
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
+  '/alarme-anti-intrusion/$service': typeof AlarmeAntiIntrusionServiceRoute
+  '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
+  '/securite-incendie/$service': typeof SecuriteIncendieServiceRoute
+  '/serveurs-systemes/$service': typeof ServeursSystemesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
   '/videosurveillance/$service': typeof VideosurveillanceServiceRoute
+  '/alarme-anti-intrusion/': typeof AlarmeAntiIntrusionIndexRoute
+  '/controle-acces/': typeof ControleAccesIndexRoute
   '/infrastructure-reseaux/': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites/': typeof InterconnexionSitesIndexRoute
+  '/securite-incendie/': typeof SecuriteIncendieIndexRoute
+  '/serveurs-systemes/': typeof ServeursSystemesIndexRoute
   '/telephonie-entreprise/': typeof TelephonieEntrepriseIndexRoute
   '/videosurveillance/': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
@@ -249,12 +323,20 @@ export interface FileRouteTypes {
     | '/web-seo'
     | '/Infogerance/$domaine'
     | '/Web-SEO/$service'
+    | '/alarme-anti-intrusion/$service'
+    | '/controle-acces/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
+    | '/securite-incendie/$service'
+    | '/serveurs-systemes/$service'
     | '/telephonie-entreprise/$service'
     | '/videosurveillance/$service'
+    | '/alarme-anti-intrusion/'
+    | '/controle-acces/'
     | '/infrastructure-reseaux/'
     | '/interconnexion-sites/'
+    | '/securite-incendie/'
+    | '/serveurs-systemes/'
     | '/telephonie-entreprise/'
     | '/videosurveillance/'
     | '/Formation/$pole/$module'
@@ -274,12 +356,20 @@ export interface FileRouteTypes {
     | '/web-seo'
     | '/Infogerance/$domaine'
     | '/Web-SEO/$service'
+    | '/alarme-anti-intrusion/$service'
+    | '/controle-acces/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
+    | '/securite-incendie/$service'
+    | '/serveurs-systemes/$service'
     | '/telephonie-entreprise/$service'
     | '/videosurveillance/$service'
+    | '/alarme-anti-intrusion'
+    | '/controle-acces'
     | '/infrastructure-reseaux'
     | '/interconnexion-sites'
+    | '/securite-incendie'
+    | '/serveurs-systemes'
     | '/telephonie-entreprise'
     | '/videosurveillance'
     | '/Formation/$pole/$module'
@@ -299,12 +389,20 @@ export interface FileRouteTypes {
     | '/web-seo'
     | '/Infogerance/$domaine'
     | '/Web-SEO/$service'
+    | '/alarme-anti-intrusion/$service'
+    | '/controle-acces/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
+    | '/securite-incendie/$service'
+    | '/serveurs-systemes/$service'
     | '/telephonie-entreprise/$service'
     | '/videosurveillance/$service'
+    | '/alarme-anti-intrusion/'
+    | '/controle-acces/'
     | '/infrastructure-reseaux/'
     | '/interconnexion-sites/'
+    | '/securite-incendie/'
+    | '/serveurs-systemes/'
     | '/telephonie-entreprise/'
     | '/videosurveillance/'
     | '/Formation/$pole/$module'
@@ -325,12 +423,20 @@ export interface RootRouteChildren {
   WebSeoRoute: typeof WebSeoRoute
   InfogeranceDomaineRoute: typeof InfogeranceDomaineRoute
   WebSEOServiceRoute: typeof WebSEOServiceRoute
+  AlarmeAntiIntrusionServiceRoute: typeof AlarmeAntiIntrusionServiceRoute
+  ControleAccesServiceRoute: typeof ControleAccesServiceRoute
   InfrastructureReseauxServiceRoute: typeof InfrastructureReseauxServiceRoute
   InterconnexionSitesServiceRoute: typeof InterconnexionSitesServiceRoute
+  SecuriteIncendieServiceRoute: typeof SecuriteIncendieServiceRoute
+  ServeursSystemesServiceRoute: typeof ServeursSystemesServiceRoute
   TelephonieEntrepriseServiceRoute: typeof TelephonieEntrepriseServiceRoute
   VideosurveillanceServiceRoute: typeof VideosurveillanceServiceRoute
+  AlarmeAntiIntrusionIndexRoute: typeof AlarmeAntiIntrusionIndexRoute
+  ControleAccesIndexRoute: typeof ControleAccesIndexRoute
   InfrastructureReseauxIndexRoute: typeof InfrastructureReseauxIndexRoute
   InterconnexionSitesIndexRoute: typeof InterconnexionSitesIndexRoute
+  SecuriteIncendieIndexRoute: typeof SecuriteIncendieIndexRoute
+  ServeursSystemesIndexRoute: typeof ServeursSystemesIndexRoute
   TelephonieEntrepriseIndexRoute: typeof TelephonieEntrepriseIndexRoute
   VideosurveillanceIndexRoute: typeof VideosurveillanceIndexRoute
   FormationPoleModuleRoute: typeof FormationPoleModuleRoute
@@ -430,6 +536,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WebSEOServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/alarme-anti-intrusion/': {
+      id: '/alarme-anti-intrusion/'
+      path: '/alarme-anti-intrusion'
+      fullPath: '/alarme-anti-intrusion/'
+      preLoaderRoute: typeof AlarmeAntiIntrusionIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alarme-anti-intrusion/$service': {
+      id: '/alarme-anti-intrusion/$service'
+      path: '/alarme-anti-intrusion/$service'
+      fullPath: '/alarme-anti-intrusion/$service'
+      preLoaderRoute: typeof AlarmeAntiIntrusionServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/controle-acces/': {
+      id: '/controle-acces/'
+      path: '/controle-acces'
+      fullPath: '/controle-acces/'
+      preLoaderRoute: typeof ControleAccesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/controle-acces/$service': {
+      id: '/controle-acces/$service'
+      path: '/controle-acces/$service'
+      fullPath: '/controle-acces/$service'
+      preLoaderRoute: typeof ControleAccesServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/infrastructure-reseaux/': {
       id: '/infrastructure-reseaux/'
       path: '/infrastructure-reseaux'
@@ -456,6 +590,34 @@ declare module '@tanstack/react-router' {
       path: '/interconnexion-sites/$service'
       fullPath: '/interconnexion-sites/$service'
       preLoaderRoute: typeof InterconnexionSitesServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/securite-incendie/': {
+      id: '/securite-incendie/'
+      path: '/securite-incendie'
+      fullPath: '/securite-incendie/'
+      preLoaderRoute: typeof SecuriteIncendieIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/securite-incendie/$service': {
+      id: '/securite-incendie/$service'
+      path: '/securite-incendie/$service'
+      fullPath: '/securite-incendie/$service'
+      preLoaderRoute: typeof SecuriteIncendieServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/serveurs-systemes/': {
+      id: '/serveurs-systemes/'
+      path: '/serveurs-systemes'
+      fullPath: '/serveurs-systemes/'
+      preLoaderRoute: typeof ServeursSystemesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/serveurs-systemes/$service': {
+      id: '/serveurs-systemes/$service'
+      path: '/serveurs-systemes/$service'
+      fullPath: '/serveurs-systemes/$service'
+      preLoaderRoute: typeof ServeursSystemesServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/telephonie-entreprise/': {
@@ -517,12 +679,20 @@ const rootRouteChildren: RootRouteChildren = {
   WebSeoRoute: WebSeoRoute,
   InfogeranceDomaineRoute: InfogeranceDomaineRoute,
   WebSEOServiceRoute: WebSEOServiceRoute,
+  AlarmeAntiIntrusionServiceRoute: AlarmeAntiIntrusionServiceRoute,
+  ControleAccesServiceRoute: ControleAccesServiceRoute,
   InfrastructureReseauxServiceRoute: InfrastructureReseauxServiceRoute,
   InterconnexionSitesServiceRoute: InterconnexionSitesServiceRoute,
+  SecuriteIncendieServiceRoute: SecuriteIncendieServiceRoute,
+  ServeursSystemesServiceRoute: ServeursSystemesServiceRoute,
   TelephonieEntrepriseServiceRoute: TelephonieEntrepriseServiceRoute,
   VideosurveillanceServiceRoute: VideosurveillanceServiceRoute,
+  AlarmeAntiIntrusionIndexRoute: AlarmeAntiIntrusionIndexRoute,
+  ControleAccesIndexRoute: ControleAccesIndexRoute,
   InfrastructureReseauxIndexRoute: InfrastructureReseauxIndexRoute,
   InterconnexionSitesIndexRoute: InterconnexionSitesIndexRoute,
+  SecuriteIncendieIndexRoute: SecuriteIncendieIndexRoute,
+  ServeursSystemesIndexRoute: ServeursSystemesIndexRoute,
   TelephonieEntrepriseIndexRoute: TelephonieEntrepriseIndexRoute,
   VideosurveillanceIndexRoute: VideosurveillanceIndexRoute,
   FormationPoleModuleRoute: FormationPoleModuleRoute,

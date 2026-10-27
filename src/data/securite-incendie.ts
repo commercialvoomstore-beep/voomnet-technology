@@ -1,0 +1,353 @@
+import type { FaqEntry, NetworkService } from "./infrastructure-reseaux";
+
+export const INCENDIE_SERVICES: NetworkService[] = [
+  {
+    slug: "installation-detection-incendie",
+    name: "Installation de détection incendie",
+    shortName: "Installation détection incendie",
+    kicker: "Sécurité incendie",
+    headline: "Un système de détection incendie conçu pour alerter au plus tôt",
+    summary:
+      "Voomnet Technology installe des systèmes de détection incendie pour les bureaux, entrepôts, hôtels, écoles, cliniques et sites industriels : centrale, détecteurs, déclencheurs manuels et alarmes sonores.",
+    intro:
+      "Quelques minutes suffisent pour qu'un départ de feu devienne incontrôlable. Un système de détection incendie détecte le sinistre à son tout début et alerte immédiatement les occupants pour permettre l'évacuation. Nous concevons le système à partir de la configuration des locaux et de leur usage : découpage en zones, choix du type de détecteur pour chaque pièce, emplacement des déclencheurs manuels et des sirènes, puis installation, programmation et essais de fonctionnement.",
+    metaTitle: "Installation Détection Incendie à Abidjan | Voomnet",
+    metaDescription:
+      "Installation de systèmes de détection incendie à Abidjan : centrale, détecteurs de fumée et thermiques, déclencheurs manuels, alarmes. Étude et devis sous 48h.",
+    keywords:
+      "installation détection incendie, système de détection incendie, détection incendie Abidjan, installateur alarme incendie Côte d'Ivoire",
+    actions: [
+      "Étude des locaux et découpage en zones de détection",
+      "Choix des détecteurs selon l'usage de chaque pièce",
+      "Pose de la centrale, des détecteurs et des déclencheurs manuels",
+      "Câblage dédié et alimentation secourue",
+      "Diffuseurs sonores et lumineux d'évacuation",
+      "Programmation, essais et remise du dossier d'installation",
+    ],
+    benefits: [
+      "Une alerte dès les premiers signes d'incendie",
+      "Une évacuation plus rapide des occupants",
+      "Un système documenté, prêt pour les contrôles",
+    ],
+    faq: [
+      {
+        question: "Quels locaux doivent être équipés ?",
+        answer:
+          "Les obligations dépendent du type d'établissement, de sa taille et de l'activité. Votre bureau de contrôle ou votre assureur peut préciser les exigences applicables ; nous concevons ensuite un système qui y répond.",
+      },
+      {
+        question: "Combien de temps dure l'installation ?",
+        answer:
+          "Cela dépend de la surface et du nombre de zones. Pour un bâtiment de bureaux de taille moyenne, l'installation prend généralement quelques jours, organisés pour limiter la gêne.",
+      },
+      {
+        question: "Le système fonctionne-t-il sans électricité ?",
+        answer:
+          "Oui. La centrale dispose de batteries de secours qui maintiennent la détection et l'alarme pendant les coupures de courant.",
+      },
+    ],
+  },
+  {
+    slug: "centrale-incendie",
+    name: "Centrale incendie",
+    shortName: "Centrale incendie",
+    kicker: "Détection incendie",
+    headline: "Le cerveau de votre système de sécurité incendie",
+    summary:
+      "La centrale incendie (ou tableau de signalisation) surveille en permanence les détecteurs et les déclencheurs, localise l'alarme et commande l'évacuation. Nous installons des centrales conventionnelles et adressables.",
+    intro:
+      "La centrale reçoit les informations de tous les détecteurs et déclencheurs manuels, signale l'alarme et la zone concernée, et commande les sirènes ainsi que, selon l'installation, d'autres actions de sécurité. Elle surveille aussi l'état du système lui-même et signale tout dérangement. Le choix entre une centrale conventionnelle et une centrale adressable dépend de la taille du bâtiment et du niveau de précision souhaité pour localiser un départ de feu.",
+    metaTitle: "Centrale Incendie Conventionnelle & Adressable | Voomnet",
+    metaDescription:
+      "Centrale incendie à Abidjan : centrales conventionnelles et adressables, localisation de l'alarme, commande de l'évacuation et alimentation secourue.",
+    keywords:
+      "centrale incendie, centrale incendie adressable, centrale incendie conventionnelle, tableau de signalisation incendie, ECS incendie",
+    actions: [
+      "Choix d'une centrale conventionnelle ou adressable",
+      "Installation et raccordement des boucles de détection",
+      "Programmation des zones et des messages de localisation",
+      "Commande des diffuseurs d'alarme et des asservissements",
+      "Batteries de secours dimensionnées",
+      "Formation du personnel à la lecture de la centrale",
+    ],
+    benefits: [
+      "Une localisation rapide du départ de feu",
+      "Une surveillance permanente de l'état du système",
+      "Une évacuation déclenchée sans délai",
+    ],
+    faq: [
+      {
+        question: "Quelle différence entre centrale conventionnelle et adressable ?",
+        answer:
+          "La centrale conventionnelle indique la zone en alarme. La centrale adressable identifie précisément le détecteur concerné, ce qui fait gagner un temps précieux dans les grands bâtiments.",
+      },
+      {
+        question: "Où installer la centrale ?",
+        answer:
+          "Dans un lieu accessible et surveillé, généralement à l'accueil ou au poste de sécurité, pour que l'alarme soit vue immédiatement.",
+      },
+      {
+        question: "Peut-on remplacer une ancienne centrale ?",
+        answer:
+          "Oui. Selon l'état des détecteurs et du câblage, nous remplaçons la centrale seule ou modernisons l'ensemble du système.",
+      },
+    ],
+  },
+  {
+    slug: "detecteur-fumee",
+    name: "Détecteur de fumée",
+    shortName: "Détecteur de fumée",
+    kicker: "Détection incendie",
+    headline: "La détection la plus précoce pour la majorité des locaux",
+    summary:
+      "Le détecteur de fumée optique repère les fumées dès le début d'un incendie. Nous installons des détecteurs de fumée raccordés à une centrale pour les bureaux, chambres d'hôtel, couloirs, archives et locaux techniques.",
+    intro:
+      "La plupart des incendies produisent de la fumée bien avant les flammes. Le détecteur de fumée optique est donc le détecteur le plus utilisé dans les bâtiments professionnels. Son emplacement compte autant que le modèle : hauteur du plafond, poutres, ventilation et surface couverte déterminent le nombre de détecteurs nécessaires. Dans les locaux où la fumée ou la poussière est normale (cuisines, ateliers), nous lui préférons d'autres technologies.",
+    metaTitle: "Détecteur de Fumée Professionnel à Abidjan | Voomnet",
+    metaDescription:
+      "Installation de détecteurs de fumée optiques raccordés à une centrale incendie à Abidjan : bureaux, hôtels, archives, locaux techniques. Pose et tests.",
+    keywords:
+      "détecteur de fumée, détecteur de fumée optique, détecteur de fumée entreprise, détecteur fumée hôtel, installation détecteur de fumée Abidjan",
+    actions: [
+      "Calcul du nombre de détecteurs selon la surface et la hauteur",
+      "Pose des détecteurs optiques de fumée",
+      "Raccordement à la centrale incendie",
+      "Indicateurs d'action pour les locaux fermés",
+      "Tests de déclenchement à la mise en service",
+      "Remplacement des détecteurs en fin de vie",
+    ],
+    benefits: [
+      "Une alerte au tout début d'un incendie",
+      "Une couverture adaptée à chaque local",
+      "Un entretien simple et régulier",
+    ],
+    faq: [
+      {
+        question: "Où ne faut-il pas installer de détecteur de fumée ?",
+        answer:
+          "Dans les cuisines, les ateliers poussiéreux ou les locaux humides, où il déclencherait à tort. On y installe plutôt des détecteurs thermiques.",
+      },
+      {
+        question: "Combien de temps dure un détecteur de fumée ?",
+        answer:
+          "Un détecteur doit être testé régulièrement et remplacé selon les recommandations du fabricant, généralement après une dizaine d'années.",
+      },
+      {
+        question: "Un détecteur autonome suffit-il pour une entreprise ?",
+        answer:
+          "Le détecteur autonome n'alerte que la pièce où il se trouve. Dans un bâtiment professionnel, les détecteurs sont reliés à une centrale qui déclenche l'alarme générale.",
+      },
+    ],
+  },
+  {
+    slug: "detecteur-thermique",
+    name: "Détecteur thermique",
+    shortName: "Détecteur thermique",
+    kicker: "Détection incendie",
+    headline: "La détection fiable là où la fumée est normale",
+    summary:
+      "Le détecteur thermique réagit à une élévation anormale de la température. Il protège les cuisines, chaufferies, ateliers, parkings et locaux poussiéreux où un détecteur de fumée déclencherait à tort.",
+    intro:
+      "Dans certains locaux, la présence de fumée, de vapeur ou de poussière est normale. Un détecteur de fumée y provoquerait des fausses alarmes à répétition. Le détecteur thermique surveille la température : il déclenche lorsqu'un seuil est atteint ou lorsque la température monte trop rapidement (détecteur thermovélocimétrique). Il complète les détecteurs de fumée pour une couverture complète du bâtiment.",
+    metaTitle: "Détecteur Thermique Incendie pour Locaux à Risque",
+    metaDescription:
+      "Détecteurs thermiques et thermovélocimétriques à Abidjan pour cuisines, chaufferies, ateliers et parkings. Raccordement à la centrale incendie.",
+    keywords:
+      "détecteur thermique, détecteur thermovélocimétrique, détecteur de chaleur, détecteur incendie cuisine, détection incendie atelier",
+    actions: [
+      "Identification des locaux à risque de fausse alarme",
+      "Choix entre détection à seuil fixe et thermovélocimétrique",
+      "Pose et raccordement à la centrale incendie",
+      "Adaptation aux environnements chauds ou humides",
+      "Tests de fonctionnement",
+      "Remplacement et maintenance",
+    ],
+    benefits: [
+      "Une détection fiable dans les locaux difficiles",
+      "La fin des fausses alarmes en cuisine ou en atelier",
+      "Une couverture complète du bâtiment avec les détecteurs de fumée",
+    ],
+    faq: [
+      {
+        question: "Détecteur thermique ou détecteur de fumée ?",
+        answer:
+          "Le détecteur de fumée réagit plus tôt et convient à la majorité des locaux. Le détecteur thermique est réservé aux pièces où fumée, vapeur ou poussière sont normales.",
+      },
+      {
+        question: "Qu'est-ce qu'un détecteur thermovélocimétrique ?",
+        answer:
+          "Il déclenche soit quand la température atteint un seuil, soit quand elle augmente anormalement vite, ce qui permet de réagir avant que le seuil soit atteint.",
+      },
+      {
+        question: "Peut-on l'installer dans une cuisine professionnelle ?",
+        answer:
+          "Oui, c'est l'un de ses usages principaux. Nous choisissons un modèle adapté à la température normale de la cuisine.",
+      },
+    ],
+  },
+  {
+    slug: "declencheur-manuel",
+    name: "Déclencheur manuel d'alarme",
+    shortName: "Déclencheur manuel",
+    kicker: "Détection incendie",
+    headline: "Permettre à chacun de donner l'alerte en un geste",
+    summary:
+      "Le déclencheur manuel (boîtier rouge « bris de glace » ou à réarmement) permet à toute personne témoin d'un incendie de déclencher l'alarme. Nous les installons aux endroits stratégiques de vos bâtiments.",
+    intro:
+      "Une personne peut voir un départ de feu avant qu'un détecteur ne le repère. Le déclencheur manuel lui permet de déclencher immédiatement l'alarme générale. Pour être efficace, il doit être visible, accessible et placé sur les chemins d'évacuation, près des sorties et des escaliers. Nous installons des déclencheurs à membrane réarmable, plus pratiques à l'usage que les modèles à vitre à remplacer.",
+    metaTitle: "Déclencheur Manuel d'Alarme Incendie à Abidjan | Voomnet",
+    metaDescription:
+      "Installation de déclencheurs manuels d'alarme incendie à Abidjan : boîtiers réarmables, positionnement près des sorties et raccordement à la centrale.",
+    keywords:
+      "déclencheur manuel, déclencheur manuel incendie, boîtier bris de glace, bouton alarme incendie, déclencheur réarmable",
+    actions: [
+      "Positionnement près des sorties et sur les chemins d'évacuation",
+      "Pose à hauteur accessible et signalisation",
+      "Modèles réarmables ou à vitre selon les besoins",
+      "Capots de protection contre les déclenchements accidentels",
+      "Raccordement à la centrale incendie",
+      "Essais de déclenchement et réarmement",
+    ],
+    benefits: [
+      "Une alerte possible avant même la détection automatique",
+      "Des boîtiers faciles à trouver en situation d'urgence",
+      "Un réarmement rapide après un essai ou une fausse manœuvre",
+    ],
+    faq: [
+      {
+        question: "Où placer les déclencheurs manuels ?",
+        answer:
+          "Près des sorties, des escaliers et sur les circulations, de façon à ce qu'une personne qui évacue en trouve un sur son chemin.",
+      },
+      {
+        question: "Comment éviter les déclenchements accidentels ?",
+        answer:
+          "Un capot de protection transparent peut être ajouté dans les lieux de passage ou exposés aux chocs, sans gêner l'utilisation en cas d'urgence.",
+      },
+      {
+        question: "Faut-il remplacer la vitre après usage ?",
+        answer:
+          "Les modèles à membrane réarmable se remettent en service avec une clé, sans pièce à remplacer.",
+      },
+    ],
+  },
+  {
+    slug: "alarme-incendie",
+    name: "Alarme incendie & diffuseurs d'évacuation",
+    shortName: "Alarme incendie",
+    kicker: "Évacuation",
+    headline: "Un signal d'évacuation entendu et compris partout dans le bâtiment",
+    summary:
+      "Sirènes, diffuseurs sonores et flashs lumineux : nous installons l'alarme incendie qui signale l'évacuation à tous les occupants, y compris dans les zones bruyantes et pour les personnes malentendantes.",
+    intro:
+      "Détecter un incendie ne sert à rien si les occupants ne sont pas alertés. L'alarme incendie diffuse un signal d'évacuation distinct de toute autre sonnerie, audible dans tous les locaux. Dans les ateliers bruyants, les sanitaires ou pour les personnes malentendantes, des flashs lumineux complètent le signal sonore. Nous dimensionnons le nombre et la puissance des diffuseurs pour couvrir l'ensemble du bâtiment.",
+    metaTitle: "Alarme Incendie & Diffuseurs d'Évacuation | Voomnet",
+    metaDescription:
+      "Alarme incendie à Abidjan : sirènes, diffuseurs sonores et flashs lumineux d'évacuation, dimensionnés pour être entendus dans tout le bâtiment.",
+    keywords:
+      "alarme incendie, sirène incendie, diffuseur sonore incendie, flash incendie, alarme évacuation, système alarme incendie Abidjan",
+    actions: [
+      "Dimensionnement des diffuseurs selon les locaux",
+      "Sirènes et diffuseurs sonores d'évacuation",
+      "Flashs lumineux pour zones bruyantes et personnes malentendantes",
+      "Raccordement et programmation sur la centrale",
+      "Essais d'audibilité dans tous les locaux",
+      "Accompagnement pour les exercices d'évacuation",
+    ],
+    benefits: [
+      "Un signal d'évacuation perçu par tous",
+      "Une évacuation plus rapide et mieux organisée",
+      "Une solution adaptée aux environnements bruyants",
+    ],
+    faq: [
+      {
+        question: "L'alarme incendie est-elle différente d'une alarme anti-intrusion ?",
+        answer:
+          "Oui. L'alarme incendie émet un signal d'évacuation spécifique et fonctionne sur un système dédié, indépendant de l'alarme anti-intrusion.",
+      },
+      {
+        question: "Faut-il des flashs lumineux ?",
+        answer:
+          "Ils sont recommandés dans les zones bruyantes, les sanitaires et partout où se trouvent des personnes malentendantes, en complément du signal sonore.",
+      },
+      {
+        question: "Peut-on tester l'alarme sans évacuer tout le bâtiment ?",
+        answer:
+          "Oui. Les essais périodiques se planifient avec vous, en prévenant les occupants, et peuvent être réalisés zone par zone.",
+      },
+    ],
+  },
+  {
+    slug: "maintenance-systeme-incendie",
+    name: "Maintenance de système incendie",
+    shortName: "Maintenance incendie",
+    kicker: "Sécurité incendie",
+    headline: "Un système de détection incendie toujours prêt à fonctionner",
+    summary:
+      "Nos contrats de maintenance de système incendie comprennent les vérifications périodiques de la centrale, des détecteurs, des déclencheurs et des alarmes, le remplacement des batteries et un rapport après chaque visite.",
+    intro:
+      "Un système de détection incendie qui n'est pas entretenu peut ne pas fonctionner le jour où il est nécessaire : détecteurs encrassés, batteries usées, dérangements ignorés. La maintenance périodique vérifie chaque élément, corrige les défauts et trace les interventions. Nous reprenons aussi la maintenance de systèmes installés par d'autres prestataires, après un état des lieux complet.",
+    metaTitle: "Maintenance Système Incendie à Abidjan | Voomnet",
+    metaDescription:
+      "Maintenance de systèmes de détection incendie à Abidjan : vérifications périodiques, tests des détecteurs, batteries, dépannage et rapports d'intervention.",
+    keywords:
+      "maintenance système incendie, maintenance détection incendie, vérification alarme incendie, contrat maintenance incendie Abidjan",
+    actions: [
+      "Vérification de la centrale et de ses alimentations",
+      "Tests des détecteurs et des déclencheurs manuels",
+      "Contrôle des sirènes et des flashs d'évacuation",
+      "Remplacement des batteries et des détecteurs en fin de vie",
+      "Dépannage en cas de dérangement",
+      "Rapport d'intervention après chaque visite",
+    ],
+    benefits: [
+      "Un système fiable le jour où il en faut",
+      "Des interventions tracées et documentées",
+      "Moins de fausses alarmes grâce à des détecteurs entretenus",
+    ],
+    faq: [
+      {
+        question: "À quelle fréquence faut-il entretenir un système incendie ?",
+        answer:
+          "Une vérification au moins annuelle est généralement recommandée, voire plus fréquente selon l'établissement et les exigences de votre assureur ou de votre bureau de contrôle.",
+      },
+      {
+        question: "Pouvez-vous reprendre un système installé par un autre prestataire ?",
+        answer:
+          "Oui. Nous réalisons d'abord un état des lieux, identifions les éléments défectueux ou obsolètes, puis prenons en charge la maintenance.",
+      },
+      {
+        question: "Que faire en cas de dérangement affiché sur la centrale ?",
+        answer:
+          "Contactez-nous : nous diagnostiquons le dérangement et intervenons pour remettre le système en état de fonctionnement.",
+      },
+    ],
+  },
+];
+
+export const INCENDIE_SERVICE_BY_SLUG = Object.fromEntries(
+  INCENDIE_SERVICES.map((s) => [s.slug, s]),
+);
+
+export const INCENDIE_FAQ: FaqEntry[] = [
+  {
+    question: "Qu'est-ce qu'un système de détection incendie ?",
+    answer:
+      "C'est un ensemble de détecteurs automatiques, de déclencheurs manuels et de diffuseurs d'alarme reliés à une centrale, qui détecte un départ de feu et alerte les occupants pour qu'ils évacuent.",
+  },
+  {
+    question: "Mon établissement doit-il être équipé ?",
+    answer:
+      "Les exigences dépendent du type d'établissement, de sa taille et de son activité. Votre bureau de contrôle ou votre assureur peut vous les préciser ; nous concevons ensuite le système adapté.",
+  },
+  {
+    question: "Intervenez-vous partout en Côte d'Ivoire ?",
+    answer:
+      "Oui. Basés à Abidjan, nous installons et maintenons des systèmes de détection incendie dans toute la Côte d'Ivoire.",
+  },
+  {
+    question: "Proposez-vous des contrats de maintenance ?",
+    answer:
+      "Oui. Nous assurons les vérifications périodiques, le remplacement des éléments usés et le dépannage, avec un rapport après chaque visite.",
+  },
+];
