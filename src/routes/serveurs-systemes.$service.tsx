@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { DetailPage } from "@/components/DetailPage";
 import { FaqList } from "@/components/FaqList";
+import { InternalLinks } from "@/components/InternalLinks";
 import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { SERVEURS_SERVICE_BY_SLUG, SERVEURS_SERVICES } from "@/data/serveurs-systemes";
 

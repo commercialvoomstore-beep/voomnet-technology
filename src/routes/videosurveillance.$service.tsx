@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { DetailPage } from "@/components/DetailPage";
 import { FaqList } from "@/components/FaqList";
+import { InternalLinks } from "@/components/InternalLinks";
 import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import {
   VIDEOSURVEILLANCE_SERVICE_BY_SLUG,
@@ -60,6 +61,7 @@ function VideosurveillanceServicePage() {
   }
 
   return (
+    <>
     <DetailPage
       kicker={service.kicker}
       title={service.name}
@@ -101,5 +103,7 @@ function VideosurveillanceServicePage() {
         </div>
       </div>
     </DetailPage>
+    <InternalLinks currentPath="/videosurveillance" relatedPaths={["/controle-acces", "/alarme-anti-intrusion", "/infrastructure-reseaux"]} />
+    </>
   );
 }
