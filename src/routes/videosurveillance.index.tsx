@@ -46,9 +46,9 @@ const STRENGTHS = [
       "Basés à Cocody Angré, nous installons et maintenons votre vidéosurveillance à Abidjan et partout en Côte d'Ivoire.",
   },
   {
-    title: "Un système conforme",
+    title: "Un système respectueux",
     description:
-      "Implantation des caméras proportionnée, affichage et formalités auprès de l'ARTCI : nous vous aidons à respecter la réglementation.",
+      "Implantation des caméras proportionnée et accès aux images réservé aux personnes autorisées, dans le respect de la vie privée.",
   },
 ];
 

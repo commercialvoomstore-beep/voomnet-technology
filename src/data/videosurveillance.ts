@@ -208,18 +208,18 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Caméras de lecture de plaques et de comptage selon les besoins",
       "Intégration avec le contrôle d'accès et l'alarme",
       "Affichage d'information et respect de la vie privée des salariés",
-      "Accompagnement sur les formalités auprès de l'ARTCI",
+      "Paramétrage des droits d'accès aux images",
     ],
     benefits: [
       "Un effet dissuasif sur les vols et les intrusions",
       "Des preuves exploitables en cas d'incident",
-      "Un système conforme et respectueux de vos collaborateurs",
+      "Un système respectueux de la vie privée de vos collaborateurs",
     ],
     faq: [
       {
         question: "La vidéosurveillance en entreprise est-elle réglementée ?",
         answer:
-          "Oui. En Côte d'Ivoire, les images de personnes sont des données personnelles protégées par la loi, sous le contrôle de l'ARTCI. Il faut notamment informer les personnes filmées et respecter certaines formalités. Nous vous accompagnons sur ces points.",
+          "Oui. En Côte d'Ivoire, les images de personnes sont des données personnelles protégées par la loi, sous le contrôle de l'ARTCI. Il faut notamment informer les personnes filmées et accomplir les formalités prévues. Ces démarches restent à la charge de l'entreprise ; de notre côté, nous concevons une implantation des caméras proportionnée à l'objectif de sécurité.",
       },
       {
         question: "Peut-on filmer les postes de travail des salariés ?",
