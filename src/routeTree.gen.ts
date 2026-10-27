@@ -17,6 +17,7 @@ import { Route as DeveloppementApplicationRouteImport } from './routes/developpe
 import { Route as FormationRouteImport } from './routes/formation'
 import { Route as InfogeranceRouteImport } from './routes/infogerance'
 import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
+import { Route as NosServicesRouteImport } from './routes/nos-services'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as WebSeoRouteImport } from './routes/web-seo'
 import { Route as InfogeranceDomaineRouteImport } from './routes/Infogerance.$domaine'
@@ -65,6 +66,11 @@ const Microsoft365Route = Microsoft365RouteImport.update({
   path: '/microsoft-365',
   getParentRoute: () => rootRouteImport,
 } as any)
+const NosServicesRoute = NosServicesRouteImport.update({
+  id: '/nos-services',
+  path: '/nos-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
@@ -105,6 +111,7 @@ export interface FileRoutesByFullPath {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/nos-services': typeof NosServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
@@ -121,6 +128,7 @@ export interface FileRoutesByTo {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/nos-services': typeof NosServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
@@ -138,6 +146,7 @@ export interface FileRoutesById {
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
   '/microsoft-365': typeof Microsoft365Route
+  '/nos-services': typeof NosServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/web-seo': typeof WebSeoRoute
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
@@ -156,6 +165,7 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/microsoft-365'
+    | '/nos-services'
     | '/sitemap.xml'
     | '/web-seo'
     | '/Infogerance/$domaine'
@@ -172,6 +182,7 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/microsoft-365'
+    | '/nos-services'
     | '/sitemap.xml'
     | '/web-seo'
     | '/Infogerance/$domaine'
@@ -188,6 +199,7 @@ export interface FileRouteTypes {
     | '/formation'
     | '/infogerance'
     | '/microsoft-365'
+    | '/nos-services'
     | '/sitemap.xml'
     | '/web-seo'
     | '/Infogerance/$domaine'
@@ -205,6 +217,7 @@ export interface RootRouteChildren {
   FormationRoute: typeof FormationRoute
   InfogeranceRoute: typeof InfogeranceRoute
   Microsoft365Route: typeof Microsoft365Route
+  NosServicesRoute: typeof NosServicesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   WebSeoRoute: typeof WebSeoRoute
   InfogeranceDomaineRoute: typeof InfogeranceDomaineRoute
@@ -271,6 +284,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof Microsoft365RouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/nos-services': {
+      id: '/nos-services'
+      path: '/nos-services'
+      fullPath: '/nos-services'
+      preLoaderRoute: typeof NosServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/sitemap.xml': {
       id: '/sitemap.xml'
       path: '/sitemap.xml'
@@ -325,6 +345,7 @@ const rootRouteChildren: RootRouteChildren = {
   FormationRoute: FormationRoute,
   InfogeranceRoute: InfogeranceRoute,
   Microsoft365Route: Microsoft365Route,
+  NosServicesRoute: NosServicesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   WebSeoRoute: WebSeoRoute,
   InfogeranceDomaineRoute: InfogeranceDomaineRoute,

@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 const NAV_ITEMS = [
   { href: "/", label: "Accueil" },
   { href: "/a-propos", label: "À propos" },
+  { href: "/nos-services", label: "Nos services" },
   { href: "/infogerance", label: "Infogérance" },
   { href: "/web-seo", label: "Web & SEO" },
   { href: "/developpement-application", label: "Développement" },
@@ -53,7 +54,7 @@ export function SiteHeader() {
             <Link
               key={item.href}
               to={item.href}
-              className={`rounded-md px-1.5 py-2 text-[14.5px] font-medium whitespace-nowrap transition-colors ${
+              className={`rounded-md px-1 py-2 text-[14.5px] 2xl:px-1.5 font-medium whitespace-nowrap transition-colors ${
                 pathname === item.href
                   ? "text-primary dark:text-primary"
                   : "text-muted-foreground hover:text-primary dark:text-secondary-foreground/80 dark:hover:text-primary"
