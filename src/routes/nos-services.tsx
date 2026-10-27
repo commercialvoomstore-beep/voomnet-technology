@@ -7,6 +7,7 @@ import { FORMATION_POLES } from "@/data/formation";
 import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
 import { INTERCONNEXION_SERVICES } from "@/data/interconnexion-sites";
 import { TELEPHONIE_SERVICES } from "@/data/telephonie-entreprise";
+import { VIDEOSURVEILLANCE_SERVICES } from "@/data/videosurveillance";
 
 const TITLE = "Nos Services Informatiques à Abidjan | Voomnet Technology";
 const DESCRIPTION =
@@ -67,6 +68,17 @@ const SERVICE_POLES: ServicePole[] = [
     imageAlt: "Équipe Voomnet Technology déployant une solution de téléphonie IP en entreprise",
     cta: "Découvrir la téléphonie d'entreprise",
     highlights: TELEPHONIE_SERVICES.map((service) => service.shortName),
+  },
+  {
+    to: "/videosurveillance",
+    kicker: "Vidéosurveillance",
+    title: "Vidéosurveillance & caméras IP",
+    description:
+      "Caméras IP, enregistreurs NVR et surveillance à distance : des systèmes de vidéosurveillance conçus, installés et maintenus par nos équipes.",
+    image: "/images/infogerance-africa.jpg",
+    imageAlt: "Techniciens Voomnet Technology installant un système de vidéosurveillance",
+    cta: "Découvrir la vidéosurveillance",
+    highlights: VIDEOSURVEILLANCE_SERVICES.map((service) => service.shortName),
   },
   {
     to: "/microsoft-365",

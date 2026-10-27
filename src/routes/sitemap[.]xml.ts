@@ -6,6 +6,7 @@ import { FORMATION_POLES } from "@/data/formation";
 import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
 import { INTERCONNEXION_SERVICES } from "@/data/interconnexion-sites";
 import { TELEPHONIE_SERVICES } from "@/data/telephonie-entreprise";
+import { VIDEOSURVEILLANCE_SERVICES } from "@/data/videosurveillance";
 
 const BASE_URL = "https://voomnettechnology.ci";
 
@@ -45,6 +46,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/telephonie-entreprise", changefreq: "weekly", priority: "0.9" },
           ...TELEPHONIE_SERVICES.map((service) => ({
             path: `/telephonie-entreprise/${service.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+          })),
+          { path: "/videosurveillance", changefreq: "weekly", priority: "0.9" },
+          ...VIDEOSURVEILLANCE_SERVICES.map((service) => ({
+            path: `/videosurveillance/${service.slug}`,
             changefreq: "monthly" as const,
             priority: "0.8",
           })),
