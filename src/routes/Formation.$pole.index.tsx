@@ -10,6 +10,7 @@ export const Route = createFileRoute("/Formation/$pole/")({
       ? `Formation ${pole.name} à Abidjan | Côte d'Ivoire`
       : "Pôle de formation à Abidjan | Côte d'Ivoire";
     const description = pole?.summary ?? "Nos pôles de formation professionnelle à Abidjan.";
+    const url = `https://voomnettechnology.ci/Formation/${encodeURIComponent(params.pole)}`;
     return {
       meta: [
         { title },
@@ -17,10 +18,12 @@ export const Route = createFileRoute("/Formation/$pole/")({
         { property: "og:title", content: title },
         { property: "og:description", content: description },
         { property: "og:type", content: "article" },
+        { property: "og:url", content: url },
         { property: "og:image", content: "https://voomnettechnology.ci/images/formation.png" },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:image", content: "https://voomnettechnology.ci/images/formation.png" },
       ],
+      links: [{ rel: "canonical", href: url }],
     };
   },
   component: PolePage,

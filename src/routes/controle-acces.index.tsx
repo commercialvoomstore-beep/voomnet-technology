@@ -115,6 +115,7 @@ function ControleAccesPage() {
       faq={CONTROLE_ACCES_FAQ}
       ctaTitle="Besoin de sécuriser vos accès ?"
       ctaText="Visite technique gratuite et devis détaillé sous 48h ouvrées, à Abidjan et partout en Côte d'Ivoire."
+      relatedPaths={["/videosurveillance", "/alarme-anti-intrusion", "/securite-incendie"]}
     />
   );
 }

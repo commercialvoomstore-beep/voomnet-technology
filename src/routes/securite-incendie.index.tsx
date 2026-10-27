@@ -57,7 +57,8 @@ function SecuriteIncendiePage() {
             bureaux, entrepôts, hôtels, écoles, cliniques et sites industriels, en tenant compte des
             exigences de votre bureau de contrôle et de votre assureur. Pour protéger aussi vos
             locaux contre les intrusions, découvrez notre offre d&#x27;
-            <InlineLink to="/alarme-anti-intrusion">alarme anti-intrusion</InlineLink>.
+            <InlineLink to="/alarme-anti-intrusion">alarme anti-intrusion</InlineLink> et
+            de <InlineLink to="/controle-acces">contrôle d&#x27;accès</InlineLink>.
           </p>
         </>
       }
@@ -116,6 +117,7 @@ function SecuriteIncendiePage() {
       faq={INCENDIE_FAQ}
       ctaTitle="Un bâtiment à protéger ?"
       ctaText="Étude gratuite et devis détaillé sous 48h ouvrées, à Abidjan et partout en Côte d'Ivoire."
+      relatedPaths={["/alarme-anti-intrusion", "/controle-acces", "/videosurveillance"]}
     />
   );
 }

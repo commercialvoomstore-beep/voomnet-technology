@@ -9,6 +9,7 @@ export const Route = createFileRoute("/Web-SEO/$service")({
       ? `${service.badge} — ${service.name} à Abidjan | Côte d'Ivoire`
       : "Acquisition & Référencement à Abidjan | Côte d'Ivoire";
     const description = service?.summary ?? "SEO, SEA, IAO, GEO et GOA par nos experts à Abidjan en Côte d'Ivoire.";
+    const url = `https://voomnettechnology.ci/Web-SEO/${encodeURIComponent(params.service)}`;
     return {
       meta: [
         { title },
@@ -16,10 +17,12 @@ export const Route = createFileRoute("/Web-SEO/$service")({
         { property: "og:title", content: title },
         { property: "og:description", content: description },
         { property: "og:type", content: "article" },
+        { property: "og:url", content: url },
         { property: "og:image", content: "https://voomnettechnology.ci/images/web-seo.png" },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:image", content: "https://voomnettechnology.ci/images/web-seo.png" },
       ],
+      links: [{ rel: "canonical", href: url }],
     };
   },
   component: SeoServicePage,

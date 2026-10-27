@@ -167,6 +167,10 @@ function TelephonieEntreprisePage() {
                 >
                   interconnexion de sites
                 </Link>
+                . La qualité de la voix repose sur un{" "}
+                <Link to="/infrastructure-reseaux" className="font-semibold text-primary hover:underline">
+                  réseau local performant
+                </Link>
                 , et nous pouvons ensuite administrer votre téléphonie dans le cadre de notre{" "}
                 <Link to="/infogerance" className="font-semibold text-primary hover:underline">
                   infogérance
@@ -310,7 +314,7 @@ function TelephonieEntreprisePage() {
           </div>
         </section>
 
-        <InternalLinks currentPath="/telephonie-entreprise" />
+        <InternalLinks currentPath="/telephonie-entreprise" relatedPaths={["/infrastructure-reseaux", "/interconnexion-sites", "/serveurs-systemes"]} />
       </main>
     </>
   );

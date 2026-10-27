@@ -115,6 +115,7 @@ function AlarmeAntiIntrusionPage() {
       faq={ALARME_FAQ}
       ctaTitle="Besoin d'une alarme ?"
       ctaText="Visite technique gratuite et devis détaillé sous 48h ouvrées, à Abidjan et partout en Côte d'Ivoire."
+      relatedPaths={["/videosurveillance", "/controle-acces", "/securite-incendie"]}
     />
   );
 }

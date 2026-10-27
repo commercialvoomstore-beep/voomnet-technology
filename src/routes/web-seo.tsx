@@ -13,12 +13,12 @@ export const Route = createFileRoute("/web-seo")({
       { property: "og:description", content: "Conception de sites vitrines et e-commerce modernes à Abidjan. Stratégies SEO, SEA et IAO pour propulser votre entreprise en tête sur Google. Devis sous 48h." },
 
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/web-seo" },
+      { property: "og:url", content: "https://voomnettechnology.ci/web-seo" },
       { property: "og:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },
     ],
-    links: [{ rel: "canonical", href: "/web-seo" }],
+    links: [{ rel: "canonical", href: "https://voomnettechnology.ci/web-seo" }],
   }),
   component: WebSeoPage,
 });

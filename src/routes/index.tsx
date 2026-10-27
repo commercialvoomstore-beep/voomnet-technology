@@ -23,12 +23,34 @@ export const Route = createFileRoute("/")({
           "Votre entreprise informatique à Abidjan : infogérance, support 24/7, cybersécurité, création web et développement d'applications sur mesure en Côte d'Ivoire",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/" },
+      { property: "og:url", content: "https://voomnettechnology.ci/" },
       { property: "og:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://voomnettechnology.ci/" }],
+    scripts: [
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "LocalBusiness",
+          name: "Voomnet Technology",
+          url: "https://voomnettechnology.ci",
+          telephone: "+2250100949494",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Cocody Angré",
+            addressLocality: "Abidjan",
+            addressCountry: "CI",
+          },
+          geo: { "@type": "GeoCoordinates", latitude: 5.36, longitude: -3.99 },
+          areaServed: "Côte d'Ivoire",
+          description:
+            "ESN spécialisée en infrastructure réseau, téléphonie IP, vidéosurveillance, sécurité et infogérance à Abidjan.",
+        }),
+      },
+    ],
   }),
   component: IndexPage,
 });

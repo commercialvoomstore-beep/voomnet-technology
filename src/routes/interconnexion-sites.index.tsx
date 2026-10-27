@@ -170,7 +170,14 @@ function InterconnexionSitesPage() {
                 >
                   infrastructure &amp; réseaux
                 </Link>
-                .
+                . Les liaisons inter-sites supportent aussi la{" "}
+                <Link
+                  to="/telephonie-entreprise"
+                  className="font-semibold text-primary hover:underline"
+                >
+                  téléphonie IP
+                </Link>{" "}
+                entre vos agences.
               </p>
             </div>
           </div>
@@ -309,7 +316,7 @@ function InterconnexionSitesPage() {
           </div>
         </section>
 
-        <InternalLinks currentPath="/interconnexion-sites" />
+        <InternalLinks currentPath="/interconnexion-sites" relatedPaths={["/infrastructure-reseaux", "/telephonie-entreprise", "/serveurs-systemes"]} />
       </main>
     </>
   );
