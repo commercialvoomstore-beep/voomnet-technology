@@ -4,6 +4,7 @@ import { IT_DOMAINS } from "@/data/it-domains";
 import { SEO_SERVICES } from "@/data/seo-services";
 import { FORMATION_POLES } from "@/data/formation";
 import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
+import { INTERCONNEXION_SERVICES } from "@/data/interconnexion-sites";
 
 const BASE_URL = "https://voomnettechnology.ci";
 
@@ -31,6 +32,12 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/infrastructure-reseaux", changefreq: "weekly", priority: "0.9" },
           ...NETWORK_SERVICES.map((service) => ({
             path: `/infrastructure-reseaux/${service.slug}`,
+            changefreq: "monthly" as const,
+            priority: "0.8",
+          })),
+          { path: "/interconnexion-sites", changefreq: "weekly", priority: "0.9" },
+          ...INTERCONNEXION_SERVICES.map((service) => ({
+            path: `/interconnexion-sites/${service.slug}`,
             changefreq: "monthly" as const,
             priority: "0.8",
           })),

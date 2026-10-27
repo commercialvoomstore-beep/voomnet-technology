@@ -5,6 +5,7 @@ import { IT_DOMAINS } from "@/data/it-domains";
 import { SEO_SERVICES } from "@/data/seo-services";
 import { FORMATION_POLES } from "@/data/formation";
 import { NETWORK_SERVICES } from "@/data/infrastructure-reseaux";
+import { INTERCONNEXION_SERVICES } from "@/data/interconnexion-sites";
 
 const TITLE = "Nos Services Informatiques à Abidjan | Voomnet Technology";
 const DESCRIPTION =
@@ -43,6 +44,17 @@ const SERVICE_POLES: ServicePole[] = [
     imageAlt: "Équipe technique Voomnet Technology spécialisée en infrastructure réseau à Abidjan",
     cta: "Découvrir l'infrastructure réseau",
     highlights: NETWORK_SERVICES.slice(0, 6).map((service) => service.shortName),
+  },
+  {
+    to: "/interconnexion-sites",
+    kicker: "Interconnexion de sites",
+    title: "Interconnexion de sites & d'agences",
+    description:
+      "Nous relions votre siège, vos agences et vos sites distants en un seul réseau sécurisé, par VPN, liaison dédiée, pont radio ou satellite Starlink.",
+    image: "/images/team-office.png",
+    imageAlt: "Équipe Voomnet Technology coordonnant l'interconnexion des sites de ses clients",
+    cta: "Découvrir l'interconnexion de sites",
+    highlights: INTERCONNEXION_SERVICES.map((service) => service.shortName),
   },
   {
     to: "/microsoft-365",

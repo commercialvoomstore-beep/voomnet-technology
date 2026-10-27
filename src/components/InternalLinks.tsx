@@ -24,6 +24,11 @@ const ALL_LINKS: InternalLink[] = [
     description: "Installation réseau, câblage Cat6A, fibre optique, Wi-Fi entreprise, baies et maintenance réseau.",
   },
   {
+    to: "/interconnexion-sites",
+    title: "Interconnexion de sites",
+    description: "VPN site à site, liaisons point à point et radio, réseau multi-sites et Starlink entreprise.",
+  },
+  {
     to: "/microsoft-365",
     title: "Microsoft 365",
     description: "Licences Microsoft 365, messagerie professionnelle, Teams et OneDrive, déployés et supportés à Abidjan.",
