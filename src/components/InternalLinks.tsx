@@ -29,6 +29,11 @@ const ALL_LINKS: InternalLink[] = [
     description: "VPN site à site, liaisons point à point et radio, réseau multi-sites et Starlink entreprise.",
   },
   {
+    to: "/telephonie-entreprise",
+    title: "Téléphonie d'entreprise",
+    description: "Téléphonie IP et VoIP, installation IPBX, standard téléphonique IP et téléphonie DECT.",
+  },
+  {
     to: "/microsoft-365",
     title: "Microsoft 365",
     description: "Licences Microsoft 365, messagerie professionnelle, Teams et OneDrive, déployés et supportés à Abidjan.",

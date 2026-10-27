@@ -26,6 +26,8 @@ import { Route as InfrastructureReseauxIndexRouteImport } from './routes/infrast
 import { Route as InfrastructureReseauxServiceRouteImport } from './routes/infrastructure-reseaux.$service'
 import { Route as InterconnexionSitesIndexRouteImport } from './routes/interconnexion-sites.index'
 import { Route as InterconnexionSitesServiceRouteImport } from './routes/interconnexion-sites.$service'
+import { Route as TelephonieEntrepriseIndexRouteImport } from './routes/telephonie-entreprise.index'
+import { Route as TelephonieEntrepriseServiceRouteImport } from './routes/telephonie-entreprise.$service'
 import { Route as FormationPoleIndexRouteImport } from './routes/Formation.$pole.index'
 import { Route as FormationPoleModuleRouteImport } from './routes/Formation.$pole.$module'
 
@@ -119,6 +121,18 @@ const InterconnexionSitesServiceRoute =
     path: '/interconnexion-sites/$service',
     getParentRoute: () => rootRouteImport,
   } as any)
+const TelephonieEntrepriseIndexRoute =
+  TelephonieEntrepriseIndexRouteImport.update({
+    id: '/telephonie-entreprise/',
+    path: '/telephonie-entreprise/',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TelephonieEntrepriseServiceRoute =
+  TelephonieEntrepriseServiceRouteImport.update({
+    id: '/telephonie-entreprise/$service',
+    path: '/telephonie-entreprise/$service',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const FormationPoleIndexRoute = FormationPoleIndexRouteImport.update({
   id: '/Formation/$pole/',
   path: '/Formation/$pole/',
@@ -146,8 +160,10 @@ export interface FileRoutesByFullPath {
   '/Web-SEO/$service': typeof WebSEOServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
+  '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
   '/infrastructure-reseaux/': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites/': typeof InterconnexionSitesIndexRoute
+  '/telephonie-entreprise/': typeof TelephonieEntrepriseIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
   '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
@@ -167,8 +183,10 @@ export interface FileRoutesByTo {
   '/Web-SEO/$service': typeof WebSEOServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
+  '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
   '/infrastructure-reseaux': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites': typeof InterconnexionSitesIndexRoute
+  '/telephonie-entreprise': typeof TelephonieEntrepriseIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
   '/Formation/$pole': typeof FormationPoleIndexRoute
 }
@@ -189,8 +207,10 @@ export interface FileRoutesById {
   '/Web-SEO/$service': typeof WebSEOServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
+  '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
   '/infrastructure-reseaux/': typeof InfrastructureReseauxIndexRoute
   '/interconnexion-sites/': typeof InterconnexionSitesIndexRoute
+  '/telephonie-entreprise/': typeof TelephonieEntrepriseIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
   '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
@@ -212,8 +232,10 @@ export interface FileRouteTypes {
     | '/Web-SEO/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
+    | '/telephonie-entreprise/$service'
     | '/infrastructure-reseaux/'
     | '/interconnexion-sites/'
+    | '/telephonie-entreprise/'
     | '/Formation/$pole/$module'
     | '/Formation/$pole/'
   fileRoutesByTo: FileRoutesByTo
@@ -233,8 +255,10 @@ export interface FileRouteTypes {
     | '/Web-SEO/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
+    | '/telephonie-entreprise/$service'
     | '/infrastructure-reseaux'
     | '/interconnexion-sites'
+    | '/telephonie-entreprise'
     | '/Formation/$pole/$module'
     | '/Formation/$pole'
   id:
@@ -254,8 +278,10 @@ export interface FileRouteTypes {
     | '/Web-SEO/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
+    | '/telephonie-entreprise/$service'
     | '/infrastructure-reseaux/'
     | '/interconnexion-sites/'
+    | '/telephonie-entreprise/'
     | '/Formation/$pole/$module'
     | '/Formation/$pole/'
   fileRoutesById: FileRoutesById
@@ -276,8 +302,10 @@ export interface RootRouteChildren {
   WebSEOServiceRoute: typeof WebSEOServiceRoute
   InfrastructureReseauxServiceRoute: typeof InfrastructureReseauxServiceRoute
   InterconnexionSitesServiceRoute: typeof InterconnexionSitesServiceRoute
+  TelephonieEntrepriseServiceRoute: typeof TelephonieEntrepriseServiceRoute
   InfrastructureReseauxIndexRoute: typeof InfrastructureReseauxIndexRoute
   InterconnexionSitesIndexRoute: typeof InterconnexionSitesIndexRoute
+  TelephonieEntrepriseIndexRoute: typeof TelephonieEntrepriseIndexRoute
   FormationPoleModuleRoute: typeof FormationPoleModuleRoute
   FormationPoleIndexRoute: typeof FormationPoleIndexRoute
 }
@@ -403,6 +431,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InterconnexionSitesServiceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/telephonie-entreprise/': {
+      id: '/telephonie-entreprise/'
+      path: '/telephonie-entreprise'
+      fullPath: '/telephonie-entreprise/'
+      preLoaderRoute: typeof TelephonieEntrepriseIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/telephonie-entreprise/$service': {
+      id: '/telephonie-entreprise/$service'
+      path: '/telephonie-entreprise/$service'
+      fullPath: '/telephonie-entreprise/$service'
+      preLoaderRoute: typeof TelephonieEntrepriseServiceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/Formation/$pole/': {
       id: '/Formation/$pole/'
       path: '/Formation/$pole'
@@ -436,8 +478,10 @@ const rootRouteChildren: RootRouteChildren = {
   WebSEOServiceRoute: WebSEOServiceRoute,
   InfrastructureReseauxServiceRoute: InfrastructureReseauxServiceRoute,
   InterconnexionSitesServiceRoute: InterconnexionSitesServiceRoute,
+  TelephonieEntrepriseServiceRoute: TelephonieEntrepriseServiceRoute,
   InfrastructureReseauxIndexRoute: InfrastructureReseauxIndexRoute,
   InterconnexionSitesIndexRoute: InterconnexionSitesIndexRoute,
+  TelephonieEntrepriseIndexRoute: TelephonieEntrepriseIndexRoute,
   FormationPoleModuleRoute: FormationPoleModuleRoute,
   FormationPoleIndexRoute: FormationPoleIndexRoute,
 }
