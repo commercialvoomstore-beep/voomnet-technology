@@ -21,7 +21,7 @@ export const IT_DOMAINS: ServiceEntry[] = [
       "Administration de serveurs physiques et virtuels (VMware, Proxmox), architecture LAN/WAN, VPN, Wi-Fi sécurisé et supervision 24/7.",
     metaTitle: "Gestion d'Infrastructure Informatique & Réseaux à Abidjan",
     metaDescription:
-      "Administration de serveurs (VMware, Proxmox) et conception de réseaux LAN/WAN sécurisés à Abidjan par Voomnet Technology. Supervision proactive 24/7.",
+      "Administration de serveurs (VMware, Proxmox) et conception de réseaux LAN/WAN sécurisés à Abidjan. Supervision proactive 24/7.",
     intro:
       "Votre infrastructure est le socle de votre activité. Nous concevons, administrons et surveillons vos serveurs, vos réseaux et vos équipements pour garantir disponibilité, performance et évolutivité, à Abidjan comme sur vos sites distants.",
     actions: [
@@ -201,7 +201,7 @@ export const IT_DOMAINS: ServiceEntry[] = [
       "Standards téléphoniques IP (IPBX, 3CX), postes SIP, trunk opérateur, serveur vocal interactif, visioconférence et centres d'appels.",
     metaTitle: "Infogérance Téléphonie IP d'Entreprise à Abidjan",
     metaDescription:
-      "Infogérance de votre téléphonie IP à Abidjan : administration de l'IPBX (3CX, Asterisk), postes SIP, trunks opérateurs, SVI et supervision par Voomnet Technology.",
+      "Infogérance de votre téléphonie IP à Abidjan : administration de l'IPBX (3CX, Asterisk), postes SIP, trunks opérateurs, SVI et supervision.",
     intro:
       "La téléphonie IP unifie voix, mobilité et collaboration sur votre réseau. Nous déployons et administrons votre standard, vos postes et vos usages avancés, avec les marques disponibles dans nos boutiques spécialisées.",
     actions: [

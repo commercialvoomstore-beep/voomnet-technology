@@ -11,7 +11,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Nous mettons en place des VPN site à site IPsec ou WireGuard entre votre siège, vos agences et vos entrepôts : un réseau privé chiffré qui s'appuie sur vos accès Internet existants.",
     intro:
       "Le VPN site à site est la manière la plus rapide et la plus économique de relier deux sites ou plus. Chaque site dispose d'un pare-feu ou d'un routeur qui établit un tunnel chiffré avec les autres : vos collaborateurs accèdent aux serveurs, aux imprimantes et aux applications du siège comme s'ils étaient dans les mêmes locaux. Il fonctionne sur la fibre, l'ADSL, la 4G/5G ou le satellite, et se combine avec une seconde connexion pour garantir la continuité.",
-    metaTitle: "VPN Site à Site Entreprise à Abidjan | Voomnet",
+    metaTitle: "VPN Site à Site Entreprise à Abidjan | Côte d'Ivoire",
     metaDescription:
       "VPN site à site IPsec pour relier siège, agences et entrepôts à Abidjan et en Côte d'Ivoire : tunnels chiffrés, double accès Internet, supervision.",
     keywords:
@@ -58,7 +58,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "La liaison point à point (Point to Point) relie directement deux sites sans passer par Internet : par faisceau radio, par fibre optique ou par ligne louée opérateur. Nous choisissons et déployons la solution adaptée à la distance et au débit visé.",
     intro:
       "Quand deux sites échangent beaucoup de données ou ont besoin d'une latence très faible (vidéosurveillance centralisée, serveurs partagés, téléphonie), une liaison point à point dédiée est souvent plus performante qu'un VPN sur Internet. Le débit est garanti, aucun abonnement Internet n'est sollicité et le trafic reste privé. Selon la distance et l'environnement, nous recommandons un pont radio, une fibre optique privée ou une liaison louée auprès d'un opérateur.",
-    metaTitle: "Liaison Point à Point (PtP) entre Sites à Abidjan | Voomnet",
+    metaTitle: "Liaison Point à Point (PtP) entre Sites à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Liaison point à point entre deux sites à Abidjan : pont radio, fibre privée ou ligne louée. Débit dédié, faible latence, sans dépendre d'Internet.",
     keywords:
@@ -151,7 +151,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Banques, microfinances, assurances, distribution, santé : nous interconnectons vos agences avec votre siège pour partager les applications métiers, la téléphonie et la vidéosurveillance, partout en Côte d'Ivoire.",
     intro:
       "Une agence déconnectée du siège, c'est une caisse qui ne peut plus encaisser, un logiciel métier inaccessible ou des clients qui attendent. Nous concevons un réseau qui relie chaque agence à votre siège d'Abidjan avec le bon niveau de débit, de sécurité et de redondance, et un modèle standardisé qui permet d'ouvrir une nouvelle agence rapidement.",
-    metaTitle: "Interconnexion d'Agences en Côte d'Ivoire | Voomnet",
+    metaTitle: "Interconnexion d'Agences en Côte d'Ivoire | Abidjan",
     metaDescription:
       "Interconnexion d'agences au siège : VPN, liaisons dédiées, double accès Internet et Starlink de secours. Pour banques, microfinances et réseaux de distribution.",
     keywords:
@@ -197,7 +197,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Nous concevons des réseaux multi-sites et inter-sites pilotés de façon centralisée : SD-WAN, VPN maillés, liaisons dédiées, adressage unifié et politique de sécurité commune à tous vos sites.",
     intro:
       "Quand une entreprise grandit, chaque nouveau site ajouté au cas par cas rend le réseau plus complexe et plus fragile. Une architecture multi-sites pensée dès le départ répartit les flux intelligemment entre les liaisons, applique les mêmes règles de sécurité partout et s'administre depuis une console unique. Nous concevons cette architecture et la déployons progressivement, sans interrompre votre activité.",
-    metaTitle: "Réseau Multi-Sites & Inter-Sites d'Entreprise | Voomnet",
+    metaTitle: "Réseau Multi-Sites & Inter-Sites d'Entreprise | Abidjan",
     metaDescription:
       "Conception de réseau multi-sites et inter-sites en Côte d'Ivoire : SD-WAN, VPN maillé, liaisons dédiées, sécurité et supervision centralisées.",
     keywords:

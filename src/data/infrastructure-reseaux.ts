@@ -27,7 +27,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Voomnet Technology réalise l'installation de réseaux informatiques clés en main pour les bureaux, commerces, entrepôts et sites industriels à Abidjan et partout en Côte d'Ivoire.",
     intro:
       "Une installation réseau réussie commence par une étude du site et des usages : nombre de postes, téléphonie IP, vidéosurveillance, Wi-Fi, besoins futurs. Nous dimensionnons ensuite le câblage, les équipements actifs et la baie, puis nous livrons un réseau testé, étiqueté et documenté, prêt à évoluer avec votre entreprise.",
-    metaTitle: "Installation Réseau Informatique à Abidjan | Voomnet",
+    metaTitle: "Installation Réseau Informatique à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Installation de réseau informatique clé en main à Abidjan : étude, câblage, switchs, Wi-Fi, baie et configuration. Réseau testé et documenté. Devis sous 48h.",
     keywords:
@@ -120,7 +120,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Voomnet Technology déploie des réseaux Wi-Fi professionnels pour les bureaux, hôtels, écoles, cliniques et entrepôts : étude de couverture, bornes gérées centralement, accès invités et sécurité WPA3.",
     intro:
       "Une box grand public ne suffit pas à couvrir une entreprise. Un Wi-Fi professionnel repose sur plusieurs bornes coordonnées, placées à partir d'une étude de couverture, alimentées en PoE et administrées depuis une console unique. Vos collaborateurs se déplacent sans coupure, vos visiteurs disposent d'un accès isolé et vous gardez le contrôle sur les usages.",
-    metaTitle: "Wi-Fi Professionnel & Wi-Fi Entreprise à Abidjan | Voomnet",
+    metaTitle: "Wi-Fi Professionnel & Wi-Fi Entreprise à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Installation de Wi-Fi professionnel à Abidjan : étude de couverture, bornes Wi-Fi 6/7, roaming, portail invités et sécurité WPA3. Wi-Fi entreprise sans zone blanche.",
     keywords:
@@ -167,7 +167,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Nous réalisons le câblage informatique de vos bureaux et bâtiments : prises RJ45, chemins de câbles, brassage en baie, repérage et recette, dans le respect des normes de câblage structuré.",
     intro:
       "Le câblage est la fondation physique de votre réseau : il reste en place 15 à 20 ans alors que les équipements changent plusieurs fois. Un câblage structuré bien conçu évite les pannes intermittentes, facilite les déménagements de postes et supporte les débits de demain. Nous intervenons aussi bien en construction neuve qu'en rénovation ou remise en ordre d'un câblage existant.",
-    metaTitle: "Câblage Informatique & Réseau à Abidjan | Voomnet",
+    metaTitle: "Câblage Informatique & Réseau à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Câblage informatique structuré à Abidjan : prises RJ45, Cat6/Cat6A, fibre, baie de brassage, repérage et recette. Un câblage réseau propre et durable.",
     keywords:
@@ -214,7 +214,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Voomnet Technology installe du câblage réseau Cat6A blindé pour les entreprises, data centers et bâtiments neufs à Abidjan : jusqu'à 10 Gb/s sur 100 mètres, idéal pour le Wi-Fi récent et le PoE haute puissance.",
     intro:
       "La catégorie 6A (Classe EA) est aujourd'hui la référence pour un câblage cuivre durable. Avec une bande passante de 500 MHz, elle transporte le 10GBASE-T sur un lien complet de 100 mètres, résiste mieux aux perturbations électromagnétiques et dissipe mieux la chaleur des alimentations PoE. C'est le choix recommandé pour les bâtiments neufs, les salles serveurs et l'alimentation des bornes Wi-Fi 6E et 7.",
-    metaTitle: "Câblage Réseau Cat6A à Abidjan : 10 Gb/s | Voomnet",
+    metaTitle: "Câblage Réseau Cat6A à Abidjan : 10 Gb/s | Côte d'Ivoire",
     metaDescription:
       "Installation de câblage réseau Cat6A à Abidjan : 10 Gb/s sur 100 m, blindage, PoE haute puissance, recette et repérage. Le câblage cuivre prêt pour l'avenir.",
     keywords:
@@ -261,7 +261,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Nous installons des liaisons fibre optique multimode et monomode pour interconnecter vos baies, étages et bâtiments : tirage, soudure par fusion, tiroirs optiques et mesures de recette.",
     intro:
       "Au-delà de 100 mètres, ou dès qu'il faut relier deux bâtiments, la fibre optique s'impose. Elle offre des débits très élevés, n'est pas sensible aux perturbations électriques et isole galvaniquement les bâtiments, un atout face aux surtensions et à la foudre. Nous réalisons des rocades fibre entre étages, des liaisons inter-bâtiments sur campus, sites industriels et hôtels, ainsi que le raccordement de vos baies.",
-    metaTitle: "Installation Fibre Optique Entreprise à Abidjan | Voomnet",
+    metaTitle: "Installation Fibre Optique Entreprise à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Fibre optique d'entreprise à Abidjan : rocades entre étages, liaisons inter-bâtiments, soudure par fusion, tiroirs optiques et mesures de recette.",
     keywords:
@@ -353,9 +353,9 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Nous configurons vos routeurs, pare-feu, switchs et bornes Wi-Fi : VLAN, routage, VPN, DHCP, DNS, qualité de service et règles de sécurité, avec une documentation claire de chaque paramètre.",
     intro:
       "Du matériel haut de gamme mal configuré offre de mauvaises performances et des failles de sécurité. La configuration réseau consiste à traduire vos besoins en règles précises : qui accède à quoi, quels flux sont prioritaires, comment relier vos sites et vos collaborateurs à distance. Nous appliquons les bonnes pratiques de sécurité et sauvegardons chaque configuration.",
-    metaTitle: "Configuration Réseau Entreprise à Abidjan | Voomnet",
+    metaTitle: "Configuration Réseau Entreprise à Abidjan | Côte d'Ivoire",
     metaDescription:
-      "Configuration réseau à Abidjan : routeurs, pare-feu, switchs, VLAN, VPN, DHCP, DNS et QoS. Paramétrage sécurisé et documenté par Voomnet Technology.",
+      "Configuration réseau à Abidjan : routeurs, pare-feu, switchs, VLAN, VPN, DHCP, DNS et QoS. Paramétrage sécurisé et documenté.",
     keywords:
       "configuration réseau, configuration routeur entreprise, configuration pare-feu Abidjan, configuration VLAN, VPN entreprise Côte d'Ivoire",
     actions: [
@@ -401,7 +401,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Nos contrats de maintenance réseau couvrent la supervision, la maintenance préventive, les mises à jour de sécurité et le dépannage de vos équipements, à Abidjan et en Côte d'Ivoire.",
     intro:
       "Un réseau se dégrade avec le temps : firmwares obsolètes, ports défectueux, câbles endommagés, configurations modifiées sans suivi. La maintenance réseau anticipe ces problèmes et garantit une intervention rapide en cas d'incident. Nous adaptons le contrat à la criticité de votre activité, du simple dépannage à la supervision continue.",
-    metaTitle: "Maintenance Réseau Informatique à Abidjan | Voomnet",
+    metaTitle: "Maintenance Réseau Informatique à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Maintenance réseau à Abidjan : supervision, maintenance préventive, mises à jour, dépannage sur site et à distance. Contrats adaptés à votre activité.",
     keywords:

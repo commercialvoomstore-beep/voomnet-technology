@@ -10,7 +10,7 @@ export const Route = createFileRoute("/securite-incendie/$service")({
   head: ({ params }) => {
     const service = INCENDIE_SERVICE_BY_SLUG[params.service];
     if (!service) {
-      return { meta: [{ title: "Sécurité incendie | Voomnet Technology" }] };
+      return { meta: [{ title: "Sécurité Incendie à Abidjan | Côte d'Ivoire" }] };
     }
     const url = `${BASE_URL}/securite-incendie/${service.slug}`;
     return {

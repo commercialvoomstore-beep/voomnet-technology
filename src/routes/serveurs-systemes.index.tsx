@@ -17,7 +17,7 @@ import { SERVEURS_FAQ, SERVEURS_SERVICES } from "@/data/serveurs-systemes";
 
 const BASE_URL = "https://voomnettechnology.ci";
 const PATH = "/serveurs-systemes";
-const TITLE = "Serveurs, Systèmes & Infrastructure IT à Abidjan | Voomnet";
+const TITLE = "Serveurs, Systèmes & Infrastructure IT à Abidjan | Côte d'Ivoire";
 const DESCRIPTION =
   "Infrastructure IT à Abidjan : serveur informatique, Windows et Linux, virtualisation, NAS, sauvegarde, cybersécurité, firewall et VPN entreprise.";
 

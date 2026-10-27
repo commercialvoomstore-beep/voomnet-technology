@@ -8,12 +8,12 @@ export const Route = createFileRoute("/Infogerance/$domaine")({
     const title = domain?.metaTitle
       ? domain.metaTitle
       : domain
-        ? `${domain.name} — Infogérance à Abidjan | Voomnet Technology`
-        : "Domaine d'intervention IT | Voomnet Technology";
+        ? `${domain.name} — Infogérance à Abidjan | Côte d'Ivoire`
+        : "Domaine d'intervention IT à Abidjan | Côte d'Ivoire";
     const description =
       domain?.metaDescription ??
       domain?.summary ??
-      "Découvrez les domaines d'intervention IT de Voomnet Technology à Abidjan.";
+      "Découvrez nos domaines d'intervention IT à Abidjan en Côte d'Ivoire.";
     return {
       meta: [
         { title },

@@ -81,13 +81,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Voomnet Technology | Infogérance & Services IT à Abidjan, Côte d'Ivoire" },
+      { title: "Infogérance & Services IT à Abidjan, Côte d'Ivoire" },
       {
         name: "description",
         content:
-          "Voomnet Technology est votre ESN partenaire en Côte d'Ivoire : infogérance, cybersécurité, cloud, sauvegarde, création de sites web e-commerce, référencement SEO/SEA et formation IT.",
+          "Votre ESN partenaire en Côte d'Ivoire : infogérance, cybersécurité, cloud, sauvegarde, création de sites web e-commerce, référencement SEO/SEA et formation IT à Abidjan.",
       },
-      { name: "author", content: "Voomnet Technology" },
+      { name: "author", content: "Entreprise Informatique Abidjan" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@voomnet" },

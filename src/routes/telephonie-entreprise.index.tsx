@@ -14,7 +14,7 @@ import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { TELEPHONIE_FAQ, TELEPHONIE_SERVICES } from "@/data/telephonie-entreprise";
 
 const BASE_URL = "https://voomnettechnology.ci";
-const TITLE = "Téléphonie IP Côte d'Ivoire : Solutions pour Entreprise | Voomnet";
+const TITLE = "Téléphonie IP Côte d'Ivoire : Solutions pour Entreprise | Abidjan";
 const DESCRIPTION =
   "Solutions de téléphonie d'entreprise en Côte d'Ivoire : téléphonie IP et VoIP, installation IPBX, standard téléphonique IP, téléphonie LAN et DECT à Abidjan.";
 

@@ -7,9 +7,9 @@ export const Route = createFileRoute("/Formation/$pole/")({
   head: ({ params }) => {
     const pole = FORMATION_POLE_BY_SLUG[decodeURIComponent(params.pole)];
     const title = pole
-      ? `Formation ${pole.name} à Abidjan | Voomnet Formation`
-      : "Pôle de formation | Voomnet Formation";
-    const description = pole?.summary ?? "Les pôles de formation de Voomnet Formation à Abidjan.";
+      ? `Formation ${pole.name} à Abidjan | Côte d'Ivoire`
+      : "Pôle de formation à Abidjan | Côte d'Ivoire";
+    const description = pole?.summary ?? "Nos pôles de formation professionnelle à Abidjan.";
     return {
       meta: [
         { title },

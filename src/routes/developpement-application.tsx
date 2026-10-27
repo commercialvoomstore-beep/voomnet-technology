@@ -20,7 +20,7 @@ export const Route = createFileRoute("/developpement-application")({
       {
         name: "description",
         content:
-          "Confiez la création de votre application web et mobile à Voomnet Technology à Abidjan. Intégration de Wave & MoMo. Demandez votre devis gratuit.",
+          "Confiez la création de votre application web et mobile à nos experts à Abidjan. Intégration de Wave & MoMo. Demandez votre devis gratuit.",
       },
       {
         name: "keywords",
@@ -34,7 +34,7 @@ export const Route = createFileRoute("/developpement-application")({
       {
         property: "og:description",
         content:
-          "Confiez la création de votre application web et mobile à Voomnet Technology à Abidjan. Intégration de Wave & MoMo. Demandez votre devis gratuit.",
+          "Confiez la création de votre application web et mobile à nos experts à Abidjan. Intégration de Wave & MoMo. Demandez votre devis gratuit.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/developpement-application" },

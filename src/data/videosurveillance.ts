@@ -59,9 +59,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Les caméras IP transmettent une image haute définition sur votre réseau informatique. Nous sélectionnons et installons des caméras IP dôme, bullet ou motorisées adaptées à chaque zone de votre site.",
     intro:
       "Une image floue ne permet ni d'identifier une personne ni de lire une plaque. Les caméras IP offrent des résolutions bien supérieures aux anciennes caméras analogiques, une vision de nuit infrarouge, des fonctions d'analyse vidéo (détection de personnes, de véhicules, franchissement de ligne) et une alimentation par le câble réseau grâce au PoE. Nous choisissons pour chaque emplacement le modèle, l'objectif et la résolution qui permettent d'obtenir une image réellement exploitable.",
-    metaTitle: "Caméra IP Haute Définition pour Entreprise | Voomnet",
+    metaTitle: "Caméra IP Haute Définition pour Entreprise à Abidjan",
     metaDescription:
-      "Caméras IP pour entreprises à Abidjan : dôme, bullet, PTZ, vision de nuit, PoE et détection intelligente. Choix, installation et configuration par Voomnet Technology.",
+      "Caméras IP pour entreprises à Abidjan : dôme, bullet, PTZ, vision de nuit, PoE et détection intelligente. Choix, installation et configuration.",
     keywords:
       "caméra IP, caméra IP Abidjan, caméra IP PoE, caméra dôme, caméra bullet, caméra PTZ, caméra vision nocturne",
     actions: [
@@ -105,7 +105,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Le NVR (Network Video Recorder) enregistre les images de vos caméras IP. Nous dimensionnons votre enregistreur, ses disques et sa durée de conservation, et sécurisons l'accès aux enregistrements.",
     intro:
       "L'enregistreur est la mémoire de votre système de vidéosurveillance : sans lui, impossible de retrouver un incident. Le choix du NVR dépend du nombre de caméras, de leur résolution, du mode d'enregistrement (continu ou sur détection) et de la durée de conservation souhaitée. Nous calculons la capacité de stockage nécessaire, installons le NVR en baie ou en local technique, le protégeons par un onduleur et paramétrons la recherche et l'export des séquences.",
-    metaTitle: "Enregistreur NVR pour Vidéosurveillance IP | Voomnet",
+    metaTitle: "Enregistreur NVR pour Vidéosurveillance IP à Abidjan",
     metaDescription:
       "Enregistreur NVR à Abidjan : dimensionnement du stockage, durée de conservation, redondance des disques, onduleur et accès sécurisé aux enregistrements.",
     keywords:
@@ -151,7 +151,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Consultez vos caméras en direct et vos enregistrements depuis votre smartphone, votre ordinateur ou un poste de supervision centralisé, avec des alertes en temps réel en cas de détection.",
     intro:
       "La surveillance à distance permet aux dirigeants, responsables de sécurité et gestionnaires de sites de garder un œil sur leurs locaux où qu'ils soient. Nous configurons un accès sécurisé à vos caméras, des notifications ciblées en cas d'intrusion ou de présence en dehors des horaires, et, pour les entreprises multi-sites, un poste de supervision qui regroupe toutes les caméras de vos agences sur un même écran.",
-    metaTitle: "Surveillance à Distance : Caméras sur Smartphone | Voomnet",
+    metaTitle: "Surveillance à Distance : Caméras sur Smartphone | Abidjan",
     metaDescription:
       "Surveillance à distance de vos locaux en Côte d'Ivoire : caméras en direct sur smartphone, alertes intelligentes et supervision centralisée multi-sites. Accès sécurisé.",
     keywords:
@@ -197,7 +197,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Banques, commerces, entrepôts, industries, hôtels, cliniques, écoles : nous concevons des systèmes de caméras de sécurité pour entreprise adaptés aux risques et aux contraintes de chaque activité.",
     intro:
       "Les besoins d'une entreprise vont au-delà d'une caméra à l'entrée : protection des caisses et des stocks, contrôle des quais de chargement, surveillance des parkings et des clôtures, sécurité du personnel et des visiteurs. Nous analysons vos risques, puis concevons un système cohérent qui peut s'intégrer à votre contrôle d'accès, à votre alarme et à votre réseau informatique, en respectant la vie privée de vos collaborateurs.",
-    metaTitle: "Caméra de Sécurité Entreprise en Côte d'Ivoire | Voomnet",
+    metaTitle: "Caméra de Sécurité Entreprise en Côte d'Ivoire | Abidjan",
     metaDescription:
       "Caméras de sécurité pour entreprises en Côte d'Ivoire : commerces, entrepôts, banques, hôtels, industries. Étude des risques, installation et conformité.",
     keywords:
@@ -243,7 +243,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Nos contrats de maintenance de vidéosurveillance garantissent que vos caméras filment et que vos enregistrements sont disponibles : contrôles préventifs, nettoyage, mises à jour et dépannage.",
     intro:
       "Une caméra déréglée, un objectif sale ou un disque plein peuvent passer inaperçus pendant des semaines, jusqu'au jour où vous avez besoin des images. La maintenance de vidéosurveillance prévient ces mauvaises surprises : nous vérifions régulièrement chaque caméra, l'enregistrement et les accès à distance, appliquons les mises à jour de sécurité et intervenons rapidement en cas de panne. Nous reprenons aussi la maintenance de systèmes installés par d'autres prestataires.",
-    metaTitle: "Maintenance Vidéosurveillance à Abidjan | Voomnet",
+    metaTitle: "Maintenance Vidéosurveillance à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Maintenance de vidéosurveillance à Abidjan : contrôle des caméras et du NVR, nettoyage, mises à jour, dépannage et contrats de maintenance préventive.",
     keywords:

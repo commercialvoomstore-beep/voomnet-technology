@@ -6,7 +6,7 @@ import { CONTROLE_ACCES_FAQ, CONTROLE_ACCES_SERVICES } from "@/data/controle-acc
 
 const BASE_URL = "https://voomnettechnology.ci";
 const PATH = "/controle-acces";
-const TITLE = "Contrôle d'Accès Abidjan & Côte d'Ivoire | Voomnet Technology";
+const TITLE = "Contrôle d'Accès Abidjan & Côte d'Ivoire";
 const DESCRIPTION =
   "Système de contrôle d'accès en Côte d'Ivoire : biométrie, badges, badgeuse, serrure électrique et contrôle d'accès IP pour entreprises à Abidjan. Devis sous 48h.";
 

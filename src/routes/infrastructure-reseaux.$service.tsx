@@ -13,7 +13,7 @@ export const Route = createFileRoute("/infrastructure-reseaux/$service")({
   head: ({ params }) => {
     const service = NETWORK_SERVICE_BY_SLUG[params.service];
     if (!service) {
-      return { meta: [{ title: "Infrastructure & réseaux | Voomnet Technology" }] };
+      return { meta: [{ title: "Infrastructure & Réseaux à Abidjan | Côte d'Ivoire" }] };
     }
     const url = `${BASE_URL}/infrastructure-reseaux/${service.slug}`;
     return {

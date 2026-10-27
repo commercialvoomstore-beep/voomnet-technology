@@ -11,7 +11,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Voomnet Technology réalise l'installation de systèmes d'alarme anti-intrusion filaires, sans fil ou hybrides pour les bureaux, commerces, entrepôts et résidences à Abidjan et partout en Côte d'Ivoire.",
     intro:
       "Une alarme efficace dépend avant tout de son installation : emplacement des détecteurs, choix des technologies selon chaque pièce, réglage de la sensibilité et paramétrage des alertes. Nous étudions vos accès et vos zones à protéger, puis installons la centrale, les détecteurs, les sirènes et le transmetteur qui vous prévient sur votre smartphone. Résultat : une protection réelle sans les fausses alertes qui finissent par faire ignorer l'alarme.",
-    metaTitle: "Installation Alarme Anti-Intrusion à Abidjan | Voomnet",
+    metaTitle: "Installation Alarme Anti-Intrusion à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Installation d'alarme anti-intrusion à Abidjan : centrale, détecteurs, sirènes et alertes sur smartphone. Systèmes filaires ou sans fil. Devis sous 48h.",
     keywords:
@@ -57,7 +57,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Nous installons des alarmes pour maisons, villas et appartements à Abidjan : détection des intrusions, sirène dissuasive, alertes sur smartphone et protection périmétrique du jardin et de la clôture.",
     intro:
       "Une alarme maison doit protéger sans gêner la vie quotidienne. Nous concevons un système qui protège les ouvertures et les pièces de vie, avec une mise en service partielle la nuit pour protéger le rez-de-chaussée pendant que vous dormez, des détecteurs adaptés aux animaux domestiques et une application mobile simple. Le système peut être complété par des caméras pour vérifier à distance ce qui a déclenché l'alerte.",
-    metaTitle: "Alarme Maison & Villa à Abidjan | Voomnet Technology",
+    metaTitle: "Alarme Maison & Villa à Abidjan | Côte d'Ivoire",
     metaDescription:
       "Alarme maison à Abidjan : protection des villas et appartements, mode nuit, détecteurs compatibles animaux, alertes smartphone et caméras de levée de doute.",
     keywords:
@@ -149,7 +149,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Détecteurs de mouvement infrarouges, double technologie, détecteurs d'ouverture, de bris de vitre et de choc : nous choisissons et positionnons chaque détecteur pour une détection d'intrusion fiable.",
     intro:
       "La détection d'intrusion repose sur plusieurs familles de détecteurs. Les contacts d'ouverture protègent portes et fenêtres avant même l'entrée de l'intrus ; les détecteurs de mouvement surveillent l'intérieur des pièces ; les détecteurs de bris de vitre et de choc protègent les vitrines et les murs exposés. Chaque technologie a ses forces et ses limites : nous combinons les détecteurs et les plaçons de façon à couvrir les zones de passage obligatoires tout en évitant les sources de fausses alarmes.",
-    metaTitle: "Détection Intrusion & Détecteur de Mouvement | Voomnet",
+    metaTitle: "Détection Intrusion & Détecteur de Mouvement à Abidjan",
     metaDescription:
       "Détection d'intrusion à Abidjan : détecteurs de mouvement infrarouges et double technologie, contacts d'ouverture, bris de vitre et choc. Pose et réglage.",
     keywords:
@@ -195,7 +195,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "L'alarme périmétrique protège les clôtures, murs d'enceinte, cours et parkings : barrières infrarouges, détecteurs extérieurs et détection sur clôture, couplés à la vidéosurveillance pour une levée de doute immédiate.",
     intro:
       "Pour les sites étendus (usines, entrepôts, villas, sites industriels ou agricoles), attendre que l'intrus soit à l'intérieur, c'est réagir trop tard. L'alarme périmétrique détecte le franchissement de la clôture ou la présence dans une zone extérieure interdite. Les détecteurs extérieurs doivent être choisis et réglés avec soin pour tenir compte de la végétation, des animaux et des conditions climatiques. Associée à des caméras, elle permet de vérifier immédiatement l'alerte.",
-    metaTitle: "Alarme Périmétrique & Protection Extérieure | Voomnet",
+    metaTitle: "Alarme Périmétrique & Protection Extérieure | Abidjan",
     metaDescription:
       "Alarme périmétrique en Côte d'Ivoire : barrières infrarouges, détecteurs extérieurs, détection sur clôture et levée de doute vidéo pour sites et villas.",
     keywords:

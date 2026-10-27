@@ -5,25 +5,25 @@ import { FormationPoles } from "@/components/FormationPoles";
 export const Route = createFileRoute("/formation")({
   head: () => ({
     meta: [
-      { title: "Voomnet Formation — Hôtellerie, Restauration & Technologie à Abidjan | Voomnet Technology" },
+      { title: "Formation Hôtellerie, Restauration & Technologie à Abidjan | Côte d'Ivoire" },
       {
         name: "description",
         content:
-          "Voomnet Formation, le cabinet de formation du groupe Voomnet, forme aux métiers de l'hôtellerie, de la restauration, du service de chambre et des technologies à Abidjan.",
+          "Cabinet de formation à Abidjan spécialisé en hôtellerie, restauration, service de chambre et technologies. Sessions pratiques animées par des professionnels.",
       },
       {
         name: "keywords",
         content:
-          "formation informatique Abidjan, formation hôtellerie restauration Côte d'Ivoire, Voomnet Formation, formation cybersécurité Abidjan, formation service en salle",
+          "formation informatique Abidjan, formation hôtellerie restauration Côte d'Ivoire, formation cybersécurité Abidjan, formation service en salle",
       },
       {
         property: "og:title",
-        content: "Voomnet Formation — Hôtellerie, Restauration & Technologie à Abidjan | Voomnet Technology",
+        content: "Formation Hôtellerie, Restauration & Technologie à Abidjan | Côte d'Ivoire",
       },
       {
         property: "og:description",
         content:
-          "Voomnet Formation, le cabinet de formation du groupe Voomnet, forme aux métiers de l'hôtellerie, de la restauration, du service de chambre et des technologies à Abidjan.",
+          "Cabinet de formation à Abidjan spécialisé en hôtellerie, restauration, service de chambre et technologies. Sessions pratiques animées par des professionnels.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "/formation" },

@@ -10,7 +10,7 @@ export const Route = createFileRoute("/controle-acces/$service")({
   head: ({ params }) => {
     const service = CONTROLE_ACCES_SERVICE_BY_SLUG[params.service];
     if (!service) {
-      return { meta: [{ title: "Contrôle d'accès | Voomnet Technology" }] };
+      return { meta: [{ title: "Contrôle d'Accès à Abidjan | Côte d'Ivoire" }] };
     }
     const url = `${BASE_URL}/controle-acces/${service.slug}`;
     return {
