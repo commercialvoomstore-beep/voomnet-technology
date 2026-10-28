@@ -11,9 +11,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous fournissons et installons des serveurs informatiques pour les PME et grandes entreprises : serveurs de fichiers, d'applications, de messagerie ou de bases de données, en salle serveur ou en baie.",
     intro:
       "Le serveur héberge vos fichiers, vos applications métiers et vos comptes utilisateurs. Un serveur mal dimensionné ralentit toute l'entreprise ; un serveur mal installé expose vos données. Nous définissons avec vous les besoins (nombre d'utilisateurs, applications, volume de données, disponibilité attendue), choisissons le matériel, puis réalisons l'installation complète : montage en baie, système d'exploitation, stockage redondant, onduleur, sauvegarde et documentation.",
-    metaTitle: "Serveur Informatique & Installation Serveur à Abidjan",
+    metaTitle: "Installation Serveur Informatique Abidjan - Rack & Tour",
     metaDescription:
-      "Serveur informatique pour entreprise à Abidjan : dimensionnement, fourniture, installation en baie, stockage redondant, onduleur et sauvegarde. Devis sous 48h.",
+      "Installation serveur informatique à Abidjan : dimensionnement, montage en baie, stockage redondant, onduleur et sauvegarde. Devis gratuit en Côte d'Ivoire.",
     keywords:
       "serveur informatique, installation serveur, serveur entreprise Abidjan, serveur PME Côte d'Ivoire, serveur de fichiers, mise en place serveur",
     actions: [
@@ -57,9 +57,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous administrons vos serveurs Windows et Linux : supervision, mises à jour de sécurité, gestion des comptes et des droits, contrôle des sauvegardes et intervention en cas d'incident.",
     intro:
       "Un serveur installé n'est pas un serveur géré. Sans administration régulière, les mises à jour s'accumulent, les disques se remplissent, les sauvegardes échouent sans que personne ne le remarque. Nous prenons en charge l'administration de vos serveurs, sur site ou dans le cloud, avec une supervision qui alerte avant que le problème ne devienne une panne. Cette prestation peut s'intégrer à notre offre d'infogérance.",
-    metaTitle: "Administration Serveur Windows & Linux à Abidjan | Côte d'Ivoire",
+    metaTitle: "Administration Serveur Abidjan - Windows & Linux",
     metaDescription:
-      "Administration de serveurs à Abidjan : supervision, mises à jour, gestion des comptes, contrôle des sauvegardes et support. Serveurs Windows et Linux.",
+      "Administration serveur Windows et Linux à Abidjan : supervision, mises à jour, gestion comptes et sauvegardes. Support IT 24/7 en Côte d'Ivoire. Devis gratuit.",
     keywords:
       "administration serveur, administrateur système, gestion serveur entreprise, supervision serveur, maintenance serveur Abidjan",
     actions: [
@@ -103,9 +103,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous installons et administrons des serveurs Windows Server : Active Directory, stratégies de groupe, serveur de fichiers, services d'impression, bureau à distance et intégration avec Microsoft 365.",
     intro:
       "Windows Server reste la base de nombreux systèmes d'information d'entreprise. L'Active Directory centralise les comptes et les droits de tous les utilisateurs et ordinateurs, les stratégies de groupe appliquent les mêmes règles de sécurité partout, et le serveur de fichiers organise le partage des documents. Nous déployons ces services selon les bonnes pratiques et les relions à Microsoft 365 lorsque vous l'utilisez.",
-    metaTitle: "Serveur Windows & Active Directory à Abidjan | Côte d'Ivoire",
+    metaTitle: "Active Directory Abidjan - Serveur Windows Entreprise",
     metaDescription:
-      "Installation et administration de Windows Server à Abidjan : Active Directory, GPO, serveur de fichiers, RDS et intégration Microsoft 365.",
+      "Active Directory et Windows Server à Abidjan : GPO, serveur de fichiers, RDS et intégration Microsoft 365. Installation et support en Côte d'Ivoire.",
     keywords:
       "serveur Windows, Windows Server, Active Directory, contrôleur de domaine, GPO, serveur de fichiers Windows, Windows Server Abidjan",
     actions: [
@@ -149,9 +149,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous installons et administrons des serveurs Linux (Ubuntu, Debian, Red Hat et dérivés) pour vos applications web, bases de données, messagerie, IPBX, supervision et services réseau.",
     intro:
       "Linux est réputé pour sa stabilité, sa sécurité et l'absence de coût de licence pour de nombreuses distributions. Il fait tourner une grande partie des serveurs web, des bases de données et des outils d'infrastructure. Nous déployons vos serveurs Linux avec une configuration durcie, des services correctement isolés et une supervision adaptée, sur matériel physique, en machine virtuelle ou dans le cloud.",
-    metaTitle: "Serveur Linux Entreprise : Installation & Administration",
+    metaTitle: "Serveur Linux Entreprise Abidjan - Ubuntu & Debian",
     metaDescription:
-      "Serveurs Linux à Abidjan : Ubuntu, Debian, Red Hat. Hébergement d'applications web, bases de données, services réseau. Installation sécurisée et administration.",
+      "Serveur Linux entreprise à Abidjan : Ubuntu, Debian, Red Hat. Hébergement web, bases de données et services réseau. Installation sécurisée en Côte d'Ivoire.",
     keywords:
       "serveur Linux, administration Linux, serveur Ubuntu, serveur Debian, Red Hat entreprise, hébergement application Linux Abidjan",
     actions: [
@@ -195,9 +195,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous mettons en place la virtualisation de vos serveurs avec VMware, Proxmox ou Hyper-V : consolidation, haute disponibilité, sauvegarde des machines virtuelles et migration de vos serveurs physiques.",
     intro:
       "La virtualisation fait fonctionner plusieurs serveurs virtuels sur un même serveur physique. Vous réduisez le nombre de machines à acheter, alimenter et refroidir, vous créez un nouveau serveur en quelques minutes et vous sauvegardez un serveur entier d'un seul bloc. Avec plusieurs hôtes et un stockage partagé, une machine virtuelle peut redémarrer automatiquement sur un autre hôte en cas de panne.",
-    metaTitle: "Virtualisation Serveur VMware, Proxmox & Hyper-V | Abidjan",
+    metaTitle: "Virtualisation Serveur Abidjan - VMware, Proxmox & Hyper-V",
     metaDescription:
-      "Virtualisation de serveurs à Abidjan : VMware, Proxmox, Hyper-V. Consolidation, haute disponibilité, sauvegarde des VM et migration P2V.",
+      "Virtualisation serveur à Abidjan : VMware, Proxmox et Hyper-V. Consolidation, haute disponibilité et migration P2V. Devis gratuit en Côte d'Ivoire.",
     keywords:
       "virtualisation serveur, VMware, Proxmox, Hyper-V, machine virtuelle entreprise, haute disponibilité, consolidation serveurs",
     actions: [
@@ -241,9 +241,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Le NAS (Network Attached Storage) centralise les fichiers de l'entreprise sur le réseau. Nous installons des NAS professionnels avec disques redondants, droits par utilisateur, accès à distance et sauvegarde.",
     intro:
       "Les fichiers éparpillés sur les ordinateurs et les clés USB se perdent et ne sont jamais sauvegardés correctement. Un NAS d'entreprise réunit tous les documents partagés en un seul endroit, protégé par des disques redondants et accessible selon les droits de chacun. Il peut aussi servir de cible de sauvegarde pour vos postes et serveurs, et se répliquer vers un second NAS ou vers le cloud.",
-    metaTitle: "NAS Entreprise : Stockage Partagé & Sauvegarde | Abidjan",
+    metaTitle: "NAS Entreprise Abidjan - Stockage Réseau & Sauvegarde",
     metaDescription:
-      "NAS entreprise à Abidjan : stockage partagé, disques redondants, droits par utilisateur, accès distant sécurisé et réplication. Installation et configuration.",
+      "NAS entreprise à Abidjan : stockage réseau partagé, disques redondants RAID, accès distant sécurisé et réplication. Installation en Côte d'Ivoire. Devis gratuit.",
     keywords:
       "NAS entreprise, NAS Synology, NAS QNAP, stockage partagé entreprise, serveur de fichiers NAS, NAS Abidjan",
     actions: [
@@ -287,9 +287,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous mettons en place des solutions de sauvegarde informatique pour vos serveurs, postes et données Microsoft 365 : sauvegarde locale, externalisée et hors ligne, avec tests de restauration réguliers.",
     intro:
       "Panne matérielle, erreur humaine, vol, incendie ou rançongiciel : la sauvegarde est la dernière ligne de défense de vos données. Une bonne solution de sauvegarde respecte la règle 3-2-1 : trois copies des données, sur deux supports différents, dont une hors site. Elle inclut au moins une copie protégée contre la modification, pour résister aux rançongiciels, et surtout des tests de restauration, sans lesquels personne ne sait si la sauvegarde fonctionne vraiment.",
-    metaTitle: "Sauvegarde Informatique & Solution de Sauvegarde | Abidjan",
+    metaTitle: "Sauvegarde Informatique Abidjan - Backup & Récupération",
     metaDescription:
-      "Sauvegarde informatique pour entreprises à Abidjan : règle 3-2-1, sauvegarde locale et externalisée, protection anti-rançongiciel, tests de restauration.",
+      "Sauvegarde informatique entreprise à Abidjan : backup local et cloud, protection anti-ransomware, récupération de données. Devis gratuit en Côte d'Ivoire.",
     keywords:
       "sauvegarde informatique, solution de sauvegarde, sauvegarde entreprise Abidjan, sauvegarde externalisée, sauvegarde serveur, sauvegarde Microsoft 365",
     actions: [
@@ -333,9 +333,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Rançongiciels, hameçonnage, vol de données : nous renforçons la cybersécurité de votre entreprise avec un audit, la protection des postes et serveurs, la sécurisation des accès et la sensibilisation de vos équipes.",
     intro:
       "Les PME sont aujourd'hui des cibles fréquentes, car souvent moins protégées. Une cyberattaque peut paralyser l'activité pendant des jours. La cybersécurité ne repose pas sur un seul produit mais sur un ensemble de mesures : mises à jour, antivirus de nouvelle génération, authentification forte, pare-feu, sauvegardes protégées et vigilance des utilisateurs. Nous commençons par un audit pour identifier vos points faibles, puis mettons en œuvre un plan d'action priorisé.",
-    metaTitle: "Cybersécurité Entreprise en Côte d'Ivoire | Abidjan",
+    metaTitle: "Cybersécurité Entreprise Abidjan - Audit & Protection IT",
     metaDescription:
-      "Cybersécurité pour entreprises en Côte d'Ivoire : audit, protection des postes (EDR), authentification forte, pare-feu, sauvegardes et sensibilisation.",
+      "Cybersécurité entreprise à Abidjan : audit sécurité, antivirus EDR, pare-feu, authentification forte et sensibilisation. Protection IT en Côte d'Ivoire.",
     keywords:
       "cybersécurité entreprise, sécurité informatique entreprise, protection rançongiciel, audit cybersécurité Abidjan, EDR, authentification multifacteur",
     actions: [
@@ -379,9 +379,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous installons et configurons des firewalls d'entreprise : filtrage des flux, inspection du trafic, filtrage web, prévention d'intrusion, segmentation du réseau et accès VPN sécurisés.",
     intro:
       "La box opérateur ne protège pas un réseau d'entreprise. Un firewall de nouvelle génération contrôle chaque flux entre Internet et votre réseau, mais aussi entre les différentes parties de votre réseau. Il bloque les sites malveillants, détecte les tentatives d'intrusion, applique des règles par application et par utilisateur, et sert de point d'entrée sécurisé pour les VPN. Sa configuration doit être rigoureuse : un pare-feu trop permissif ne protège rien.",
-    metaTitle: "Firewall Entreprise & Pare-feu Nouvelle Génération",
+    metaTitle: "Firewall Entreprise Abidjan - Pare-feu & Sécurité Réseau",
     metaDescription:
-      "Firewall entreprise à Abidjan : pare-feu nouvelle génération, filtrage web, prévention d'intrusion, segmentation et VPN. Installation et configuration.",
+      "Firewall entreprise à Abidjan : pare-feu nouvelle génération, filtrage web, IPS, segmentation réseau et VPN. Installation et support en Côte d'Ivoire.",
     keywords:
       "firewall entreprise, pare-feu entreprise, firewall nouvelle génération, UTM, pare-feu Abidjan, filtrage web entreprise",
     actions: [
@@ -425,9 +425,9 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Nous mettons en place des VPN d'entreprise pour vos collaborateurs en télétravail, en déplacement ou en agence : accès chiffré, authentification forte et droits limités aux ressources nécessaires.",
     intro:
       "Accéder aux fichiers et applications de l'entreprise depuis l'extérieur ne doit pas ouvrir une porte aux attaquants. Le VPN d'entreprise crée un tunnel chiffré entre l'ordinateur du collaborateur et votre réseau. Associé à une authentification multifacteur et à des règles d'accès par profil, il garantit que seuls les bons utilisateurs accèdent aux bonnes ressources. Pour relier des sites entiers entre eux, consultez aussi notre page VPN site à site.",
-    metaTitle: "VPN Entreprise & Accès Distant Sécurisé | Abidjan",
+    metaTitle: "VPN Entreprise Abidjan - Accès Distant Sécurisé",
     metaDescription:
-      "VPN entreprise à Abidjan : accès distant chiffré pour le télétravail, authentification multifacteur, droits par profil. Mise en place et support.",
+      "VPN entreprise à Abidjan : accès distant sécurisé pour télétravail, authentification multifacteur et chiffrement. Installation VPN en Côte d'Ivoire.",
     keywords:
       "VPN entreprise, VPN accès distant, VPN télétravail, VPN nomade, accès distant sécurisé, VPN Abidjan",
     actions: [

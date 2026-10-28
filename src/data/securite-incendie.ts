@@ -11,9 +11,9 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Voomnet Technology installe des systèmes de détection incendie pour les bureaux, entrepôts, hôtels, écoles, cliniques et sites industriels : centrale, détecteurs, déclencheurs manuels et alarmes sonores.",
     intro:
       "Quelques minutes suffisent pour qu'un départ de feu devienne incontrôlable. Un système de détection incendie détecte le sinistre à son tout début et alerte immédiatement les occupants pour permettre l'évacuation. Nous concevons le système à partir de la configuration des locaux et de leur usage : découpage en zones, choix du type de détecteur pour chaque pièce, emplacement des déclencheurs manuels et des sirènes, puis installation, programmation et essais de fonctionnement.",
-    metaTitle: "Installation Détection Incendie à Abidjan | Côte d'Ivoire",
+    metaTitle: "Installation Détection Incendie Abidjan - Devis Gratuit",
     metaDescription:
-      "Installation de systèmes de détection incendie à Abidjan : centrale, détecteurs de fumée et thermiques, déclencheurs manuels, alarmes. Étude et devis sous 48h.",
+      "Installation détection incendie à Abidjan : centrale, détecteurs de fumée et thermiques, déclencheurs manuels et alarmes évacuation. Devis gratuit en Côte d'Ivoire.",
     keywords:
       "installation détection incendie, système de détection incendie, détection incendie Abidjan, installateur alarme incendie Côte d'Ivoire",
     actions: [
@@ -57,9 +57,9 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "La centrale incendie (ou tableau de signalisation) surveille en permanence les détecteurs et les déclencheurs, localise l'alarme et commande l'évacuation. Nous installons des centrales conventionnelles et adressables.",
     intro:
       "La centrale reçoit les informations de tous les détecteurs et déclencheurs manuels, signale l'alarme et la zone concernée, et commande les sirènes ainsi que, selon l'installation, d'autres actions de sécurité. Elle surveille aussi l'état du système lui-même et signale tout dérangement. Le choix entre une centrale conventionnelle et une centrale adressable dépend de la taille du bâtiment et du niveau de précision souhaité pour localiser un départ de feu.",
-    metaTitle: "Centrale Incendie Conventionnelle & Adressable à Abidjan",
+    metaTitle: "Centrale Incendie Abidjan - Conventionnelle & Adressable",
     metaDescription:
-      "Centrale incendie à Abidjan : centrales conventionnelles et adressables, localisation de l'alarme, commande de l'évacuation et alimentation secourue.",
+      "Centrale incendie à Abidjan : système conventionnel et adressable, localisation alarme, commande évacuation. Installation en Côte d'Ivoire. Devis gratuit.",
     keywords:
       "centrale incendie, centrale incendie adressable, centrale incendie conventionnelle, tableau de signalisation incendie, ECS incendie",
     actions: [
@@ -103,9 +103,9 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Le détecteur de fumée optique repère les fumées dès le début d'un incendie. Nous installons des détecteurs de fumée raccordés à une centrale pour les bureaux, chambres d'hôtel, couloirs, archives et locaux techniques.",
     intro:
       "La plupart des incendies produisent de la fumée bien avant les flammes. Le détecteur de fumée optique est donc le détecteur le plus utilisé dans les bâtiments professionnels. Son emplacement compte autant que le modèle : hauteur du plafond, poutres, ventilation et surface couverte déterminent le nombre de détecteurs nécessaires. Dans les locaux où la fumée ou la poussière est normale (cuisines, ateliers), nous lui préférons d'autres technologies.",
-    metaTitle: "Détecteur de Fumée Professionnel à Abidjan | Côte d'Ivoire",
+    metaTitle: "Détecteur de Fumée Professionnel Abidjan - Optique & Filaire",
     metaDescription:
-      "Installation de détecteurs de fumée optiques raccordés à une centrale incendie à Abidjan : bureaux, hôtels, archives, locaux techniques. Pose et tests.",
+      "Détecteur de fumée professionnel à Abidjan : optique, raccordé à centrale incendie pour bureaux, hôtels et archives. Installation en Côte d'Ivoire. Devis gratuit.",
     keywords:
       "détecteur de fumée, détecteur de fumée optique, détecteur de fumée entreprise, détecteur fumée hôtel, installation détecteur de fumée Abidjan",
     actions: [
@@ -149,9 +149,9 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Le détecteur thermique réagit à une élévation anormale de la température. Il protège les cuisines, chaufferies, ateliers, parkings et locaux poussiéreux où un détecteur de fumée déclencherait à tort.",
     intro:
       "Dans certains locaux, la présence de fumée, de vapeur ou de poussière est normale. Un détecteur de fumée y provoquerait des fausses alarmes à répétition. Le détecteur thermique surveille la température : il déclenche lorsqu'un seuil est atteint ou lorsque la température monte trop rapidement (détecteur thermovélocimétrique). Il complète les détecteurs de fumée pour une couverture complète du bâtiment.",
-    metaTitle: "Détecteur Thermique Incendie pour Locaux à Risque",
+    metaTitle: "Détecteur Thermique Abidjan - Cuisine, Chaufferie & Atelier",
     metaDescription:
-      "Détecteurs thermiques et thermovélocimétriques à Abidjan pour cuisines, chaufferies, ateliers et parkings. Raccordement à la centrale incendie.",
+      "Détecteur thermique incendie à Abidjan : thermovélocimétrique pour cuisines, chaufferies et parkings. Raccordement centrale. Installation en Côte d'Ivoire.",
     keywords:
       "détecteur thermique, détecteur thermovélocimétrique, détecteur de chaleur, détecteur incendie cuisine, détection incendie atelier",
     actions: [
@@ -195,9 +195,9 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Le déclencheur manuel (boîtier rouge « bris de glace » ou à réarmement) permet à toute personne témoin d'un incendie de déclencher l'alarme. Nous les installons aux endroits stratégiques de vos bâtiments.",
     intro:
       "Une personne peut voir un départ de feu avant qu'un détecteur ne le repère. Le déclencheur manuel lui permet de déclencher immédiatement l'alarme générale. Pour être efficace, il doit être visible, accessible et placé sur les chemins d'évacuation, près des sorties et des escaliers. Nous installons des déclencheurs à membrane réarmable, plus pratiques à l'usage que les modèles à vitre à remplacer.",
-    metaTitle: "Déclencheur Manuel d'Alarme Incendie à Abidjan | Côte d'Ivoire",
+    metaTitle: "Déclencheur Manuel Incendie Abidjan - Boîtier Réarmable",
     metaDescription:
-      "Installation de déclencheurs manuels d'alarme incendie à Abidjan : boîtiers réarmables, positionnement près des sorties et raccordement à la centrale.",
+      "Installation déclencheur manuel d'alarme incendie à Abidjan : boîtiers réarmables près des sorties, raccordement centrale. Devis gratuit en Côte d'Ivoire.",
     keywords:
       "déclencheur manuel, déclencheur manuel incendie, boîtier bris de glace, bouton alarme incendie, déclencheur réarmable",
     actions: [
@@ -241,9 +241,9 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Sirènes, diffuseurs sonores et flashs lumineux : nous installons l'alarme incendie qui signale l'évacuation à tous les occupants, y compris dans les zones bruyantes et pour les personnes malentendantes.",
     intro:
       "Détecter un incendie ne sert à rien si les occupants ne sont pas alertés. L'alarme incendie diffuse un signal d'évacuation distinct de toute autre sonnerie, audible dans tous les locaux. Dans les ateliers bruyants, les sanitaires ou pour les personnes malentendantes, des flashs lumineux complètent le signal sonore. Nous dimensionnons le nombre et la puissance des diffuseurs pour couvrir l'ensemble du bâtiment.",
-    metaTitle: "Alarme Incendie & Diffuseurs d'Évacuation à Abidjan",
+    metaTitle: "Sirène Alarme Incendie Abidjan - Évacuation & Flash",
     metaDescription:
-      "Alarme incendie à Abidjan : sirènes, diffuseurs sonores et flashs lumineux d'évacuation, dimensionnés pour être entendus dans tout le bâtiment.",
+      "Alarme incendie et évacuation à Abidjan : sirènes, diffuseurs sonores et flashs lumineux pour bâtiments. Installation et maintenance en Côte d'Ivoire.",
     keywords:
       "alarme incendie, sirène incendie, diffuseur sonore incendie, flash incendie, alarme évacuation, système alarme incendie Abidjan",
     actions: [
@@ -287,9 +287,9 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Nos contrats de maintenance de système incendie comprennent les vérifications périodiques de la centrale, des détecteurs, des déclencheurs et des alarmes, le remplacement des batteries et un rapport après chaque visite.",
     intro:
       "Un système de détection incendie qui n'est pas entretenu peut ne pas fonctionner le jour où il est nécessaire : détecteurs encrassés, batteries usées, dérangements ignorés. La maintenance périodique vérifie chaque élément, corrige les défauts et trace les interventions. Nous reprenons aussi la maintenance de systèmes installés par d'autres prestataires, après un état des lieux complet.",
-    metaTitle: "Maintenance Système Incendie à Abidjan | Côte d'Ivoire",
+    metaTitle: "Maintenance Détection Incendie Abidjan - Vérification & Test",
     metaDescription:
-      "Maintenance de systèmes de détection incendie à Abidjan : vérifications périodiques, tests des détecteurs, batteries, dépannage et rapports d'intervention.",
+      "Maintenance système incendie à Abidjan : vérification périodique, test détecteurs, remplacement batteries et dépannage. Contrat maintenance en Côte d'Ivoire.",
     keywords:
       "maintenance système incendie, maintenance détection incendie, vérification alarme incendie, contrat maintenance incendie Abidjan",
     actions: [

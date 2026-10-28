@@ -16,11 +16,11 @@ import { InternalLinks } from "@/components/InternalLinks";
 export const Route = createFileRoute("/developpement-application")({
   head: () => ({
     meta: [
-      { title: "Développement d'Application Abidjan | Côte d'Ivoire" },
+      { title: "Développement Application Mobile & Web Abidjan" },
       {
         name: "description",
         content:
-          "Confiez la création de votre application web et mobile à nos experts à Abidjan. Intégration de Wave & MoMo. Demandez votre devis gratuit.",
+          "Création d'application mobile et web sur mesure à Abidjan : e-commerce, gestion, livraison. Intégration Wave & MoMo. Devis gratuit en Côte d'Ivoire.",
       },
       {
         name: "keywords",
@@ -29,12 +29,12 @@ export const Route = createFileRoute("/developpement-application")({
       },
       {
         property: "og:title",
-        content: "Développement d'Application Abidjan | Côte d'Ivoire",
+        content: "Développement Application Mobile & Web Abidjan",
       },
       {
         property: "og:description",
         content:
-          "Confiez la création de votre application web et mobile à nos experts à Abidjan. Intégration de Wave & MoMo. Demandez votre devis gratuit.",
+          "Création d'application mobile et web sur mesure à Abidjan : e-commerce, gestion, livraison. Intégration Wave & MoMo. Devis gratuit en Côte d'Ivoire.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://voomnettechnology.ci/developpement-application" },

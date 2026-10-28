@@ -13,9 +13,9 @@ import { ALARME_SERVICES } from "@/data/alarme-anti-intrusion";
 import { INCENDIE_SERVICES } from "@/data/securite-incendie";
 import { SERVEURS_SERVICES } from "@/data/serveurs-systemes";
 
-const TITLE = "Nos Services Informatiques à Abidjan | Côte d'Ivoire";
+const TITLE = "Services Informatiques Abidjan - Réseau, Sécurité & Cloud";
 const DESCRIPTION =
-  "Infogérance, support IT 24/7, cybersécurité, Microsoft 365, création web & SEO, développement d'applications et formation : tous nos services informatiques à Abidjan.";
+  "Tous nos services IT à Abidjan : installation réseau, caméra de surveillance, contrôle d'accès, serveur, cybersécurité, Microsoft 365, création web et formation. Devis gratuit.";
 
 type ServicePole = {
   to: string;

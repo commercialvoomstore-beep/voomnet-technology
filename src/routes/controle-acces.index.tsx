@@ -6,9 +6,9 @@ import { CONTROLE_ACCES_FAQ, CONTROLE_ACCES_SERVICES } from "@/data/controle-acc
 
 const BASE_URL = "https://voomnettechnology.ci";
 const PATH = "/controle-acces";
-const TITLE = "Contrôle d'Accès Abidjan & Côte d'Ivoire";
+const TITLE = "Contrôle d'Accès Biométrique Abidjan - Pointeuse & Badge";
 const DESCRIPTION =
-  "Système de contrôle d'accès en Côte d'Ivoire : biométrie, badges, badgeuse, serrure électrique et contrôle d'accès IP pour entreprises à Abidjan. Devis sous 48h.";
+  "Installation contrôle d'accès à Abidjan : lecteur biométrique, pointeuse, badge, serrure électrique et système IP pour entreprise en Côte d'Ivoire. Devis gratuit.";
 
 export const Route = createFileRoute("/controle-acces/")({
   head: () => ({

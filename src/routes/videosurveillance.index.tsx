@@ -16,9 +16,9 @@ import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { VIDEOSURVEILLANCE_FAQ, VIDEOSURVEILLANCE_SERVICES } from "@/data/videosurveillance";
 
 const BASE_URL = "https://voomnettechnology.ci";
-const TITLE = "Vidéosurveillance Abidjan & Côte d'Ivoire";
+const TITLE = "Installation Caméra de Surveillance Abidjan - Vidéosurveillance";
 const DESCRIPTION =
-  "Vidéosurveillance à Abidjan et en Côte d'Ivoire : installation de caméras IP, CCTV, enregistreur NVR, surveillance à distance et maintenance. Devis sous 48h.";
+  "Installation caméra de surveillance à Abidjan : vidéosurveillance IP, CCTV, enregistreur NVR, surveillance à distance sur smartphone. Devis gratuit en Côte d'Ivoire.";
 
 const SERVICE_ICONS: Record<string, typeof Network> = {
   "installation-camera-surveillance": Cctv,

@@ -17,9 +17,9 @@ import { SERVEURS_FAQ, SERVEURS_SERVICES } from "@/data/serveurs-systemes";
 
 const BASE_URL = "https://voomnettechnology.ci";
 const PATH = "/serveurs-systemes";
-const TITLE = "Serveurs, Systèmes & Infrastructure IT à Abidjan | Côte d'Ivoire";
+const TITLE = "Serveur Informatique Abidjan - Cybersécurité & Sauvegarde";
 const DESCRIPTION =
-  "Infrastructure IT à Abidjan : serveur informatique, Windows et Linux, virtualisation, NAS, sauvegarde, cybersécurité, firewall et VPN entreprise.";
+  "Installation serveur à Abidjan : Windows, Linux, virtualisation VMware, NAS, sauvegarde données, cybersécurité, firewall et VPN entreprise en Côte d'Ivoire.";
 
 export const Route = createFileRoute("/serveurs-systemes/")({
   head: () => ({

@@ -11,9 +11,9 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "La téléphonie IP (ou VoIP) transporte la voix sur votre réseau informatique et sur Internet. Voomnet Technology déploie des solutions VoIP complètes pour les entreprises en Côte d'Ivoire : standard, postes, lignes SIP et applications mobiles.",
     intro:
       "Avec la téléphonie IP, vos appels ne passent plus par des lignes analogiques mais par le réseau de données, via le protocole SIP. Chaque collaborateur garde son numéro direct, sur son poste de bureau, son ordinateur ou son smartphone. Les appels internes entre sites deviennent gratuits, l'ajout d'un poste se fait en quelques minutes et vous accédez à des fonctions autrefois réservées aux grandes entreprises : messagerie vocale par e-mail, transfert, conférence, statistiques d'appels.",
-    metaTitle: "Téléphonie IP & VoIP Entreprise à Abidjan | Côte d'Ivoire",
+    metaTitle: "Téléphonie IP Abidjan - VoIP Entreprise & Standard SIP",
     metaDescription:
-      "Téléphonie IP et VoIP pour entreprises en Côte d'Ivoire : IPBX, postes SIP, trunk SIP, softphones et mobilité. Réduisez vos coûts d'appels. Devis sous 48h.",
+      "Téléphonie IP et VoIP entreprise à Abidjan : IPBX, postes SIP, trunk SIP, softphones. Réduisez vos coûts d'appels en Côte d'Ivoire. Devis gratuit sous 48h.",
     keywords:
       "téléphonie IP, téléphonie VoIP, VoIP entreprise Abidjan, téléphonie IP Côte d'Ivoire, trunk SIP, téléphone SIP",
     actions: [
@@ -58,9 +58,9 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "L'IPBX est le cœur de votre téléphonie IP : il gère les postes, les lignes et le routage des appels. Nous installons et configurons des IPBX 3CX, Asterisk ou cloud, dimensionnés pour votre nombre d'utilisateurs et de sites.",
     intro:
       "Un IPBX (IP Private Branch Exchange) remplace l'ancien autocommutateur téléphonique. Il peut être installé sur un serveur dans vos locaux, sur une machine virtuelle ou hébergé dans le cloud. Nous choisissons avec vous l'architecture la plus adaptée, puis nous réalisons l'installation complète : serveur, licences, lignes SIP, plan de numérotation, postes et règles d'acheminement, avec une sauvegarde de la configuration.",
-    metaTitle: "IPBX & Installation IPBX à Abidjan (3CX, Asterisk)",
+    metaTitle: "Installation IPBX Abidjan - 3CX, Asterisk & Cloud",
     metaDescription:
-      "Installation d'IPBX à Abidjan : 3CX, Asterisk ou IPBX cloud. Serveur, lignes SIP, plan de numérotation, postes IP et maintenance.",
+      "Installation IPBX à Abidjan : 3CX, Asterisk, IPBX cloud. Lignes SIP, plan de numérotation, postes IP et maintenance. Autocommutateur IP en Côte d'Ivoire.",
     keywords:
       "IPBX, installation IPBX, IPBX Abidjan, autocommutateur IP, 3CX Côte d'Ivoire, Asterisk entreprise, PABX IP",
     actions: [
@@ -104,9 +104,9 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Nous configurons votre standard téléphonique IP pour un accueil efficace : serveur vocal interactif, files d'attente, horaires d'ouverture, renvois, messagerie et statistiques d'appels.",
     intro:
       "Le standard téléphonique est souvent le premier contact de vos clients avec votre entreprise. Un standard IP bien configuré oriente chaque appel vers le bon service, gère les pics d'appels sans saturer, informe les appelants en dehors des heures d'ouverture et vous donne une vision claire des appels reçus, traités et manqués.",
-    metaTitle: "Standard Téléphonique IP pour Entreprise à Abidjan",
+    metaTitle: "Standard Téléphonique IP Abidjan - Accueil & SVI Entreprise",
     metaDescription:
-      "Standard téléphonique IP à Abidjan : SVI, files d'attente, horaires, renvois, messagerie et statistiques. Un accueil téléphonique professionnel sans appel perdu.",
+      "Standard téléphonique IP à Abidjan : serveur vocal interactif, files d'attente, renvois, statistiques d'appels. Accueil téléphonique professionnel en Côte d'Ivoire.",
     keywords:
       "standard téléphonique IP, standard téléphonique entreprise Abidjan, serveur vocal interactif, SVI, file d'attente téléphonique, accueil téléphonique",
     actions: [
@@ -150,9 +150,9 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "La qualité de la téléphonie IP dépend de votre réseau local. Nous préparons votre LAN pour la voix : switchs PoE, VLAN voix dédié, qualité de service et câblage adapté.",
     intro:
       "Hachures, échos, coupures : la plupart des problèmes de téléphonie IP viennent du réseau, pas des téléphones. La voix est sensible à la latence et à la gigue ; elle doit être prioritaire sur les autres flux. Nous auditons et adaptons votre réseau local pour que chaque appel soit clair, en isolant la voix dans un VLAN dédié, en alimentant les postes par PoE et en configurant la qualité de service sur toute la chaîne.",
-    metaTitle: "Téléphonie LAN : Réseau Local pour la Voix sur IP | Abidjan",
+    metaTitle: "Réseau Téléphonie IP Abidjan - Switch PoE, VLAN & QoS",
     metaDescription:
-      "Téléphonie LAN à Abidjan : switchs PoE, VLAN voix, QoS et câblage pour une téléphonie IP claire et sans coupure. Audit de réseau avant migration.",
+      "Réseau LAN optimisé pour la téléphonie IP à Abidjan : switchs PoE, VLAN voix, qualité de service (QoS). Audit réseau avant migration VoIP en Côte d'Ivoire.",
     keywords:
       "téléphonie LAN, réseau téléphonie IP, VLAN voix, switch PoE téléphone IP, QoS VoIP, qualité appels VoIP",
     actions: [
@@ -196,9 +196,9 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "La téléphonie DECT IP offre des combinés sans fil reliés à votre IPBX, avec une couverture étendue par plusieurs bases. Idéale pour les entrepôts, hôtels, cliniques, ateliers et grands bureaux.",
     intro:
       "Certains collaborateurs ne sont jamais à leur bureau : magasiniers, personnel d'hôtel, soignants, techniciens. La téléphonie DECT leur donne un combiné sans fil qui fonctionne partout sur le site, avec leur numéro et les mêmes fonctions que les postes fixes. Plusieurs bases DECT reliées au réseau couvrent les grands bâtiments, et les appels passent d'une base à l'autre sans coupure.",
-    metaTitle: "Téléphonie DECT IP Sans Fil pour Entreprise | Abidjan",
+    metaTitle: "Téléphone Sans Fil DECT IP Abidjan - Hôtel & Entreprise",
     metaDescription:
-      "Téléphonie DECT IP à Abidjan : combinés sans fil, bases multicellulaires et itinérance pour entrepôts, hôtels, cliniques et ateliers. Intégration à votre IPBX.",
+      "Téléphonie DECT IP sans fil à Abidjan : combinés, bases multicellulaires, itinérance. Pour entrepôts, hôtels, cliniques en Côte d'Ivoire. Intégration IPBX.",
     keywords:
       "téléphonie DECT, DECT IP, téléphone sans fil entreprise, DECT multicellulaire, téléphonie hôtel Abidjan, combiné DECT",
     actions: [

@@ -5,22 +5,22 @@ import { BrandsSlider } from "@/components/BrandsSlider";
 export const Route = createFileRoute("/boutiques")({
   head: () => ({
     meta: [
-      { title: "Nos Partenaires | Abidjan, Côte d'Ivoire" },
+      { title: "Partenaires IT & Fournisseurs Informatique Abidjan" },
       {
         name: "description",
         content:
-          "Découvrez nos partenaires : Voomstore, Magasin Informatique, Onduleurs, Licences, Groupes Électrogènes, Le Grand Bâtiment, Starlink CI et Entreprise Informatique.",
+          "Nos partenaires en Côte d'Ivoire : matériel informatique, onduleurs, licences, groupes électrogènes, Starlink et équipements réseau à Abidjan. Achat en ligne disponible.",
       },
       {
         name: "keywords",
         content:
           "partenaires entreprise informatique, starlinkci.ci, entrepriseinformatique.ci, boutiques en ligne Côte d'Ivoire, voomstore.ci, magasin informatique Abidjan, onduleurs Abidjan, licences logicielles Côte d'Ivoire, groupes électrogènes, marques partenaires",
       },
-      { property: "og:title", content: "Nos Partenaires | Abidjan, Côte d'Ivoire" },
+      { property: "og:title", content: "Partenaires IT & Fournisseurs Informatique Abidjan" },
       {
         property: "og:description",
         content:
-          "Découvrez nos partenaires : Voomstore, Magasin Informatique, Onduleurs, Licences, Groupes Électrogènes, Le Grand Bâtiment, Starlink CI et Entreprise Informatique.",
+          "Nos partenaires en Côte d'Ivoire : matériel informatique, onduleurs, licences, groupes électrogènes, Starlink et équipements réseau à Abidjan. Achat en ligne disponible.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://voomnettechnology.ci/boutiques" },

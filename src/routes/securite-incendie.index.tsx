@@ -6,9 +6,9 @@ import { INCENDIE_FAQ, INCENDIE_SERVICES } from "@/data/securite-incendie";
 
 const BASE_URL = "https://voomnettechnology.ci";
 const PATH = "/securite-incendie";
-const TITLE = "Sécurité Incendie Côte d'Ivoire : Détection Incendie | Abidjan";
+const TITLE = "Détection Incendie Abidjan - Alarme & Sécurité Incendie";
 const DESCRIPTION =
-  "Sécurité incendie en Côte d'Ivoire : système de détection incendie à Abidjan, centrale incendie, détecteurs de fumée et thermiques, alarme et maintenance.";
+  "Installation système de détection incendie à Abidjan : centrale incendie, détecteur de fumée, détecteur thermique, alarme évacuation. Maintenance en Côte d'Ivoire.";
 
 export const Route = createFileRoute("/securite-incendie/")({
   head: () => ({
