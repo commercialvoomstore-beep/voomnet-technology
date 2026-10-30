@@ -46,6 +46,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Avec un second accès (autre opérateur, 4G/5G ou Starlink), le tunnel bascule automatiquement et l'agence reste connectée au siège.",
       },
+      {
+        question: "Un VPN site à site ralentit-il la connexion Internet ?",
+        answer:
+          "Le chiffrement ajoute une très faible surcharge. Sur une connexion fibre ou 4G correcte, l'impact sur les débits est négligeable pour les usages courants comme la messagerie, les applications métiers et la téléphonie IP.",
+      },
+      {
+        question: "Peut-on ajouter un nouveau site au VPN sans interrompre les autres ?",
+        answer:
+          "Oui. L'ajout d'un nouveau tunnel VPN n'affecte pas les tunnels déjà en service. Nous configurons le nouveau site et il rejoint le réseau sans coupure pour les autres agences.",
+      },
     ],
   },
   {
@@ -75,6 +85,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Un débit dédié, non partagé avec Internet",
       "Une latence faible pour la voix, la vidéo et les applications",
       "Aucun abonnement mensuel dans le cas d'un pont radio privé",
+      "Une liaison privée dont le trafic ne transite pas par Internet",
     ],
     faq: [
       {
@@ -91,6 +102,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "Peut-on relier plusieurs sites à un site central ?",
         answer:
           "Oui, avec une architecture point à multipoint : une station centrale dessert plusieurs sites distants. Nous l'étudions selon la position et le débit de chaque site.",
+      },
+      {
+        question: "La liaison point à point nécessite-t-elle des travaux de génie civil ?",
+        answer:
+          "Pas toujours. Un pont radio ne nécessite que l'installation d'antennes sur des supports existants ou des mâts. Seule la fibre privée peut impliquer des travaux de tranchée si aucun fourreau n'est disponible.",
+      },
+      {
+        question: "Quel débit peut atteindre une liaison point à point ?",
+        answer:
+          "Avec un pont radio en 60 GHz, les débits atteignent plusieurs gigabits par seconde sur quelques centaines de mètres. En 5 GHz, comptez plusieurs centaines de mégabits sur des distances de quelques kilomètres. La fibre privée offre les débits les plus élevés.",
       },
     ],
   },
@@ -139,6 +160,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Oui. Les antennes directionnelles limitent la diffusion du signal et la liaison est chiffrée. Seuls les équipements appairés peuvent communiquer entre eux.",
       },
+      {
+        question: "Quel entretien nécessite une liaison radio ?",
+        answer:
+          "L'entretien est minimal : vérification périodique de l'alignement des antennes, contrôle des supports et des protections foudre. Nous intégrons ces vérifications dans nos contrats de maintenance.",
+      },
+      {
+        question: "La végétation peut-elle gêner une liaison radio ?",
+        answer:
+          "Oui, les arbres en croissance peuvent obstruer la zone de Fresnel et dégrader le signal. Nous anticipons ce risque lors de l'étude de visibilité et prévoyons une hauteur de mât suffisante pour garantir la liaison dans le temps.",
+      },
     ],
   },
   {
@@ -168,6 +199,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Des agences qui restent opérationnelles même en cas de panne d'un opérateur",
       "Une ouverture de nouvelle agence rapide et maîtrisée",
       "Une visibilité en temps réel sur l'état de tout le réseau",
+      "Un modèle standardisé qui réduit les coûts et les délais d'ouverture",
     ],
     faq: [
       {
@@ -184,6 +216,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "Pouvez-vous intervenir dans nos agences en région ?",
         answer:
           "Oui, nous intervenons partout en Côte d'Ivoire pour l'installation, et la majorité des interventions de maintenance se fait ensuite à distance.",
+      },
+      {
+        question: "Comment centraliser la vidéosurveillance de toutes les agences ?",
+        answer:
+          "Nous configurons un flux vidéo compressé de chaque agence vers le siège via le VPN. Les images sont consultables depuis un enregistreur centralisé ou une application. Le débit nécessaire est dimensionné en fonction du nombre de caméras.",
+      },
+      {
+        question: "Combien de temps faut-il pour ouvrir une nouvelle agence ?",
+        answer:
+          "Avec un modèle d'agence standardisé, l'installation réseau d'une nouvelle agence prend généralement quelques jours une fois l'accès Internet disponible. La configuration est préparée à l'avance et testée avant le déplacement.",
       },
     ],
   },
@@ -232,6 +274,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Nos architectures s'adaptent aussi bien à deux sites qu'à plusieurs dizaines d'agences réparties dans le pays.",
       },
+      {
+        question: "Le SD-WAN fonctionne-t-il avec différents opérateurs sur chaque site ?",
+        answer:
+          "Oui, c'est même l'un de ses avantages. Le SD-WAN pilote n'importe quel type de liaison (fibre, 4G/5G, satellite, radio) quel que soit l'opérateur, et choisit le meilleur chemin pour chaque application en temps réel.",
+      },
+      {
+        question: "Comment migrer progressivement vers une architecture multi-sites ?",
+        answer:
+          "Nous déployons site par site, en commençant par le siège, puis en intégrant chaque agence au rythme qui vous convient. Chaque étape est testée avant la suivante, sans interruption de vos services.",
+      },
     ],
   },
   {
@@ -261,6 +313,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Une connexion haut débit là où la fibre n'arrive pas",
       "Une continuité d'activité en cas de panne de l'opérateur principal",
       "Une mise en service rapide pour les chantiers et sites temporaires",
+      "Un réseau totalement indépendant des infrastructures terrestres locales",
     ],
     faq: [
       {
@@ -277,6 +330,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "Où se procurer le matériel Starlink ?",
         answer:
           "Nous fournissons le kit via notre partenaire starlinkci.ci et prenons en charge l'installation et l'intégration à votre réseau d'entreprise.",
+      },
+      {
+        question: "Starlink fonctionne-t-il pendant les saisons de pluie ?",
+        answer:
+          "Des pluies très intenses peuvent réduire momentanément les débits, mais la connexion se rétablit dès que l'averse faiblit. La latence reste stable dans la plupart des conditions météo courantes en Côte d'Ivoire.",
+      },
+      {
+        question: "Peut-on utiliser Starlink sur un chantier temporaire ?",
+        answer:
+          "Oui, c'est l'un des cas d'usage les plus fréquents. L'antenne se déplace facilement et ne nécessite ni câble enterré ni abonnement opérateur local. Nous installons un support transportable adapté aux conditions de chantier.",
       },
     ],
   },
@@ -306,5 +369,15 @@ export const INTERCONNEXION_FAQ: FaqEntry[] = [
     question: "Comment garantir la continuité entre les sites ?",
     answer:
       "En doublant les liaisons (opérateurs différents, radio, 4G/5G ou Starlink) avec un basculement automatique, et en supervisant en permanence l'état de chaque lien.",
+  },
+  {
+    question: "Quel budget prévoir pour interconnecter deux sites à Abidjan ?",
+    answer:
+      "Le coût dépend de la distance, de la technologie retenue et du débit souhaité. Un VPN sur des accès Internet existants est la solution la plus économique. Nous établissons un devis gratuit après l'étude de vos besoins.",
+  },
+  {
+    question: "Peut-on téléphoner entre sites sans surcoût ?",
+    answer:
+      "Oui. Grâce à la téléphonie IP sur le réseau interconnecté, les appels entre sites sont gratuits et la numérotation est unifiée, comme si tous vos collaborateurs étaient dans les mêmes locaux.",
   },
 ];

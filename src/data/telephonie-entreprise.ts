@@ -46,6 +46,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         answer:
           "Les appels internes continuent de fonctionner sur le réseau local avec un IPBX sur site. Pour les appels externes, nous prévoyons un second accès Internet ou un renvoi automatique vers les mobiles.",
       },
+      {
+        question: "La qualité des appels VoIP est-elle fiable à Abidjan ?",
+        answer:
+          "Oui, à condition que le réseau local soit correctement configuré. Nous mettons en place un VLAN voix dédié et la qualité de service (QoS) pour garantir des appels clairs, même lorsque la bande passante Internet est sollicitée.",
+      },
+      {
+        question: "Peut-on intégrer la téléphonie IP avec un CRM ou un logiciel métier ?",
+        answer:
+          "Oui. La plupart des IPBX modernes proposent des connecteurs qui permettent d'afficher la fiche client à la réception d'un appel, de lancer un appel depuis le logiciel ou de remonter des statistiques dans vos outils de suivi.",
+      },
     ],
   },
   {
@@ -75,6 +85,8 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Un système téléphonique centralisé pour tous vos sites",
       "Une administration simple depuis une interface web",
       "Une sécurité renforcée contre les appels frauduleux",
+      "Des mises à jour et ajouts de postes sans intervention physique",
+      "Un historique complet des appels pour le suivi d'activité",
     ],
     faq: [
       {
@@ -91,6 +103,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Peut-on réutiliser nos anciens téléphones ?",
         answer:
           "Les postes analogiques peuvent être conservés grâce à des passerelles. Nous évaluons au cas par cas s'il est plus rentable de les garder ou de passer à des postes IP.",
+      },
+      {
+        question: "Comment est sécurisé l'IPBX contre la fraude téléphonique ?",
+        answer:
+          "Nous bloquons les appels internationaux non autorisés, désactivons les comptes inutilisés, renforçons les mots de passe SIP et surveillons les tentatives de connexion anormales. Ces mesures évitent les factures frauduleuses qui peuvent atteindre des millions de francs CFA.",
+      },
+      {
+        question: "Combien de temps dure l'installation d'un IPBX ?",
+        answer:
+          "Pour une entreprise de 10 à 50 postes, l'installation complète prend en général deux à cinq jours, incluant la configuration, les tests et la formation. La bascule est planifiée pour éviter toute interruption du service téléphonique.",
       },
     ],
   },
@@ -121,6 +143,8 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Moins d'appels perdus et des clients mieux orientés",
       "Une image professionnelle dès le premier contact",
       "Des indicateurs pour piloter votre accueil",
+      "Une flexibilité totale : ajout de services, de messages et de renvois en quelques clics",
+      "Un accueil maintenu même en dehors des heures de bureau",
     ],
     faq: [
       {
@@ -137,6 +161,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Le standard convient-il à un centre d'appels ?",
         answer:
           "Oui. Les files d'attente, la répartition des appels, l'enregistrement et les statistiques permettent de gérer un service client ou un centre d'appels.",
+      },
+      {
+        question: "Peut-on enregistrer les appels entrants et sortants ?",
+        answer:
+          "Oui. L'enregistrement peut être activé sur tout ou partie des lignes. Les enregistrements sont conservés de manière sécurisée et consultables par les personnes autorisées pour le suivi qualité ou la résolution de litiges.",
+      },
+      {
+        question: "Combien d'appels simultanés le standard peut-il gérer ?",
+        answer:
+          "Le nombre d'appels simultanés dépend du nombre de lignes SIP et de la capacité de votre accès Internet. Nous dimensionnons le système pour absorber vos pics d'appels sans qu'aucun appelant ne reçoive de tonalité occupée.",
       },
     ],
   },
@@ -167,6 +201,7 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Des appels clairs, sans écho ni coupure",
       "Des postes alimentés et installés simplement",
       "Une voix protégée même quand le réseau est chargé",
+      "Un réseau prêt à absorber la croissance du nombre de postes",
     ],
     faq: [
       {
@@ -183,6 +218,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Mes appels VoIP sont de mauvaise qualité, que faire ?",
         answer:
           "Nous mesurons la latence, la gigue et les pertes sur votre réseau et sur votre accès Internet, identifions la cause et corrigeons la configuration ou les équipements concernés.",
+      },
+      {
+        question: "Un switch PoE peut-il alimenter d'autres appareils que les téléphones ?",
+        answer:
+          "Oui. Les ports PoE alimentent aussi les bornes Wi-Fi, les caméras IP et les lecteurs de contrôle d'accès. Nous dimensionnons le budget de puissance du switch pour couvrir l'ensemble des appareils connectés.",
+      },
+      {
+        question: "Faut-il refaire le réseau avant de passer à la VoIP ?",
+        answer:
+          "Pas toujours. Un audit préalable permet de savoir si votre câblage et vos switchs actuels supportent la voix. Dans de nombreux cas, des ajustements de configuration suffisent sans remplacement matériel.",
       },
     ],
   },
@@ -213,6 +258,8 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Des collaborateurs joignables partout sur le site",
       "Une couverture radio dédiée à la voix, distincte du Wi-Fi",
       "Une autonomie importante des combinés",
+      "Des combinés durcis disponibles pour les environnements exigeants (entrepôts, ateliers)",
+      "Un déploiement rapide sans nouveau câblage de postes",
     ],
     faq: [
       {
@@ -229,6 +276,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Les combinés DECT fonctionnent-ils avec notre IPBX ?",
         answer:
           "Les bases DECT IP s'enregistrent sur l'IPBX comme des postes SIP. Nous vérifions la compatibilité avant de vous proposer un modèle.",
+      },
+      {
+        question: "Quelle est la portée d'une base DECT ?",
+        answer:
+          "En intérieur, une base couvre environ 30 à 50 mètres selon les murs. En extérieur dégagé, la portée atteint 200 à 300 mètres. Pour les grands sites, nous installons plusieurs bases avec itinérance automatique.",
+      },
+      {
+        question: "Le DECT convient-il aux hôtels et cliniques ?",
+        answer:
+          "Oui, c'est l'un des usages les plus courants. Le personnel d'étage, de réception ou soignant reste joignable dans tout le bâtiment avec un combiné léger et une autonomie d'une journée complète.",
       },
     ],
   },

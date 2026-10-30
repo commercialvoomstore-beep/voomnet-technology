@@ -62,6 +62,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         answer:
           "Oui, nous fournissons et installons les switchs, routeurs, pare-feu, bornes Wi-Fi, baies et accessoires de câblage, en sélectionnant des équipements professionnels adaptés à votre budget.",
       },
+      {
+        question: "Proposez-vous un contrat de maintenance après l'installation ?",
+        answer:
+          "Oui. Nous proposons des contrats de maintenance préventive et curative incluant la supervision, les mises à jour et le dépannage, pour que votre réseau reste performant après la mise en service.",
+      },
+      {
+        question: "Quel budget prévoir pour l'installation d'un réseau informatique à Abidjan ?",
+        answer:
+          "Le coût dépend de la surface, du nombre de postes, des équipements choisis et de la complexité du câblage. Nous réalisons une visite technique gratuite pour vous remettre un devis détaillé et transparent sous 48 heures.",
+      },
     ],
   },
   {
@@ -91,6 +101,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Des transferts rapides et une meilleure qualité des appels et visioconférences",
       "Une sécurité renforcée grâce à l'isolement des flux sensibles",
       "Des incidents localisés plus vite et un réseau plus simple à administrer",
+      "Un réseau évolutif qui absorbe l'ajout de postes et d'équipements sans refonte",
     ],
     faq: [
       {
@@ -107,6 +118,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Mon réseau actuel est lent : pouvez-vous l'auditer ?",
         answer:
           "Oui. Nous analysons le câblage, les switchs, la configuration et le trafic pour identifier les goulots d'étranglement, puis nous proposons un plan de correction chiffré.",
+      },
+      {
+        question: "Combien de postes un réseau LAN peut-il supporter ?",
+        answer:
+          "Avec une architecture bien dimensionnée, un LAN d'entreprise peut gérer de quelques dizaines à plusieurs milliers de postes. La clé réside dans la segmentation en VLAN et le choix de switchs de cœur adaptés au trafic global.",
+      },
+      {
+        question: "Le réseau LAN peut-il alimenter mes caméras et téléphones IP ?",
+        answer:
+          "Oui, grâce au PoE (Power over Ethernet). Les switchs PoE fournissent l'alimentation électrique par le câble réseau, ce qui simplifie l'installation des caméras, téléphones IP et bornes Wi-Fi sans prise électrique à proximité.",
       },
     ],
   },
@@ -155,6 +176,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         answer:
           "Le Wi-Fi 6 gère déjà très bien les environnements denses. Le Wi-Fi 7 augmente encore les débits et réduit la latence. Nous vous conseillons la norme la plus pertinente selon vos usages et votre budget.",
       },
+      {
+        question: "Le Wi-Fi professionnel fonctionne-t-il en cas de coupure d'électricité ?",
+        answer:
+          "Si vos bornes et votre switch PoE sont raccordés à un onduleur ou à un groupe électrogène, le Wi-Fi reste disponible pendant la coupure. Nous dimensionnons l'autonomie selon la criticité de votre activité.",
+      },
+      {
+        question: "Peut-on limiter les usages sur le Wi-Fi (streaming, réseaux sociaux) ?",
+        answer:
+          "Oui. Nous configurons des règles de filtrage et de limitation de bande passante par réseau ou par catégorie d'usage, afin de garantir la fluidité des applications métiers prioritaires.",
+      },
     ],
   },
   {
@@ -185,6 +216,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Moins de pannes physiques et des débits garantis",
       "Des changements de postes réalisés en quelques minutes au brassage",
       "Un câblage prêt pour les futures évolutions du réseau",
+      "Un rapport de recette et un plan de repérage remis à la fin du chantier",
     ],
     faq: [
       {
@@ -201,6 +233,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Les liens sont-ils testés après installation ?",
         answer:
           "Oui, chaque lien est testé à la fin du chantier et les résultats vous sont remis avec le plan de repérage des prises.",
+      },
+      {
+        question: "Câblage cuivre ou fibre optique : lequel choisir pour mes bureaux ?",
+        answer:
+          "Le câble cuivre (Cat6/Cat6A) dessert chaque poste de travail sur des distances jusqu'à 100 mètres. La fibre optique relie les baies entre étages ou bâtiments. Dans la plupart des installations, les deux sont complémentaires.",
+      },
+      {
+        question: "Intervenez-vous pendant les heures de bureau ?",
+        answer:
+          "Nous nous adaptons à vos contraintes. Pour les locaux occupés, nous planifions les travaux par zones ou en dehors des heures de bureau afin de ne pas perturber vos équipes.",
       },
     ],
   },
@@ -249,6 +291,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         answer:
           "Non, ils sont complémentaires. Le Cat6A dessert les postes et bornes sur 100 mètres maximum, la fibre relie les baies entre étages et bâtiments sur de plus longues distances.",
       },
+      {
+        question: "Le Cat6A est-il adapté aux environnements chauds et humides ?",
+        answer:
+          "Le câble Cat6A blindé résiste mieux aux perturbations et à la chaleur que le Cat6 non blindé. Pour les locaux non climatisés, les gaines techniques exposées ou les faux plafonds, le Cat6A offre une meilleure fiabilité dans le temps.",
+      },
+      {
+        question: "Peut-on mélanger du Cat6 et du Cat6A dans une même installation ?",
+        answer:
+          "C'est techniquement possible, mais chaque lien n'atteindra que la performance de son composant le plus faible. Nous recommandons une catégorie homogène pour simplifier l'administration et préparer l'avenir.",
+      },
     ],
   },
   {
@@ -278,6 +330,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Des débits élevés et évolutifs sur de longues distances",
       "Une insensibilité aux perturbations électriques",
       "Une protection de vos bâtiments contre la propagation des surtensions",
+      "Un rapport de recette avec mesures d'atténuation et de réflectométrie",
     ],
     faq: [
       {
@@ -294,6 +347,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Comment vérifiez-vous la qualité d'une liaison fibre ?",
         answer:
           "Chaque liaison est mesurée en fin de chantier : atténuation et réflectométrie. Les résultats sont consignés dans le rapport de recette.",
+      },
+      {
+        question: "La fibre optique résiste-t-elle à la chaleur et à l'humidité ?",
+        answer:
+          "La fibre en elle-même est en verre et résiste très bien à la chaleur et à l'humidité. Les protections (gaines, micro-tubes) sont choisies selon l'environnement : intérieur, extérieur, enterré ou aérien.",
+      },
+      {
+        question: "Peut-on faire passer la fibre entre deux bâtiments en aérien ?",
+        answer:
+          "Oui, à condition de respecter les règles de tirage et d'utiliser un câble conçu pour l'extérieur avec une portée adaptée. Nous étudions la distance, les supports disponibles et les conditions climatiques avant de valider le tracé.",
       },
     ],
   },
@@ -324,6 +387,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Des équipements protégés contre la chaleur, la poussière et les coupures",
       "Des interventions plus rapides grâce à un brassage lisible",
       "Un local technique propre et prêt pour les extensions",
+      "Un accès physique sécurisé par fermeture à clé",
     ],
     faq: [
       {
@@ -340,6 +404,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Pouvez-vous ranger une baie existante ?",
         answer:
           "Oui. Nous réalisons des remises en ordre complètes : identification des liens, remplacement des cordons, organisation du brassage et étiquetage, en planifiant l'intervention pour limiter les coupures.",
+      },
+      {
+        question: "Faut-il climatiser la pièce où se trouve la baie ?",
+        answer:
+          "Oui, si la baie contient des serveurs ou de nombreux équipements actifs. La chaleur accumulée réduit la durée de vie du matériel et provoque des pannes. Pour une baie réseau légère, une ventilation intégrée peut suffire.",
+      },
+      {
+        question: "Peut-on installer une baie dans un bureau plutôt que dans un local technique ?",
+        answer:
+          "C'est possible avec une baie murale fermée et silencieuse, mais un local technique dédié reste préférable pour la sécurité physique, la ventilation et la réduction du bruit. Nous vous conseillons la meilleure option selon vos locaux.",
       },
     ],
   },
@@ -389,6 +463,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         answer:
           "Nous configurons un basculement automatique vers une seconde connexion (autre opérateur, 4G/5G ou satellite) pour maintenir l'accès aux services essentiels.",
       },
+      {
+        question: "Comment protégez-vous le réseau contre les cyberattaques ?",
+        answer:
+          "Nous configurons le pare-feu pour bloquer le trafic non autorisé, activons la détection d'intrusions, segmentons les flux et limitons les accès au strict nécessaire. Chaque règle est documentée et révisable.",
+      },
+      {
+        question: "Les configurations sont-elles sauvegardées ?",
+        answer:
+          "Oui. Nous sauvegardons chaque configuration après validation. En cas de panne matérielle, un équipement de remplacement peut être reconfiguré rapidement à partir de cette sauvegarde.",
+      },
     ],
   },
   {
@@ -436,6 +520,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         answer:
           "Oui, nous intervenons partout en Côte d'Ivoire. De nombreux incidents sont aussi résolus à distance, sans attendre un déplacement.",
       },
+      {
+        question: "Comment savoir si mon réseau a besoin d'une maintenance ?",
+        answer:
+          "Des signes courants : lenteurs récurrentes, coupures inexpliquées, équipements qui redémarrent seuls ou firmwares qui n'ont pas été mis à jour depuis plus d'un an. Un audit ponctuel permet de dresser un état des lieux précis.",
+      },
+      {
+        question: "La supervision fonctionne-t-elle 24 heures sur 24 ?",
+        answer:
+          "Oui. Nos outils de supervision surveillent vos équipements en continu et envoient des alertes automatiques dès qu'un seuil critique est atteint, y compris la nuit et le week-end.",
+      },
     ],
   },
 ];
@@ -462,6 +556,16 @@ export const NETWORK_FAQ: FaqEntry[] = [
     question: "Travaillez-vous sur des bâtiments neufs comme existants ?",
     answer:
       "Oui. Nous intervenons dès la conception sur les bâtiments neufs, et en rénovation ou extension sur des locaux occupés, en planifiant les travaux pour limiter les coupures.",
+  },
+  {
+    question: "Quels délais pour une intervention réseau à Abidjan ?",
+    answer:
+      "Pour une installation, le délai dépend de l'ampleur du projet. En maintenance, nous intervenons généralement sous quelques heures selon votre contrat, et de nombreux incidents sont résolus à distance en moins d'une heure.",
+  },
+  {
+    question: "Proposez-vous un audit de l'infrastructure réseau existante ?",
+    answer:
+      "Oui. Nous réalisons un audit complet : inventaire des équipements, tests du câblage, analyse de la configuration et du trafic, puis nous vous remettons un rapport avec nos recommandations d'amélioration chiffrées.",
   },
 ];
 

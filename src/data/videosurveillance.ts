@@ -47,6 +47,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         answer:
           "Oui, en partie. Selon l'état du câblage, nous pouvons conserver certains éléments avec des équipements hybrides ou planifier une migration progressive vers l'IP.",
       },
+      {
+        question: "Les caméras fonctionnent-elles pendant les coupures de courant ?",
+        answer:
+          "Oui, si les switchs PoE et l'enregistreur sont protégés par un onduleur. Nous dimensionnons l'onduleur pour maintenir le système actif pendant les coupures courtes fréquentes à Abidjan.",
+      },
+      {
+        question: "Peut-on recevoir une alerte sur son téléphone en cas d'intrusion ?",
+        answer:
+          "Oui. Les caméras avec détection intelligente envoient des notifications sur votre smartphone dès qu'un mouvement ou une présence est détecté dans une zone définie, avec un extrait vidéo pour vérifier immédiatement.",
+      },
     ],
   },
   {
@@ -76,6 +86,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Des images nettes pour identifier personnes et véhicules",
       "Moins de fausses alertes grâce à la détection intelligente",
       "Une installation simplifiée avec un seul câble par caméra",
+      "Un large choix de modèles adaptés à chaque environnement (intérieur, extérieur, anti-vandalisme)",
     ],
     faq: [
       {
@@ -92,6 +103,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Les caméras IP sont-elles vulnérables au piratage ?",
         answer:
           "Mal configurées, elles peuvent l'être. Nous changeons les mots de passe par défaut, mettons à jour les firmwares, isolons les caméras dans un réseau dédié et n'exposons jamais directement les caméras sur Internet.",
+      },
+      {
+        question: "Quelle est la différence entre une caméra dôme et une caméra bullet ?",
+        answer:
+          "La caméra dôme est discrète et résistante au vandalisme, idéale en intérieur ou sous un auvent. La caméra bullet offre une portée supérieure en infrarouge et convient mieux à la surveillance extérieure de longue distance, comme un parking ou un périmètre.",
+      },
+      {
+        question: "Les caméras résistent-elles à la chaleur et à la poussière d'Abidjan ?",
+        answer:
+          "Oui. Nous sélectionnons des modèles avec un indice de protection IP66 ou IP67, conçus pour fonctionner sous forte chaleur, pluie et poussière. L'étanchéité des boîtiers est vérifiée à chaque visite de maintenance.",
       },
     ],
   },
@@ -122,6 +143,8 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Des enregistrements disponibles quand vous en avez besoin",
       "Une durée de conservation conforme à vos besoins",
       "Un accès aux images réservé aux personnes autorisées",
+      "Une alerte automatique en cas de défaillance d'un disque",
+      "Un enregistrement qui continue même en cas de coupure Internet",
     ],
     faq: [
       {
@@ -138,6 +161,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Que se passe-t-il si un disque tombe en panne ?",
         answer:
           "Avec une configuration redondante, les enregistrements sont préservés et le disque défectueux peut être remplacé sans perte. Le NVR alerte en cas de problème de disque.",
+      },
+      {
+        question: "Peut-on enregistrer uniquement sur détection de mouvement ?",
+        answer:
+          "Oui. L'enregistrement sur détection réduit considérablement l'espace disque utilisé et facilite la recherche des événements. Nous configurons des plages horaires et des zones de détection adaptées à votre activité.",
+      },
+      {
+        question: "Où installer le NVR pour le protéger ?",
+        answer:
+          "L'enregistreur doit être placé dans un local fermé à clé, ventilé et protégé par un onduleur. En entreprise, la baie informatique ou le local technique est l'emplacement idéal. Nous le mettons hors de portée pour éviter tout vol ou sabotage.",
       },
     ],
   },
@@ -168,6 +201,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Une réaction rapide en cas d'incident",
       "Une vision de tous vos sites depuis un même écran",
       "Moins de déplacements pour vérifier une situation",
+      "Des alertes ciblées qui réduisent les rondes inutiles",
     ],
     faq: [
       {
@@ -184,6 +218,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Peut-on centraliser les caméras de plusieurs agences ?",
         answer:
           "Oui. Grâce à l'interconnexion de vos sites, toutes les caméras peuvent être visionnées et administrées depuis un poste central au siège.",
+      },
+      {
+        question: "Quel débit Internet faut-il pour la surveillance à distance ?",
+        answer:
+          "Le débit nécessaire dépend du nombre de caméras visionnées simultanément et de la qualité du flux. Un débit montant de 2 à 5 Mb/s suffit généralement pour consulter quelques caméras en bonne qualité. Nous optimisons les flux pour s'adapter à votre connexion.",
+      },
+      {
+        question: "Peut-on programmer des alertes uniquement la nuit ou le week-end ?",
+        answer:
+          "Oui. Les plages horaires de détection et de notification sont entièrement paramétrables. Vous recevez des alertes uniquement aux moments où vos locaux doivent être vides, sans être dérangé pendant les heures de travail.",
       },
     ],
   },
@@ -214,6 +258,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Un effet dissuasif sur les vols et les intrusions",
       "Des preuves exploitables en cas d'incident",
       "Un système respectueux de la vie privée de vos collaborateurs",
+      "Une intégration possible avec le contrôle d'accès et l'alarme anti-intrusion",
     ],
     faq: [
       {
@@ -230,6 +275,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Proposez-vous des solutions pour les commerces ?",
         answer:
           "Oui : surveillance des caisses, des rayons, des réserves et des entrées, avec un accès à distance pour le gérant.",
+      },
+      {
+        question: "La vidéosurveillance réduit-elle vraiment les vols ?",
+        answer:
+          "Oui. L'effet dissuasif est prouvé : les caméras visibles découragent les vols internes et externes. En cas d'incident, les images permettent d'identifier les auteurs et de fournir des preuves exploitables.",
+      },
+      {
+        question: "Peut-on intégrer la vidéosurveillance à notre système d'alarme ?",
+        answer:
+          "Oui. Les caméras peuvent déclencher l'alarme sur détection d'intrusion, et inversement, une levée de doute vidéo permet de vérifier visuellement une alerte avant d'envoyer une intervention. Nous concevons les deux systèmes pour fonctionner ensemble.",
       },
     ],
   },
@@ -260,6 +315,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Des enregistrements disponibles le jour où vous en avez besoin",
       "Un système protégé contre les failles de sécurité",
       "Une durée de vie prolongée de vos équipements",
+      "Un budget de maintenance prévisible grâce au contrat annuel",
     ],
     faq: [
       {
@@ -276,6 +332,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Une caméra ne fonctionne plus, intervenez-vous rapidement ?",
         answer:
           "Oui. De nombreux problèmes se diagnostiquent à distance, et nous intervenons sur site à Abidjan et partout en Côte d'Ivoire lorsque c'est nécessaire.",
+      },
+      {
+        question: "Les mises à jour de firmware sont-elles importantes ?",
+        answer:
+          "Oui. Les mises à jour corrigent des failles de sécurité et améliorent la stabilité. Nous les appliquons dans le cadre de la maintenance après les avoir testées, pour éviter tout risque d'incompatibilité.",
+      },
+      {
+        question: "Que comprend une visite de maintenance préventive ?",
+        answer:
+          "Chaque visite inclut le nettoyage des caméras, la vérification des angles, de la vision nocturne, de l'enregistrement, de l'état des disques, de l'onduleur et des accès à distance. Un rapport vous est remis avec les éventuelles recommandations.",
       },
     ],
   },

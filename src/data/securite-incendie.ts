@@ -28,6 +28,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une alerte dès les premiers signes d'incendie",
       "Une évacuation plus rapide des occupants",
       "Un système documenté, prêt pour les contrôles",
+      "Un coût maîtrisé grâce à un dimensionnement adapté à chaque bâtiment",
     ],
     faq: [
       {
@@ -44,6 +45,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Le système fonctionne-t-il sans électricité ?",
         answer:
           "Oui. La centrale dispose de batteries de secours qui maintiennent la détection et l'alarme pendant les coupures de courant.",
+      },
+      {
+        question: "Quelle est la différence entre un système conventionnel et adressable ?",
+        answer:
+          "Un système conventionnel indique la zone en alarme, tandis qu'un système adressable localise le détecteur exact. Pour un grand bâtiment ou un site multi-niveaux, l'adressable fait gagner un temps précieux lors de l'intervention.",
+      },
+      {
+        question: "Un bureau de 200 m² a-t-il besoin d'une détection incendie ?",
+        answer:
+          "Même un petit local peut être concerné selon son activité et son classement. Un système compact avec quelques détecteurs et une centrale suffit souvent, pour un investissement modéré et une sécurité réelle.",
       },
     ],
   },
@@ -74,6 +85,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une localisation rapide du départ de feu",
       "Une surveillance permanente de l'état du système",
       "Une évacuation déclenchée sans délai",
+      "Une extension possible au fil de la croissance du bâtiment",
     ],
     faq: [
       {
@@ -90,6 +102,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Peut-on remplacer une ancienne centrale ?",
         answer:
           "Oui. Selon l'état des détecteurs et du câblage, nous remplaçons la centrale seule ou modernisons l'ensemble du système.",
+      },
+      {
+        question: "La centrale peut-elle envoyer une alerte à distance ?",
+        answer:
+          "Oui, de nombreuses centrales peuvent être équipées d'un transmetteur téléphonique ou GSM qui alerte automatiquement le responsable sécurité ou le gardien, même en dehors des heures de bureau.",
+      },
+      {
+        question: "Combien de zones peut gérer une centrale ?",
+        answer:
+          "Cela dépend du modèle. Une centrale conventionnelle gère généralement de 2 à 32 zones, une adressable peut surveiller plusieurs centaines de points. Nous dimensionnons selon la taille et la configuration de votre bâtiment.",
       },
     ],
   },
@@ -120,6 +142,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une alerte au tout début d'un incendie",
       "Une couverture adaptée à chaque local",
       "Un entretien simple et régulier",
+      "Une technologie éprouvée compatible avec toutes les centrales du marché",
     ],
     faq: [
       {
@@ -136,6 +159,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Un détecteur autonome suffit-il pour une entreprise ?",
         answer:
           "Le détecteur autonome n'alerte que la pièce où il se trouve. Dans un bâtiment professionnel, les détecteurs sont reliés à une centrale qui déclenche l'alarme générale.",
+      },
+      {
+        question: "Comment savoir si mes détecteurs de fumée fonctionnent encore ?",
+        answer:
+          "Chaque détecteur possède un voyant qui indique son état. Lors de la maintenance, nous testons chaque point avec un générateur de fumée et remplaçons les détecteurs défaillants ou en fin de vie.",
+      },
+      {
+        question: "Le détecteur de fumée se déclenche-t-il avec la poussière ?",
+        answer:
+          "Un détecteur encrassé peut provoquer des fausses alarmes. C'est pourquoi un nettoyage et un test périodiques font partie de la maintenance. Dans les locaux très poussiéreux, nous installons plutôt des détecteurs thermiques.",
       },
     ],
   },
@@ -166,6 +199,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une détection fiable dans les locaux difficiles",
       "La fin des fausses alarmes en cuisine ou en atelier",
       "Une couverture complète du bâtiment avec les détecteurs de fumée",
+      "Un fonctionnement fiable même dans les environnements chauds et humides d'Abidjan",
     ],
     faq: [
       {
@@ -182,6 +216,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Peut-on l'installer dans une cuisine professionnelle ?",
         answer:
           "Oui, c'est l'un de ses usages principaux. Nous choisissons un modèle adapté à la température normale de la cuisine.",
+      },
+      {
+        question: "Le climat chaud d'Abidjan risque-t-il de provoquer de fausses alarmes ?",
+        answer:
+          "Non, si le seuil est correctement réglé. Nous calibrons le détecteur en fonction de la température ambiante normale du local, de sorte qu'il ne déclenche qu'en cas d'élévation anormale.",
+      },
+      {
+        question: "Combien de détecteurs thermiques faut-il dans une cuisine collective ?",
+        answer:
+          "Cela dépend de la surface et de la configuration. Nous effectuons un calcul précis pour garantir que chaque zone est couverte, sans angle mort ni faux déclenchement.",
       },
     ],
   },
@@ -212,6 +256,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une alerte possible avant même la détection automatique",
       "Des boîtiers faciles à trouver en situation d'urgence",
       "Un réarmement rapide après un essai ou une fausse manœuvre",
+      "Un coût unitaire faible pour une protection accessible à tous les bâtiments",
     ],
     faq: [
       {
@@ -228,6 +273,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Faut-il remplacer la vitre après usage ?",
         answer:
           "Les modèles à membrane réarmable se remettent en service avec une clé, sans pièce à remplacer.",
+      },
+      {
+        question: "Le déclencheur manuel est-il obligatoire dans un bureau ?",
+        answer:
+          "Dans la plupart des établissements recevant du public ou des travailleurs, les déclencheurs manuels sont requis pour compléter la détection automatique. Votre bureau de contrôle peut confirmer les exigences pour votre cas.",
+      },
+      {
+        question: "Le personnel doit-il être formé à l'utilisation du déclencheur ?",
+        answer:
+          "Oui, une formation courte suffit. Les occupants doivent savoir localiser les boîtiers et les utiliser. Nous intégrons cette sensibilisation lors de la mise en service ou des exercices d'évacuation.",
       },
     ],
   },
@@ -258,6 +313,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Un signal d'évacuation perçu par tous",
       "Une évacuation plus rapide et mieux organisée",
       "Une solution adaptée aux environnements bruyants",
+      "Une conformité renforcée pour les établissements recevant du public",
     ],
     faq: [
       {
@@ -274,6 +330,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Peut-on tester l'alarme sans évacuer tout le bâtiment ?",
         answer:
           "Oui. Les essais périodiques se planifient avec vous, en prévenant les occupants, et peuvent être réalisés zone par zone.",
+      },
+      {
+        question: "Quel niveau sonore est nécessaire pour l'alarme ?",
+        answer:
+          "L'alarme doit être audible dans tous les locaux, y compris les pièces isolées. Nous mesurons le niveau sonore ambiant de chaque zone et dimensionnons la puissance des diffuseurs en conséquence.",
+      },
+      {
+        question: "Peut-on intégrer l'alarme incendie à un système de sonorisation ?",
+        answer:
+          "Oui, dans certains établissements comme les hôtels ou les centres commerciaux, le message d'évacuation peut être diffusé via la sonorisation. Nous configurons la priorité du signal incendie sur tout autre message audio.",
       },
     ],
   },
@@ -304,6 +370,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Un système fiable le jour où il en faut",
       "Des interventions tracées et documentées",
       "Moins de fausses alarmes grâce à des détecteurs entretenus",
+      "Un historique des interventions utile pour les assureurs et les bureaux de contrôle",
     ],
     faq: [
       {
@@ -320,6 +387,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Que faire en cas de dérangement affiché sur la centrale ?",
         answer:
           "Contactez-nous : nous diagnostiquons le dérangement et intervenons pour remettre le système en état de fonctionnement.",
+      },
+      {
+        question: "La maintenance est-elle exigée par les assureurs ?",
+        answer:
+          "La plupart des assureurs demandent un justificatif de maintenance annuelle pour les systèmes de détection incendie. Nos rapports d'intervention servent directement de preuve en cas de sinistre.",
+      },
+      {
+        question: "Que comprend une visite de maintenance type ?",
+        answer:
+          "Nous vérifions la centrale et ses batteries, testons chaque détecteur et déclencheur, contrôlons les sirènes, nettoyons les appareils encrassés et dressons un rapport détaillé avec les éventuels remplacements à prévoir.",
       },
     ],
   },

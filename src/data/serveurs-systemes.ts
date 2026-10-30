@@ -28,6 +28,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Un serveur adapté à votre charge actuelle et future",
       "Des données centralisées et protégées",
       "Une installation propre et documentée",
+      "Un accompagnement dans le choix entre serveur physique, cloud ou hybride",
     ],
     faq: [
       {
@@ -44,6 +45,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Pouvez-vous migrer nos données depuis un ancien serveur ?",
         answer:
           "Oui. Nous planifions la migration des fichiers, des droits et des applications pour basculer avec une interruption minimale.",
+      },
+      {
+        question: "Un onduleur est-il indispensable pour un serveur à Abidjan ?",
+        answer:
+          "Absolument. Les micro-coupures et les variations de tension sont fréquentes. Un onduleur protège le matériel, évite la corruption de données et laisse le temps d'un arrêt propre ou d'un relais par groupe électrogène.",
+      },
+      {
+        question: "Quelle est la durée de vie moyenne d'un serveur d'entreprise ?",
+        answer:
+          "Un serveur professionnel dure généralement 4 à 6 ans. Au-delà, les pannes se multiplient et la garantie constructeur expire. Nous anticipons le renouvellement pour éviter les arrêts imprévus.",
       },
     ],
   },
@@ -74,6 +85,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Des pannes anticipées plutôt que subies",
       "Des serveurs protégés contre les failles connues",
       "Une équipe d'administrateurs sans recrutement interne",
+      "Un budget prévisible grâce à un contrat mensuel ou annuel",
     ],
     faq: [
       {
@@ -90,6 +102,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Gérez-vous aussi les serveurs dans le cloud ?",
         answer:
           "Oui, nous administrons les serveurs physiques, virtuels et hébergés dans le cloud.",
+      },
+      {
+        question: "Que se passe-t-il en cas de panne la nuit ou le week-end ?",
+        answer:
+          "Selon votre contrat, nos outils de supervision détectent l'incident et nous alertent. Nous intervenons à distance pour résoudre le problème ou, si nécessaire, nous organisons un déplacement sur site.",
+      },
+      {
+        question: "Pouvez-vous administrer un seul serveur ou faut-il un parc complet ?",
+        answer:
+          "Nous nous adaptons à votre situation. Que vous ayez un seul serveur ou une dizaine, nous proposons un niveau de service adapté à la taille de votre infrastructure.",
       },
     ],
   },
@@ -120,6 +142,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Une gestion centralisée des utilisateurs et des ordinateurs",
       "Des règles de sécurité appliquées partout",
       "Un environnement Microsoft cohérent du poste au cloud",
+      "Un départ de collaborateur géré en quelques clics grâce à l'annuaire centralisé",
     ],
     faq: [
       {
@@ -136,6 +159,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Fournissez-vous les licences ?",
         answer:
           "Oui, nous vous accompagnons sur le choix et la fourniture des licences Windows Server et des licences d'accès client.",
+      },
+      {
+        question: "Combien de temps dure la mise en place d'un Active Directory ?",
+        answer:
+          "Pour une PME de 20 à 50 postes, comptez quelques jours entre l'installation, la configuration des stratégies et l'intégration des postes. La bascule est planifiée pour limiter la gêne des équipes.",
+      },
+      {
+        question: "Peut-on utiliser Active Directory avec Microsoft 365 ?",
+        answer:
+          "Oui, la synchronisation Azure AD Connect permet aux collaborateurs d'utiliser le même identifiant pour le réseau local et les services cloud Microsoft 365, simplifiant la gestion quotidienne.",
       },
     ],
   },
@@ -166,6 +199,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Une plateforme stable et performante",
       "Des coûts de licence réduits",
       "Une sécurité renforcée dès l'installation",
+      "Un large écosystème de logiciels open source pour tous les besoins métiers",
     ],
     faq: [
       {
@@ -182,6 +216,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Pouvez-vous héberger notre site ou application web ?",
         answer:
           "Oui, sur un serveur Linux dans vos locaux ou dans le cloud, avec certificat de sécurité, sauvegardes et supervision.",
+      },
+      {
+        question: "Comment sécurisez-vous un serveur Linux ?",
+        answer:
+          "Nous appliquons un durcissement complet dès l'installation : désactivation des services inutiles, pare-feu local, accès SSH par clé uniquement, mises à jour automatiques et journalisation centralisée.",
+      },
+      {
+        question: "Administrez-vous des conteneurs Docker ?",
+        answer:
+          "Oui. Nous déployons et gérons des applications conteneurisées sur vos serveurs Linux, avec supervision, mises à jour et sauvegardes adaptées à cet environnement.",
       },
     ],
   },
@@ -212,6 +256,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Moins de matériel, moins d'énergie, moins de maintenance",
       "De nouveaux serveurs disponibles en quelques minutes",
       "Une reprise plus rapide après une panne",
+      "Une isolation entre les services qui renforce la sécurité",
     ],
     faq: [
       {
@@ -228,6 +273,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Peut-on virtualiser nos serveurs actuels ?",
         answer:
           "Oui. Nous convertissons vos serveurs physiques en machines virtuelles et planifions la bascule pour limiter l'interruption.",
+      },
+      {
+        question: "Que se passe-t-il si le serveur physique tombe en panne ?",
+        answer:
+          "En haute disponibilité, les machines virtuelles redémarrent automatiquement sur un autre hôte. Sans haute disponibilité, la restauration depuis une sauvegarde est plus rapide qu'avec un serveur physique classique.",
+      },
+      {
+        question: "Faut-il un serveur puissant pour virtualiser ?",
+        answer:
+          "Le serveur doit avoir assez de mémoire et de processeur pour héberger toutes les machines virtuelles prévues. Nous dimensionnons le matériel avec une marge de croissance pour éviter de saturer l'hôte.",
       },
     ],
   },
@@ -258,6 +313,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Tous les fichiers de l'entreprise au même endroit",
       "Une panne de disque sans perte de données",
       "Une solution économique et simple à administrer",
+      "Un accès à vos fichiers depuis l'extérieur, en toute sécurité",
     ],
     faq: [
       {
@@ -274,6 +330,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Peut-on accéder aux fichiers depuis l'extérieur ?",
         answer:
           "Oui, via un accès sécurisé ou un VPN, sans exposer directement le NAS sur Internet.",
+      },
+      {
+        question: "Que se passe-t-il si un disque du NAS tombe en panne ?",
+        answer:
+          "Grâce au RAID, le NAS continue de fonctionner normalement. Nous remplaçons le disque défaillant et la reconstruction se fait automatiquement, sans perte de données ni interruption de service.",
+      },
+      {
+        question: "Quelle capacité de stockage choisir pour mon NAS ?",
+        answer:
+          "Nous estimons le volume actuel de vos fichiers et la croissance prévisible sur 3 à 5 ans. Nous recommandons aussi de prévoir un espace supplémentaire pour les sauvegardes locales des postes et serveurs.",
       },
     ],
   },
@@ -304,6 +370,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Des données récupérables après n'importe quel incident",
       "Une protection efficace contre les rançongiciels",
       "Des sauvegardes vérifiées, pas seulement lancées",
+      "Une restauration possible en quelques heures, pas en quelques jours",
     ],
     faq: [
       {
@@ -320,6 +387,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "À quelle fréquence tester la restauration ?",
         answer:
           "Des tests réguliers, au moins plusieurs fois par an et après chaque changement important, permettent de s'assurer que les sauvegardes sont exploitables.",
+      },
+      {
+        question: "Combien de temps faut-il pour restaurer un serveur complet ?",
+        answer:
+          "Cela dépend du volume de données et du support utilisé. Avec une sauvegarde locale sur NAS, un serveur standard peut être restauré en quelques heures. Une copie externalisée dans le cloud prend plus de temps selon le débit Internet.",
+      },
+      {
+        question: "Comment protéger les sauvegardes contre les rançongiciels ?",
+        answer:
+          "Nous mettons en place au moins une copie immuable, c'est-à-dire non modifiable pendant une durée définie, et une copie hors ligne ou hors réseau. Un rançongiciel ne peut pas chiffrer ce qu'il ne peut pas atteindre.",
       },
     ],
   },
@@ -350,6 +427,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Un risque de cyberattaque nettement réduit",
       "Une reprise plus rapide en cas d'incident",
       "Des équipes capables de repérer les tentatives d'arnaque",
+      "Une conformité renforcée avec les bonnes pratiques de sécurité informatique",
     ],
     faq: [
       {
@@ -366,6 +444,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Que faire en cas de cyberattaque ?",
         answer:
           "Isolez les machines touchées du réseau, ne payez pas de rançon dans l'urgence et contactez-nous rapidement pour contenir l'attaque et restaurer les données.",
+      },
+      {
+        question: "Les PME en Côte d'Ivoire sont-elles vraiment ciblées par les cyberattaques ?",
+        answer:
+          "Oui. Les PME sont des cibles de choix car elles sont souvent moins protégées que les grandes entreprises. Les attaques par hameçonnage et les rançongiciels ne font pas de distinction de taille ou de pays.",
+      },
+      {
+        question: "Que comprend un audit de cybersécurité ?",
+        answer:
+          "Nous examinons vos mots de passe, vos mises à jour, vos sauvegardes, la configuration du réseau et des postes, les accès à distance et la sensibilisation de vos équipes. Vous recevez un rapport avec les actions prioritaires classées par niveau de risque.",
       },
     ],
   },
@@ -396,6 +484,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Un réseau protégé des menaces venant d'Internet",
       "Une propagation limitée en cas d'infection interne",
       "Une visibilité sur l'usage d'Internet dans l'entreprise",
+      "Une journalisation complète pour analyser les incidents de sécurité",
     ],
     faq: [
       {
@@ -412,6 +501,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Gérez-vous la configuration dans le temps ?",
         answer:
           "Oui. Les règles, les mises à jour et les journaux doivent être suivis. Nous pouvons administrer votre firewall dans le cadre d'un contrat.",
+      },
+      {
+        question: "Comment choisir entre un firewall matériel et un firewall logiciel ?",
+        answer:
+          "Pour une entreprise, un firewall matériel dédié est recommandé : il est plus performant, plus fiable et conçu pour traiter le trafic réseau sans ralentir les postes. Nous le dimensionnons selon votre débit et votre nombre d'utilisateurs.",
+      },
+      {
+        question: "Le firewall peut-il bloquer les réseaux sociaux pendant les heures de travail ?",
+        answer:
+          "Oui. Le filtrage web permet de restreindre ou bloquer des catégories de sites par groupe d'utilisateurs ou par horaire, selon la politique de votre entreprise.",
       },
     ],
   },
@@ -442,6 +541,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Un télétravail sécurisé et confortable",
       "Des accès révocables instantanément",
       "Aucun service interne exposé directement sur Internet",
+      "Une traçabilité complète de toutes les connexions distantes",
     ],
     faq: [
       {
@@ -458,6 +558,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Peut-on relier une agence entière par VPN ?",
         answer:
           "Oui, c'est le VPN site à site, présenté dans notre section Interconnexion de sites.",
+      },
+      {
+        question: "Le VPN ralentit-il la connexion Internet ?",
+        answer:
+          "Un léger surcoût de chiffrement existe, mais il est imperceptible sur une connexion fibre ou 4G correcte. Le confort d'utilisation reste identique à celui du bureau pour les applications courantes.",
+      },
+      {
+        question: "Comment gérer les accès VPN quand un collaborateur quitte l'entreprise ?",
+        answer:
+          "Son compte VPN est désactivé immédiatement. Avec un annuaire centralisé comme Active Directory, la suppression de son compte coupe tous ses accès réseau en une seule action.",
       },
     ],
   },

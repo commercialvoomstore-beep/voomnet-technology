@@ -28,6 +28,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Aucun badge à gérer, perdre ou remplacer",
       "Une identification fiable de chaque personne",
       "Une traçabilité complète des accès aux zones sensibles",
+      "Un système combinable avec le pointage des heures de présence",
     ],
     faq: [
       {
@@ -44,6 +45,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Les données biométriques sont-elles protégées ?",
         answer:
           "Les données biométriques sont des données personnelles sensibles. Nous privilégions des équipements qui stockent des modèles chiffrés plutôt que des images, et limitons les accès à l'administration du système.",
+      },
+      {
+        question: "Combien de personnes un lecteur biométrique peut-il enregistrer ?",
+        answer:
+          "Les lecteurs professionnels stockent entre 1 000 et 10 000 empreintes ou visages selon le modèle. Nous dimensionnons la capacité en fonction de vos effectifs actuels et de votre croissance prévue.",
+      },
+      {
+        question: "La reconnaissance faciale fonctionne-t-elle avec un masque ou des lunettes ?",
+        answer:
+          "Les lecteurs récents intègrent des algorithmes capables de reconnaître un visage avec des lunettes ou un masque chirurgical. Nous testons la fiabilité lors de l'installation et ajustons les seuils si nécessaire.",
       },
     ],
   },
@@ -74,6 +85,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Des droits retirés en un clic en cas de départ ou de perte de badge",
       "Une traçabilité de tous les passages",
       "Une sécurité adaptée à chaque zone de votre site",
+      "Une gestion centralisée de tous vos sites depuis un seul logiciel",
     ],
     faq: [
       {
@@ -90,6 +102,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Le système fonctionne-t-il en cas de panne réseau ?",
         answer:
           "Oui. Les contrôleurs de porte conservent les droits en mémoire et continuent de fonctionner de façon autonome, puis se synchronisent au retour du réseau.",
+      },
+      {
+        question: "Quel est le délai d'installation d'un contrôle d'accès ?",
+        answer:
+          "Pour un site de 5 à 10 portes, comptez généralement une à deux semaines entre la visite technique, la livraison du matériel et la mise en service. Le planning précis dépend du câblage existant et du type de verrouillage choisi.",
+      },
+      {
+        question: "Peut-on intégrer le contrôle d'accès à notre vidéosurveillance existante ?",
+        answer:
+          "Oui. Nous connectons le système de contrôle d'accès à votre enregistreur vidéo pour associer automatiquement chaque passage à l'image de la caméra correspondante, facilitant les vérifications en cas d'incident.",
       },
     ],
   },
@@ -120,6 +142,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Un suivi des présences objectif et incontestable",
       "Un gain de temps pour les RH et la paie",
       "La fin du pointage pour un collègue",
+      "Des rapports automatiques de présence et de retards",
     ],
     faq: [
       {
@@ -136,6 +159,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Les données sont-elles compatibles avec notre logiciel de paie ?",
         answer:
           "Les pointages sont exportables dans des formats standard. Nous vérifions avec vous le format attendu par votre logiciel de paie.",
+      },
+      {
+        question: "Comment gérer les employés qui travaillent en équipes ou en horaires décalés ?",
+        answer:
+          "Le logiciel permet de définir des plannings par équipe avec des règles de calcul spécifiques : heures supplémentaires, travail de nuit, week-end. Chaque profil de pointage est paramétré selon votre convention.",
+      },
+      {
+        question: "La badgeuse fonctionne-t-elle sans connexion Internet ?",
+        answer:
+          "Oui. La badgeuse stocke les pointages en mémoire locale et les synchronise automatiquement dès que la connexion est rétablie. Aucun pointage n'est perdu en cas de coupure réseau.",
       },
     ],
   },
@@ -166,6 +199,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Des portes qui se verrouillent automatiquement",
       "Une ouverture à distance depuis l'accueil",
       "Une évacuation possible en toute situation",
+      "Un raccordement compatible avec les interphones et visiophones existants",
     ],
     faq: [
       {
@@ -182,6 +216,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Peut-on ouvrir la porte depuis l'accueil ?",
         answer:
           "Oui, avec un bouton d'ouverture à l'accueil ou un interphone vidéo raccordé à la serrure électrique.",
+      },
+      {
+        question: "Quelle est la durée de vie d'une serrure électrique ?",
+        answer:
+          "Une serrure électrique de qualité professionnelle dure généralement 5 à 10 ans selon la fréquence de passage. Nous recommandons un contrôle annuel pour vérifier l'usure mécanique et le bon fonctionnement du verrouillage.",
+      },
+      {
+        question: "Peut-on installer une serrure électrique sur une porte existante ?",
+        answer:
+          "Oui, dans la majorité des cas. Les ventouses se posent en applique sans modifier la porte, et les gâches s'intègrent dans le cadre. Nous vérifions la compatibilité lors de la visite technique.",
       },
     ],
   },
@@ -212,6 +256,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Une administration unique pour toutes vos portes et tous vos sites",
       "Une réaction rapide en cas d'événement anormal",
       "Un système évolutif au rythme de votre croissance",
+      "Une intégration native avec la vidéosurveillance IP",
     ],
     faq: [
       {
@@ -228,6 +273,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Le contrôle d'accès IP est-il exposé aux cyberattaques ?",
         answer:
           "Comme tout équipement connecté, il doit être sécurisé. Nous l'isolons dans un réseau dédié, changeons les mots de passe par défaut et maintenons les équipements à jour.",
+      },
+      {
+        question: "Le système IP est-il plus cher qu'un système autonome ?",
+        answer:
+          "Le coût par porte peut être légèrement supérieur, mais l'administration centralisée réduit fortement le temps de gestion au quotidien. Pour un site multi-portes ou multi-agences, le rapport qualité/prix est nettement en faveur de l'IP.",
+      },
+      {
+        question: "Peut-on recevoir des alertes en temps réel sur son téléphone ?",
+        answer:
+          "Oui. Le logiciel de gestion envoie des notifications en cas de porte forcée, de badge refusé ou de porte laissée ouverte trop longtemps. Vous pouvez aussi consulter l'historique des accès à distance.",
       },
     ],
   },
