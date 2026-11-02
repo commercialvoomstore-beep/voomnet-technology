@@ -17,9 +17,9 @@ import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { SATELLITE_FAQ, SATELLITE_SERVICES } from "@/data/internet-satellite";
 
 const BASE_URL = "https://voomnettechnology.ci";
-const TITLE = "Internet par Satellite Abidjan - Starlink & VSAT Côte d'Ivoire";
+const TITLE = "Internet par Satellite Côte d'Ivoire : Haut Débit Illimité";
 const DESCRIPTION =
-  "Internet par satellite en Côte d'Ivoire : installation Starlink entreprise, VSAT, connexion chantier BTP, backup satellite et Internet zone rurale. Devis gratuit à Abidjan.";
+  "Une connexion internet stable et ultra-rapide par satellite, même en zone isolée. Installation complète de votre matériel partout à Abidjan.";
 
 const SERVICE_ICONS: Record<string, typeof Satellite> = {
   "internet-satellite-vsat": Globe,
