@@ -5,12 +5,12 @@ import { SeoServicesGrid } from "@/components/SeoServicesGrid";
 export const Route = createFileRoute("/web-seo")({
   head: () => ({
     meta: [
-      { title: "Création Site Web & Référencement SEO à Abidjan" },
-      { name: "description", content: "Conception de sites vitrines et e-commerce modernes à Abidjan. Stratégies SEO, SEA et IAO pour propulser votre entreprise en tête sur Google. Devis sous 48h." },
+      { title: "Création Site Web Abidjan - Référencement SEO Côte d'Ivoire" },
+      { name: "description", content: "Agence web à Abidjan : création site vitrine, e-commerce et référencement Google en Côte d'Ivoire. SEO, SEA, IAO. Devis gratuit, résultats rapides." },
 
       { name: "keywords", content: "création site web Abidjan, site e-commerce Côte d'Ivoire, référencement SEO Abidjan, SEA Google Ads, GEO IAO GOA, agence web Côte d'Ivoire" },
-      { property: "og:title", content: "Création Site Web & Référencement SEO à Abidjan" },
-      { property: "og:description", content: "Conception de sites vitrines et e-commerce modernes à Abidjan. Stratégies SEO, SEA et IAO pour propulser votre entreprise en tête sur Google. Devis sous 48h." },
+      { property: "og:title", content: "Création Site Web Abidjan - Référencement SEO Côte d'Ivoire" },
+      { property: "og:description", content: "Agence web à Abidjan : création site vitrine, e-commerce et référencement Google en Côte d'Ivoire. SEO, SEA, IAO. Devis gratuit, résultats rapides." },
 
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://voomnettechnology.ci/web-seo" },

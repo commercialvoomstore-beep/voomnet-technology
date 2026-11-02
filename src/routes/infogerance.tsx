@@ -5,11 +5,11 @@ import { ITDomainsGrid } from "@/components/ITDomainsGrid";
 export const Route = createFileRoute("/infogerance")({
   head: () => ({
     meta: [
-      { title: "Gestion de Parc Informatique & Support IT à Abidjan" },
-      { name: "description", content: "Sécurisez votre infrastructure IT à Abidjan. Supervision 24/7, maintenance réseaux, sauvegarde et cloud en Côte d'Ivoire. Profitez d'un audit SI gratuit !" },
+      { title: "Infogérance & Maintenance Informatique Abidjan - Support 24/7" },
+      { name: "description", content: "Infogérance informatique à Abidjan : maintenance parc, supervision 24/7, sauvegarde données, cybersécurité et cloud Microsoft 365 en Côte d'Ivoire. Audit gratuit !" },
       { name: "keywords", content: "infogérance informatique Abidjan, maintenance parc informatique, cybersécurité entreprise, cloud Microsoft 365 Côte d'Ivoire, sauvegarde données, téléphonie IP entreprise" },
-      { property: "og:title", content: "Gestion de Parc Informatique & Support IT à Abidjan" },
-      { property: "og:description", content: "Sécurisez votre infrastructure IT à Abidjan. Supervision 24/7, maintenance réseaux, sauvegarde et cloud en Côte d'Ivoire. Profitez d'un audit SI gratuit !" },
+      { property: "og:title", content: "Infogérance & Maintenance Informatique Abidjan - Support 24/7" },
+      { property: "og:description", content: "Infogérance informatique à Abidjan : maintenance parc, supervision 24/7, sauvegarde données, cybersécurité et cloud Microsoft 365 en Côte d'Ivoire. Audit gratuit !" },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://voomnettechnology.ci/infogerance" },
       { property: "og:image", content: "https://voomnettechnology.ci/images/hero-datacenter.jpg" },

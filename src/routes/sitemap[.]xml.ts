@@ -86,6 +86,7 @@ export const Route = createFileRoute("/sitemap.xml")({
             changefreq: "monthly" as const,
             priority: "0.8",
           })),
+          { path: "/internet-par-satellite", changefreq: "weekly" as const, priority: "0.9" },
           ...IT_DOMAINS.map((domain) => ({
             path: `/Infogerance/${encodeURIComponent(domain.slug)}`,
             changefreq: "monthly" as const,

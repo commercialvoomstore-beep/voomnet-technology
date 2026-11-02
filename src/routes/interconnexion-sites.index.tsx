@@ -15,9 +15,9 @@ import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { INTERCONNEXION_FAQ, INTERCONNEXION_SERVICES } from "@/data/interconnexion-sites";
 
 const BASE_URL = "https://voomnettechnology.ci";
-const TITLE = "Interconnexion de Sites à Abidjan & en Côte d'Ivoire";
+const TITLE = "Interconnexion de Sites Abidjan - VPN & Liaison Radio";
 const DESCRIPTION =
-  "Interconnexion de sites et d'agences en Côte d'Ivoire : VPN site à site, liaison point à point, liaison radio longue distance, réseau multi-sites et Starlink entreprise.";
+  "Interconnexion de sites en Côte d'Ivoire : VPN site à site, liaison point à point, radio longue distance, Starlink entreprise. Installation réseau multi-sites à Abidjan.";
 
 const SERVICE_ICONS: Record<string, typeof Network> = {
   "vpn-site-a-site": LockKeyhole,

@@ -11,9 +11,9 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Voomnet Technology réalise l'installation de systèmes d'alarme anti-intrusion filaires, sans fil ou hybrides pour les bureaux, commerces, entrepôts et résidences à Abidjan et partout en Côte d'Ivoire.",
     intro:
       "Une alarme efficace dépend avant tout de son installation : emplacement des détecteurs, choix des technologies selon chaque pièce, réglage de la sensibilité et paramétrage des alertes. Nous étudions vos accès et vos zones à protéger, puis installons la centrale, les détecteurs, les sirènes et le transmetteur qui vous prévient sur votre smartphone. Résultat : une protection réelle sans les fausses alertes qui finissent par faire ignorer l'alarme.",
-    metaTitle: "Installation Alarme Anti-Intrusion à Abidjan | Côte d'Ivoire",
+    metaTitle: "Installation Alarme Anti-Intrusion Abidjan - Devis Gratuit",
     metaDescription:
-      "Installation d'alarme anti-intrusion à Abidjan : centrale, détecteurs, sirènes et alertes sur smartphone. Systèmes filaires ou sans fil. Devis sous 48h.",
+      "Installation alarme anti-intrusion à Abidjan : centrale, détecteurs de mouvement, sirènes et alertes smartphone. Système filaire ou sans fil. Devis gratuit.",
     keywords:
       "installation alarme, installation alarme Abidjan, pose alarme anti-intrusion, alarme sans fil, alarme filaire, installateur alarme Côte d'Ivoire",
     actions: [
@@ -28,6 +28,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Une protection adaptée à la configuration de vos locaux",
       "Des alertes immédiates sur votre téléphone",
       "Très peu de fausses alarmes grâce à un réglage soigné",
+      "Un fonctionnement maintenu même en cas de coupure de courant ou d'Internet",
     ],
     faq: [
       {
@@ -45,6 +46,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         answer:
           "Oui, depuis l'application mobile : vous mettez en service ou à l'arrêt, recevez les alertes et consultez l'historique des événements.",
       },
+      {
+        question: "Comment éviter les fausses alarmes ?",
+        answer:
+          "Le choix du bon type de détecteur pour chaque zone, un positionnement étudié et un réglage de sensibilité adapté éliminent la quasi-totalité des fausses alertes. Nous testons chaque détecteur en conditions réelles avant la mise en service.",
+      },
+      {
+        question: "Proposez-vous un contrat de maintenance pour l'alarme ?",
+        answer:
+          "Oui. Un contrôle annuel permet de vérifier les détecteurs, les batteries, la transmission des alertes et le bon fonctionnement de la centrale. Cela garantit une protection fiable dans la durée.",
+      },
     ],
   },
   {
@@ -57,9 +68,9 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Nous installons des alarmes pour maisons, villas et appartements à Abidjan : détection des intrusions, sirène dissuasive, alertes sur smartphone et protection périmétrique du jardin et de la clôture.",
     intro:
       "Une alarme maison doit protéger sans gêner la vie quotidienne. Nous concevons un système qui protège les ouvertures et les pièces de vie, avec une mise en service partielle la nuit pour protéger le rez-de-chaussée pendant que vous dormez, des détecteurs adaptés aux animaux domestiques et une application mobile simple. Le système peut être complété par des caméras pour vérifier à distance ce qui a déclenché l'alerte.",
-    metaTitle: "Alarme Maison & Villa à Abidjan | Côte d'Ivoire",
+    metaTitle: "Alarme Maison & Villa Abidjan - Protection Résidentielle",
     metaDescription:
-      "Alarme maison à Abidjan : protection des villas et appartements, mode nuit, détecteurs compatibles animaux, alertes smartphone et caméras de levée de doute.",
+      "Alarme maison et villa à Abidjan : détecteurs compatibles animaux, mode nuit, alertes smartphone et levée de doute vidéo. Installation en Côte d'Ivoire.",
     keywords:
       "alarme maison, alarme maison Abidjan, alarme villa, alarme appartement, alarme sans fil maison, sécurité domicile Côte d'Ivoire",
     actions: [
@@ -74,6 +85,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Une maison protégée jour et nuit",
       "Une tranquillité d'esprit pendant vos déplacements",
       "Un système simple à utiliser pour toute la famille",
+      "Une levée de doute vidéo depuis votre téléphone avant d'appeler la sécurité",
     ],
     faq: [
       {
@@ -91,6 +103,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         answer:
           "Oui. Les caméras permettent de vérifier à distance ce qui a déclenché l'alarme avant de réagir.",
       },
+      {
+        question: "L'alarme peut-elle protéger aussi le jardin et la cour ?",
+        answer:
+          "Oui. Nous installons des barrières infrarouges le long de la clôture et des détecteurs extérieurs dans le jardin pour détecter une présence avant même l'approche de la maison.",
+      },
+      {
+        question: "Comment fonctionne l'alerte sur smartphone ?",
+        answer:
+          "Dès qu'un détecteur se déclenche, la centrale envoie une notification instantanée sur votre téléphone via l'application. Vous pouvez voir quelle zone est concernée et, si des caméras sont installées, visionner en direct.",
+      },
     ],
   },
   {
@@ -103,9 +125,9 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Bureaux, commerces, entrepôts, banques, pharmacies, usines : nous installons des alarmes professionnelles multi-zones, avec gestion des utilisateurs, horaires d'ouverture et transmission des alertes à vos responsables.",
     intro:
       "Une alarme professionnelle doit gérer plusieurs zones, plusieurs utilisateurs et des horaires d'activité. Le personnel d'entretien n'accède qu'à certaines zones, le responsable reçoit une alerte si l'alarme n'est pas activée à la fermeture, et chaque mise en service est tracée. Nous concevons l'alarme en fonction des risques de votre secteur et pouvons l'intégrer à votre contrôle d'accès et à votre vidéosurveillance.",
-    metaTitle: "Alarme Entreprise & Alarme Professionnelle à Abidjan",
+    metaTitle: "Alarme Entreprise Abidjan - Système Professionnel Multi-Zones",
     metaDescription:
-      "Alarme entreprise et alarme professionnelle à Abidjan : multi-zones, codes par utilisateur, alertes aux responsables, intégration vidéo et contrôle d'accès.",
+      "Alarme professionnelle à Abidjan : système multi-zones, codes utilisateur, alertes responsables, intégration vidéosurveillance. Devis gratuit en Côte d'Ivoire.",
     keywords:
       "alarme entreprise, alarme professionnelle, alarme magasin, alarme bureau, alarme entrepôt, alarme commerce Abidjan",
     actions: [
@@ -120,6 +142,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Une protection de vos biens en dehors des heures d'ouverture",
       "Une traçabilité des mises en service et à l'arrêt",
       "Une réponse adaptée à chaque niveau de risque",
+      "Une intégration possible avec la vidéosurveillance et le contrôle d'accès",
     ],
     faq: [
       {
@@ -137,6 +160,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         answer:
           "Oui. Chaque agence dispose de sa centrale, et les alertes de tous les sites peuvent remonter vers les mêmes responsables.",
       },
+      {
+        question: "Que se passe-t-il si un employé oublie d'activer l'alarme ?",
+        answer:
+          "La centrale peut être programmée pour envoyer une alerte au responsable si l'alarme n'est pas activée à l'heure de fermeture prévue. Certains systèmes permettent aussi la mise en service automatique à horaire fixe.",
+      },
+      {
+        question: "L'alarme fonctionne-t-elle si la ligne Internet est coupée ?",
+        answer:
+          "Oui. La centrale dispose d'un transmetteur GSM de secours qui envoie les alertes par le réseau mobile même en cas de coupure de la connexion Internet.",
+      },
     ],
   },
   {
@@ -149,9 +182,9 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Détecteurs de mouvement infrarouges, double technologie, détecteurs d'ouverture, de bris de vitre et de choc : nous choisissons et positionnons chaque détecteur pour une détection d'intrusion fiable.",
     intro:
       "La détection d'intrusion repose sur plusieurs familles de détecteurs. Les contacts d'ouverture protègent portes et fenêtres avant même l'entrée de l'intrus ; les détecteurs de mouvement surveillent l'intérieur des pièces ; les détecteurs de bris de vitre et de choc protègent les vitrines et les murs exposés. Chaque technologie a ses forces et ses limites : nous combinons les détecteurs et les plaçons de façon à couvrir les zones de passage obligatoires tout en évitant les sources de fausses alarmes.",
-    metaTitle: "Détection Intrusion & Détecteur de Mouvement à Abidjan",
+    metaTitle: "Détecteur de Mouvement Abidjan - Détection Intrusion",
     metaDescription:
-      "Détection d'intrusion à Abidjan : détecteurs de mouvement infrarouges et double technologie, contacts d'ouverture, bris de vitre et choc. Pose et réglage.",
+      "Détecteur de mouvement infrarouge à Abidjan : double technologie, contact d'ouverture, bris de vitre. Installation et réglage en Côte d'Ivoire. Devis gratuit.",
     keywords:
       "détection intrusion, détecteur de mouvement, détecteur infrarouge, détecteur double technologie, détecteur d'ouverture, détecteur bris de vitre",
     actions: [
@@ -166,6 +199,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Une intrusion détectée dès les premières secondes",
       "Une couverture sans angle mort",
       "Moins de fausses alertes grâce à des détecteurs adaptés",
+      "Des détecteurs sans fil disponibles pour les locaux difficiles à câbler",
     ],
     faq: [
       {
@@ -183,6 +217,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         answer:
           "Les détecteurs sans fil professionnels sont supervisés : la centrale signale toute perte de liaison ou pile faible. Ils conviennent très bien lorsque le câblage est difficile.",
       },
+      {
+        question: "Comment protéger un rideau métallique ou un store ?",
+        answer:
+          "Un détecteur de choc ou de vibration fixé sur le rideau métallique détecte toute tentative de forcement. Un contact d'ouverture complémentaire signale le soulèvement du rideau.",
+      },
+      {
+        question: "Les détecteurs fonctionnent-ils dans un entrepôt climatisé ?",
+        answer:
+          "Oui, à condition de choisir des détecteurs adaptés. Les modèles double technologie résistent mieux aux variations de température et aux courants d'air que les infrarouges passifs seuls.",
+      },
     ],
   },
   {
@@ -195,9 +239,9 @@ export const ALARME_SERVICES: NetworkService[] = [
       "L'alarme périmétrique protège les clôtures, murs d'enceinte, cours et parkings : barrières infrarouges, détecteurs extérieurs et détection sur clôture, couplés à la vidéosurveillance pour une levée de doute immédiate.",
     intro:
       "Pour les sites étendus (usines, entrepôts, villas, sites industriels ou agricoles), attendre que l'intrus soit à l'intérieur, c'est réagir trop tard. L'alarme périmétrique détecte le franchissement de la clôture ou la présence dans une zone extérieure interdite. Les détecteurs extérieurs doivent être choisis et réglés avec soin pour tenir compte de la végétation, des animaux et des conditions climatiques. Associée à des caméras, elle permet de vérifier immédiatement l'alerte.",
-    metaTitle: "Alarme Périmétrique & Protection Extérieure | Abidjan",
+    metaTitle: "Alarme Périmétrique Abidjan - Barrière Infrarouge & Clôture",
     metaDescription:
-      "Alarme périmétrique en Côte d'Ivoire : barrières infrarouges, détecteurs extérieurs, détection sur clôture et levée de doute vidéo pour sites et villas.",
+      "Alarme périmétrique à Abidjan : barrières infrarouges, détecteurs extérieurs, détection sur clôture et levée de doute vidéo. Installation en Côte d'Ivoire.",
     keywords:
       "alarme périmétrique, détection périmétrique, barrière infrarouge, détection clôture, protection périmétrique site industriel, alarme extérieure",
     actions: [
@@ -212,6 +256,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Une alerte avant que l'intrus n'atteigne les bâtiments",
       "Un temps de réaction plus long pour le gardiennage",
       "Une protection adaptée aux grands sites",
+      "Un couplage avec l'éclairage automatique pour renforcer l'effet dissuasif",
     ],
     faq: [
       {
@@ -228,6 +273,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         question: "Peut-on combiner l'alarme périmétrique avec des caméras ?",
         answer:
           "Oui, c'est recommandé : en cas de détection, la caméra correspondante affiche la zone concernée pour vérifier l'alerte.",
+      },
+      {
+        question: "L'alarme périmétrique fonctionne-t-elle la nuit et sous la pluie ?",
+        answer:
+          "Oui. Les barrières infrarouges et les détecteurs extérieurs professionnels sont conçus pour fonctionner 24h/24 par tous les temps. Le réglage de la sensibilité tient compte des conditions climatiques locales.",
+      },
+      {
+        question: "Peut-on protéger un parking ou un chantier temporaire ?",
+        answer:
+          "Oui. Pour les sites temporaires, nous proposons des détecteurs sans fil alimentés par batterie ou par panneau solaire, faciles à déplacer en fin de chantier.",
       },
     ],
   },

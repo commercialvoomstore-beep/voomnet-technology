@@ -6,9 +6,9 @@ import { ALARME_FAQ, ALARME_SERVICES } from "@/data/alarme-anti-intrusion";
 
 const BASE_URL = "https://voomnettechnology.ci";
 const PATH = "/alarme-anti-intrusion";
-const TITLE = "Alarme Anti-Intrusion & Sécurité Électronique | Abidjan";
+const TITLE = "Alarme Anti-Intrusion Abidjan - Installation & Sécurité";
 const DESCRIPTION =
-  "Alarme anti-intrusion à Abidjan et en Côte d'Ivoire : installation d'alarme maison et entreprise, détecteurs de mouvement, alarme périmétrique et sécurité électronique.";
+  "Installation alarme anti-intrusion à Abidjan : alarme maison, entreprise, détecteur de mouvement, alarme périmétrique et sécurité électronique en Côte d'Ivoire. Devis gratuit.";
 
 export const Route = createFileRoute("/alarme-anti-intrusion/")({
   head: () => ({

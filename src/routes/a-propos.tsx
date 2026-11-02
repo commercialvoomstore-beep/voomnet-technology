@@ -4,22 +4,22 @@ import { InternalLinks } from "@/components/InternalLinks";
 export const Route = createFileRoute("/a-propos")({
   head: () => ({
     meta: [
-      { title: "À propos | ESN à Abidjan, Côte d'Ivoire" },
+      { title: "ESN Abidjan Cocody - Prestataire Informatique Côte d'Ivoire" },
       {
         name: "description",
         content:
-          "ESN basée à Cocody Angré (Abidjan), nous accompagnons les entreprises ivoiriennes dans leur transformation digitale : infogérance, web, e-commerce et formation.",
+          "ESN à Cocody Angré, Abidjan : infogérance, installation réseau, cybersécurité et développement web pour entreprises en Côte d'Ivoire. Intervention rapide 24/7.",
       },
       {
         name: "keywords",
         content:
           "ESN Abidjan, entreprise informatique Cocody Angré, prestataire IT Côte d'Ivoire, transformation digitale Abidjan",
       },
-      { property: "og:title", content: "À propos | ESN à Abidjan, Côte d'Ivoire" },
+      { property: "og:title", content: "ESN Abidjan Cocody - Prestataire Informatique Côte d'Ivoire" },
       {
         property: "og:description",
         content:
-          "ESN basée à Cocody Angré (Abidjan), nous accompagnons les entreprises ivoiriennes dans leur transformation digitale : infogérance, web, e-commerce et formation.",
+          "ESN à Cocody Angré, Abidjan : infogérance, installation réseau, cybersécurité et développement web pour entreprises en Côte d'Ivoire. Intervention rapide 24/7.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://voomnettechnology.ci/a-propos" },

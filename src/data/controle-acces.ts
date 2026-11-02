@@ -11,9 +11,9 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Nous installons des lecteurs biométriques à empreinte digitale ou à reconnaissance faciale pour sécuriser les accès sensibles de votre entreprise : salles serveurs, caisses, entrepôts, laboratoires, directions.",
     intro:
       "Un badge peut se prêter, se perdre ou se copier ; une empreinte ou un visage, non. Le contrôle d'accès biométrique garantit que la personne qui entre est bien celle qui est autorisée. Nous choisissons le type de lecteur adapté à chaque porte (empreinte, visage, ou combinaison badge et biométrie), l'installons avec la serrure ou la gâche électrique correspondante et l'intégrons au logiciel de gestion des accès.",
-    metaTitle: "Contrôle d'Accès Biométrique & Lecteur Biométrique à Abidjan",
+    metaTitle: "Contrôle d'Accès Biométrique Abidjan - Empreinte & Visage",
     metaDescription:
-      "Contrôle d'accès biométrique à Abidjan : lecteurs d'empreinte digitale et reconnaissance faciale, intégration aux portes et au logiciel d'accès. Devis sous 48h.",
+      "Contrôle d'accès biométrique à Abidjan : lecteur empreinte digitale, reconnaissance faciale, gestion des accès. Installation en Côte d'Ivoire. Devis gratuit 48h.",
     keywords:
       "contrôle d'accès biométrique, lecteur biométrique, lecteur d'empreinte digitale, reconnaissance faciale entreprise, biométrie Abidjan",
     actions: [
@@ -28,6 +28,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Aucun badge à gérer, perdre ou remplacer",
       "Une identification fiable de chaque personne",
       "Une traçabilité complète des accès aux zones sensibles",
+      "Un système combinable avec le pointage des heures de présence",
     ],
     faq: [
       {
@@ -45,6 +46,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         answer:
           "Les données biométriques sont des données personnelles sensibles. Nous privilégions des équipements qui stockent des modèles chiffrés plutôt que des images, et limitons les accès à l'administration du système.",
       },
+      {
+        question: "Combien de personnes un lecteur biométrique peut-il enregistrer ?",
+        answer:
+          "Les lecteurs professionnels stockent entre 1 000 et 10 000 empreintes ou visages selon le modèle. Nous dimensionnons la capacité en fonction de vos effectifs actuels et de votre croissance prévue.",
+      },
+      {
+        question: "La reconnaissance faciale fonctionne-t-elle avec un masque ou des lunettes ?",
+        answer:
+          "Les lecteurs récents intègrent des algorithmes capables de reconnaître un visage avec des lunettes ou un masque chirurgical. Nous testons la fiabilité lors de l'installation et ajustons les seuils si nécessaire.",
+      },
     ],
   },
   {
@@ -57,9 +68,9 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Nous concevons des systèmes de contrôle d'accès pour les entreprises de toutes tailles : bureaux, sièges, agences, usines, hôtels et établissements de santé, du simple lecteur de badge au système multi-sites centralisé.",
     intro:
       "Les clés mécaniques ne permettent ni de savoir qui est entré, ni de retirer un droit sans changer la serrure. Un système de contrôle d'accès d'entreprise attribue à chaque collaborateur, prestataire ou visiteur des droits précis par porte et par plage horaire, révocables instantanément. Nous partons de vos flux et de vos zones sensibles pour définir les portes à équiper, le type d'identifiant et l'architecture du système.",
-    metaTitle: "Contrôle d'Accès Entreprise en Côte d'Ivoire | Abidjan",
+    metaTitle: "Contrôle d'Accès Entreprise Abidjan - Badge & Biométrie",
     metaDescription:
-      "Contrôle d'accès pour entreprises en Côte d'Ivoire : badges, biométrie, gestion des visiteurs, droits par zone et horaire, supervision multi-sites.",
+      "Système contrôle d'accès entreprise à Abidjan : badges, biométrie, gestion visiteurs, droits par zone et horaire. Installation en Côte d'Ivoire, devis gratuit.",
     keywords:
       "contrôle d'accès entreprise, contrôle d'accès bureau, gestion des accès entreprise, contrôle d'accès Côte d'Ivoire, gestion visiteurs",
     actions: [
@@ -74,6 +85,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Des droits retirés en un clic en cas de départ ou de perte de badge",
       "Une traçabilité de tous les passages",
       "Une sécurité adaptée à chaque zone de votre site",
+      "Une gestion centralisée de tous vos sites depuis un seul logiciel",
     ],
     faq: [
       {
@@ -91,6 +103,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         answer:
           "Oui. Les contrôleurs de porte conservent les droits en mémoire et continuent de fonctionner de façon autonome, puis se synchronisent au retour du réseau.",
       },
+      {
+        question: "Quel est le délai d'installation d'un contrôle d'accès ?",
+        answer:
+          "Pour un site de 5 à 10 portes, comptez généralement une à deux semaines entre la visite technique, la livraison du matériel et la mise en service. Le planning précis dépend du câblage existant et du type de verrouillage choisi.",
+      },
+      {
+        question: "Peut-on intégrer le contrôle d'accès à notre vidéosurveillance existante ?",
+        answer:
+          "Oui. Nous connectons le système de contrôle d'accès à votre enregistreur vidéo pour associer automatiquement chaque passage à l'image de la caméra correspondante, facilitant les vérifications en cas d'incident.",
+      },
     ],
   },
   {
@@ -103,9 +125,9 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Nous installons des badgeuses et pointeuses à badge, empreinte ou reconnaissance faciale pour enregistrer les heures d'arrivée et de départ de vos collaborateurs, avec export vers vos outils de paie.",
     intro:
       "Les feuilles de présence papier sont longues à traiter et faciles à contester. Une badgeuse enregistre automatiquement les entrées et sorties de chaque collaborateur. Avec un modèle biométrique, le pointage pour un collègue absent devient impossible. Les données sont centralisées et exportables pour le calcul des heures, des retards et des absences.",
-    metaTitle: "Badgeuse & Pointeuse Biométrique à Abidjan | Côte d'Ivoire",
+    metaTitle: "Pointeuse Biométrique Abidjan - Badgeuse & Gestion Présence",
     metaDescription:
-      "Badgeuse et pointeuse à badge, empreinte ou visage à Abidjan : suivi des présences, horaires, retards et export pour la paie. Installation et paramétrage.",
+      "Pointeuse biométrique et badgeuse à Abidjan : empreinte, visage ou badge. Suivi présences, retards, export paie. Installation en Côte d'Ivoire, devis gratuit.",
     keywords:
       "badgeuse, pointeuse, pointeuse biométrique, badgeuse Abidjan, gestion des temps de présence, pointage employés Côte d'Ivoire",
     actions: [
@@ -120,6 +142,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Un suivi des présences objectif et incontestable",
       "Un gain de temps pour les RH et la paie",
       "La fin du pointage pour un collègue",
+      "Des rapports automatiques de présence et de retards",
     ],
     faq: [
       {
@@ -137,6 +160,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         answer:
           "Les pointages sont exportables dans des formats standard. Nous vérifions avec vous le format attendu par votre logiciel de paie.",
       },
+      {
+        question: "Comment gérer les employés qui travaillent en équipes ou en horaires décalés ?",
+        answer:
+          "Le logiciel permet de définir des plannings par équipe avec des règles de calcul spécifiques : heures supplémentaires, travail de nuit, week-end. Chaque profil de pointage est paramétré selon votre convention.",
+      },
+      {
+        question: "La badgeuse fonctionne-t-elle sans connexion Internet ?",
+        answer:
+          "Oui. La badgeuse stocke les pointages en mémoire locale et les synchronise automatiquement dès que la connexion est rétablie. Aucun pointage n'est perdu en cas de coupure réseau.",
+      },
     ],
   },
   {
@@ -149,9 +182,9 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Gâches électriques, ventouses électromagnétiques, serrures motorisées : nous choisissons et posons le verrouillage adapté à chaque porte, raccordé à votre contrôle d'accès, interphone ou bouton de sortie.",
     intro:
       "Le lecteur de badge ou d'empreinte ne fait que donner l'ordre d'ouverture : c'est la serrure électrique qui tient la porte fermée. Son choix dépend du type de porte (bois, métal, vitrée), du niveau de sécurité, du sens d'ouverture et des règles d'évacuation. Nous installons le verrouillage, le bouton de sortie, le boîtier bris de glace si nécessaire et l'alimentation secourue.",
-    metaTitle: "Serrure Électrique, Gâche & Ventouse à Abidjan | Côte d'Ivoire",
+    metaTitle: "Serrure Électrique Abidjan - Gâche & Ventouse Magnétique",
     metaDescription:
-      "Installation de serrure électrique, gâche électrique et ventouse électromagnétique à Abidjan : raccordement au contrôle d'accès et à l'interphone.",
+      "Serrure électrique, gâche et ventouse électromagnétique à Abidjan. Raccordement contrôle d'accès, interphone et visiophone. Installation en Côte d'Ivoire.",
     keywords:
       "serrure électrique, gâche électrique, ventouse électromagnétique, serrure électrique porte, installation serrure électrique Abidjan",
     actions: [
@@ -166,6 +199,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Des portes qui se verrouillent automatiquement",
       "Une ouverture à distance depuis l'accueil",
       "Une évacuation possible en toute situation",
+      "Un raccordement compatible avec les interphones et visiophones existants",
     ],
     faq: [
       {
@@ -183,6 +217,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         answer:
           "Oui, avec un bouton d'ouverture à l'accueil ou un interphone vidéo raccordé à la serrure électrique.",
       },
+      {
+        question: "Quelle est la durée de vie d'une serrure électrique ?",
+        answer:
+          "Une serrure électrique de qualité professionnelle dure généralement 5 à 10 ans selon la fréquence de passage. Nous recommandons un contrôle annuel pour vérifier l'usure mécanique et le bon fonctionnement du verrouillage.",
+      },
+      {
+        question: "Peut-on installer une serrure électrique sur une porte existante ?",
+        answer:
+          "Oui, dans la majorité des cas. Les ventouses se posent en applique sans modifier la porte, et les gâches s'intègrent dans le cadre. Nous vérifions la compatibilité lors de la visite technique.",
+      },
     ],
   },
   {
@@ -195,9 +239,9 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Le contrôle d'accès IP relie vos lecteurs et contrôleurs au réseau informatique : administration centralisée, ajout de portes et de sites sans recâblage, alertes en temps réel et intégration avec la vidéosurveillance.",
     intro:
       "Les systèmes de contrôle d'accès autonomes se gèrent porte par porte. Un contrôle d'accès IP s'appuie sur votre réseau : tous les contrôleurs remontent vers un logiciel unique, accessible depuis le siège ou à distance. Vous créez ou supprimez un badge pour tous vos sites en une seule opération et recevez une alerte en cas de porte forcée ou laissée ouverte. Nous intégrons le système à votre réseau de manière sécurisée, dans un VLAN dédié.",
-    metaTitle: "Contrôle d'Accès IP Centralisé Multi-Sites | Abidjan",
+    metaTitle: "Contrôle d'Accès IP Multi-Sites Abidjan - Centralisé",
     metaDescription:
-      "Contrôle d'accès IP à Abidjan : contrôleurs en réseau, administration centralisée multi-sites, alertes et intégration vidéosurveillance. Réseau sécurisé.",
+      "Contrôle d'accès IP à Abidjan : administration centralisée multi-sites, alertes temps réel et intégration vidéosurveillance. Installation en Côte d'Ivoire.",
     keywords:
       "contrôle d'accès IP, contrôle d'accès en réseau, contrôle d'accès multi-sites, contrôleur de porte IP, contrôle d'accès PoE",
     actions: [
@@ -212,6 +256,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Une administration unique pour toutes vos portes et tous vos sites",
       "Une réaction rapide en cas d'événement anormal",
       "Un système évolutif au rythme de votre croissance",
+      "Une intégration native avec la vidéosurveillance IP",
     ],
     faq: [
       {
@@ -228,6 +273,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Le contrôle d'accès IP est-il exposé aux cyberattaques ?",
         answer:
           "Comme tout équipement connecté, il doit être sécurisé. Nous l'isolons dans un réseau dédié, changeons les mots de passe par défaut et maintenons les équipements à jour.",
+      },
+      {
+        question: "Le système IP est-il plus cher qu'un système autonome ?",
+        answer:
+          "Le coût par porte peut être légèrement supérieur, mais l'administration centralisée réduit fortement le temps de gestion au quotidien. Pour un site multi-portes ou multi-agences, le rapport qualité/prix est nettement en faveur de l'IP.",
+      },
+      {
+        question: "Peut-on recevoir des alertes en temps réel sur son téléphone ?",
+        answer:
+          "Oui. Le logiciel de gestion envoie des notifications en cas de porte forcée, de badge refusé ou de porte laissée ouverte trop longtemps. Vous pouvez aussi consulter l'historique des accès à distance.",
       },
     ],
   },

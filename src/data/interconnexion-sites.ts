@@ -11,9 +11,9 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Nous mettons en place des VPN site à site IPsec ou WireGuard entre votre siège, vos agences et vos entrepôts : un réseau privé chiffré qui s'appuie sur vos accès Internet existants.",
     intro:
       "Le VPN site à site est la manière la plus rapide et la plus économique de relier deux sites ou plus. Chaque site dispose d'un pare-feu ou d'un routeur qui établit un tunnel chiffré avec les autres : vos collaborateurs accèdent aux serveurs, aux imprimantes et aux applications du siège comme s'ils étaient dans les mêmes locaux. Il fonctionne sur la fibre, l'ADSL, la 4G/5G ou le satellite, et se combine avec une seconde connexion pour garantir la continuité.",
-    metaTitle: "VPN Site à Site Entreprise à Abidjan | Côte d'Ivoire",
+    metaTitle: "VPN Site à Site Abidjan - Relier Vos Agences en Côte d'Ivoire",
     metaDescription:
-      "VPN site à site IPsec pour relier siège, agences et entrepôts à Abidjan et en Côte d'Ivoire : tunnels chiffrés, double accès Internet, supervision.",
+      "VPN site à site IPsec à Abidjan : reliez siège, agences et entrepôts en Côte d'Ivoire. Tunnels chiffrés, double accès Internet, supervision. Installation rapide.",
     keywords:
       "VPN site à site, VPN site to site, VPN IPsec entreprise, VPN inter-sites Abidjan, VPN agences Côte d'Ivoire",
     actions: [
@@ -46,6 +46,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Avec un second accès (autre opérateur, 4G/5G ou Starlink), le tunnel bascule automatiquement et l'agence reste connectée au siège.",
       },
+      {
+        question: "Un VPN site à site ralentit-il la connexion Internet ?",
+        answer:
+          "Le chiffrement ajoute une très faible surcharge. Sur une connexion fibre ou 4G correcte, l'impact sur les débits est négligeable pour les usages courants comme la messagerie, les applications métiers et la téléphonie IP.",
+      },
+      {
+        question: "Peut-on ajouter un nouveau site au VPN sans interrompre les autres ?",
+        answer:
+          "Oui. L'ajout d'un nouveau tunnel VPN n'affecte pas les tunnels déjà en service. Nous configurons le nouveau site et il rejoint le réseau sans coupure pour les autres agences.",
+      },
     ],
   },
   {
@@ -58,9 +68,9 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "La liaison point à point (Point to Point) relie directement deux sites sans passer par Internet : par faisceau radio, par fibre optique ou par ligne louée opérateur. Nous choisissons et déployons la solution adaptée à la distance et au débit visé.",
     intro:
       "Quand deux sites échangent beaucoup de données ou ont besoin d'une latence très faible (vidéosurveillance centralisée, serveurs partagés, téléphonie), une liaison point à point dédiée est souvent plus performante qu'un VPN sur Internet. Le débit est garanti, aucun abonnement Internet n'est sollicité et le trafic reste privé. Selon la distance et l'environnement, nous recommandons un pont radio, une fibre optique privée ou une liaison louée auprès d'un opérateur.",
-    metaTitle: "Liaison Point à Point (PtP) entre Sites à Abidjan | Côte d'Ivoire",
+    metaTitle: "Liaison Point à Point Abidjan - Pont Radio & Fibre Privée",
     metaDescription:
-      "Liaison point à point entre deux sites à Abidjan : pont radio, fibre privée ou ligne louée. Débit dédié, faible latence, sans dépendre d'Internet.",
+      "Liaison point à point entre deux sites en Côte d'Ivoire : pont radio, fibre optique privée ou ligne louée. Débit dédié et faible latence. Étude gratuite à Abidjan.",
     keywords:
       "liaison point à point, liaison Point to Point, liaison PtP, pont radio entreprise, liaison dédiée entre deux sites Abidjan",
     actions: [
@@ -75,6 +85,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Un débit dédié, non partagé avec Internet",
       "Une latence faible pour la voix, la vidéo et les applications",
       "Aucun abonnement mensuel dans le cas d'un pont radio privé",
+      "Une liaison privée dont le trafic ne transite pas par Internet",
     ],
     faq: [
       {
@@ -92,6 +103,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Oui, avec une architecture point à multipoint : une station centrale dessert plusieurs sites distants. Nous l'étudions selon la position et le débit de chaque site.",
       },
+      {
+        question: "La liaison point à point nécessite-t-elle des travaux de génie civil ?",
+        answer:
+          "Pas toujours. Un pont radio ne nécessite que l'installation d'antennes sur des supports existants ou des mâts. Seule la fibre privée peut impliquer des travaux de tranchée si aucun fourreau n'est disponible.",
+      },
+      {
+        question: "Quel débit peut atteindre une liaison point à point ?",
+        answer:
+          "Avec un pont radio en 60 GHz, les débits atteignent plusieurs gigabits par seconde sur quelques centaines de mètres. En 5 GHz, comptez plusieurs centaines de mégabits sur des distances de quelques kilomètres. La fibre privée offre les débits les plus élevés.",
+      },
     ],
   },
   {
@@ -104,9 +125,9 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Nous installons des liaisons radio et des liaisons sans fil longue distance entre bâtiments, sites industriels, plantations, chantiers et agences : étude de visibilité, antennes directionnelles, alignement et sécurisation.",
     intro:
       "La liaison radio permet de relier deux sites distants de quelques centaines de mètres à plusieurs dizaines de kilomètres, là où tirer une fibre serait trop long ou trop coûteux. Elle repose sur des antennes directionnelles qui doivent se voir : nous vérifions la ligne de vue et le dégagement de la zone de Fresnel, choisissons la bande de fréquences (5 GHz, 60 GHz ou bandes sous licence) puis réalisons la pose, l'alignement et la sécurisation de la liaison.",
-    metaTitle: "Liaison Radio & Sans Fil Longue Distance à Abidjan",
+    metaTitle: "Pont Radio & Liaison Sans Fil Longue Distance Abidjan",
     metaDescription:
-      "Liaison radio et liaison sans fil longue distance en Côte d'Ivoire : pont radio entre bâtiments, sites industriels et agences. Étude, pose et alignement.",
+      "Installation pont radio et liaison sans fil longue distance en Côte d'Ivoire. Reliez bâtiments, sites industriels et agences sans câble. Étude de visibilité gratuite.",
     keywords:
       "liaison radio, liaison sans fil longue distance, pont radio Abidjan, faisceau hertzien entreprise, liaison wifi longue distance Côte d'Ivoire, point à multipoint",
     actions: [
@@ -139,6 +160,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Oui. Les antennes directionnelles limitent la diffusion du signal et la liaison est chiffrée. Seuls les équipements appairés peuvent communiquer entre eux.",
       },
+      {
+        question: "Quel entretien nécessite une liaison radio ?",
+        answer:
+          "L'entretien est minimal : vérification périodique de l'alignement des antennes, contrôle des supports et des protections foudre. Nous intégrons ces vérifications dans nos contrats de maintenance.",
+      },
+      {
+        question: "La végétation peut-elle gêner une liaison radio ?",
+        answer:
+          "Oui, les arbres en croissance peuvent obstruer la zone de Fresnel et dégrader le signal. Nous anticipons ce risque lors de l'étude de visibilité et prévoyons une hauteur de mât suffisante pour garantir la liaison dans le temps.",
+      },
     ],
   },
   {
@@ -151,9 +182,9 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Banques, microfinances, assurances, distribution, santé : nous interconnectons vos agences avec votre siège pour partager les applications métiers, la téléphonie et la vidéosurveillance, partout en Côte d'Ivoire.",
     intro:
       "Une agence déconnectée du siège, c'est une caisse qui ne peut plus encaisser, un logiciel métier inaccessible ou des clients qui attendent. Nous concevons un réseau qui relie chaque agence à votre siège d'Abidjan avec le bon niveau de débit, de sécurité et de redondance, et un modèle standardisé qui permet d'ouvrir une nouvelle agence rapidement.",
-    metaTitle: "Interconnexion d'Agences en Côte d'Ivoire | Abidjan",
+    metaTitle: "Interconnexion Agences Côte d'Ivoire - Banques & Entreprises",
     metaDescription:
-      "Interconnexion d'agences au siège : VPN, liaisons dédiées, double accès Internet et Starlink de secours. Pour banques, microfinances et réseaux de distribution.",
+      "Interconnexion d'agences en Côte d'Ivoire : VPN, liaisons dédiées, double accès Internet, Starlink de secours. Banques, microfinances et distribution. Devis gratuit.",
     keywords:
       "interconnexion agences, interconnexion agences bancaires, réseau agences Côte d'Ivoire, connexion agences siège, réseau microfinance",
     actions: [
@@ -168,6 +199,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Des agences qui restent opérationnelles même en cas de panne d'un opérateur",
       "Une ouverture de nouvelle agence rapide et maîtrisée",
       "Une visibilité en temps réel sur l'état de tout le réseau",
+      "Un modèle standardisé qui réduit les coûts et les délais d'ouverture",
     ],
     faq: [
       {
@@ -185,6 +217,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Oui, nous intervenons partout en Côte d'Ivoire pour l'installation, et la majorité des interventions de maintenance se fait ensuite à distance.",
       },
+      {
+        question: "Comment centraliser la vidéosurveillance de toutes les agences ?",
+        answer:
+          "Nous configurons un flux vidéo compressé de chaque agence vers le siège via le VPN. Les images sont consultables depuis un enregistreur centralisé ou une application. Le débit nécessaire est dimensionné en fonction du nombre de caméras.",
+      },
+      {
+        question: "Combien de temps faut-il pour ouvrir une nouvelle agence ?",
+        answer:
+          "Avec un modèle d'agence standardisé, l'installation réseau d'une nouvelle agence prend généralement quelques jours une fois l'accès Internet disponible. La configuration est préparée à l'avance et testée avant le déplacement.",
+      },
     ],
   },
   {
@@ -197,9 +239,9 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Nous concevons des réseaux multi-sites et inter-sites pilotés de façon centralisée : SD-WAN, VPN maillés, liaisons dédiées, adressage unifié et politique de sécurité commune à tous vos sites.",
     intro:
       "Quand une entreprise grandit, chaque nouveau site ajouté au cas par cas rend le réseau plus complexe et plus fragile. Une architecture multi-sites pensée dès le départ répartit les flux intelligemment entre les liaisons, applique les mêmes règles de sécurité partout et s'administre depuis une console unique. Nous concevons cette architecture et la déployons progressivement, sans interrompre votre activité.",
-    metaTitle: "Réseau Multi-Sites & Inter-Sites d'Entreprise | Abidjan",
+    metaTitle: "Réseau Multi-Sites Côte d'Ivoire - SD-WAN & VPN Entreprise",
     metaDescription:
-      "Conception de réseau multi-sites et inter-sites en Côte d'Ivoire : SD-WAN, VPN maillé, liaisons dédiées, sécurité et supervision centralisées.",
+      "Réseau multi-sites et inter-sites en Côte d'Ivoire : SD-WAN, VPN maillé, liaisons dédiées, supervision centralisée. Architecture réseau entreprise à Abidjan.",
     keywords:
       "réseau multi-sites, réseau inter-sites, SD-WAN Côte d'Ivoire, architecture réseau multi-sites, WAN entreprise Abidjan",
     actions: [
@@ -232,6 +274,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Nos architectures s'adaptent aussi bien à deux sites qu'à plusieurs dizaines d'agences réparties dans le pays.",
       },
+      {
+        question: "Le SD-WAN fonctionne-t-il avec différents opérateurs sur chaque site ?",
+        answer:
+          "Oui, c'est même l'un de ses avantages. Le SD-WAN pilote n'importe quel type de liaison (fibre, 4G/5G, satellite, radio) quel que soit l'opérateur, et choisit le meilleur chemin pour chaque application en temps réel.",
+      },
+      {
+        question: "Comment migrer progressivement vers une architecture multi-sites ?",
+        answer:
+          "Nous déployons site par site, en commençant par le siège, puis en intégrant chaque agence au rythme qui vous convient. Chaque étape est testée avant la suivante, sans interruption de vos services.",
+      },
     ],
   },
   {
@@ -244,9 +296,9 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Voomnet Technology installe et intègre Starlink pour les entreprises en Côte d'Ivoire : connexion des sites isolés, des chantiers et des agences en zone rurale, ou liaison de secours pour vos sites principaux.",
     intro:
       "Starlink s'appuie sur une constellation de satellites en orbite basse, qui offre une latence bien plus faible que le satellite géostationnaire classique et des débits compatibles avec la visioconférence et les applications cloud. Pour une entreprise, ce n'est pas qu'un kit à poser : nous étudions l'emplacement de l'antenne, réalisons une installation durable, l'intégrons à votre pare-feu et à votre VPN site à site, et la configurons en accès principal ou en secours automatique.",
-    metaTitle: "Starlink Entreprise Côte d'Ivoire : Installation & Intégration",
+    metaTitle: "Starlink Entreprise Côte d'Ivoire - Installation & Internet",
     metaDescription:
-      "Starlink pour entreprises en Côte d'Ivoire : installation, intégration au réseau et au VPN, connexion de sites isolés et liaison Internet de secours.",
+      "Installation Starlink entreprise en Côte d'Ivoire : Internet satellite haut débit, intégration réseau et VPN, sites isolés et liaison de secours. Pose professionnelle.",
     keywords:
       "Starlink entreprise Côte d'Ivoire, Starlink Abidjan, installation Starlink entreprise, internet satellite entreprise, connexion site isolé",
     actions: [
@@ -261,6 +313,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Une connexion haut débit là où la fibre n'arrive pas",
       "Une continuité d'activité en cas de panne de l'opérateur principal",
       "Une mise en service rapide pour les chantiers et sites temporaires",
+      "Un réseau totalement indépendant des infrastructures terrestres locales",
     ],
     faq: [
       {
@@ -277,6 +330,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "Où se procurer le matériel Starlink ?",
         answer:
           "Nous fournissons le kit via notre partenaire starlinkci.ci et prenons en charge l'installation et l'intégration à votre réseau d'entreprise.",
+      },
+      {
+        question: "Starlink fonctionne-t-il pendant les saisons de pluie ?",
+        answer:
+          "Des pluies très intenses peuvent réduire momentanément les débits, mais la connexion se rétablit dès que l'averse faiblit. La latence reste stable dans la plupart des conditions météo courantes en Côte d'Ivoire.",
+      },
+      {
+        question: "Peut-on utiliser Starlink sur un chantier temporaire ?",
+        answer:
+          "Oui, c'est l'un des cas d'usage les plus fréquents. L'antenne se déplace facilement et ne nécessite ni câble enterré ni abonnement opérateur local. Nous installons un support transportable adapté aux conditions de chantier.",
       },
     ],
   },
@@ -306,5 +369,15 @@ export const INTERCONNEXION_FAQ: FaqEntry[] = [
     question: "Comment garantir la continuité entre les sites ?",
     answer:
       "En doublant les liaisons (opérateurs différents, radio, 4G/5G ou Starlink) avec un basculement automatique, et en supervisant en permanence l'état de chaque lien.",
+  },
+  {
+    question: "Quel budget prévoir pour interconnecter deux sites à Abidjan ?",
+    answer:
+      "Le coût dépend de la distance, de la technologie retenue et du débit souhaité. Un VPN sur des accès Internet existants est la solution la plus économique. Nous établissons un devis gratuit après l'étude de vos besoins.",
+  },
+  {
+    question: "Peut-on téléphoner entre sites sans surcoût ?",
+    answer:
+      "Oui. Grâce à la téléphonie IP sur le réseau interconnecté, les appels entre sites sont gratuits et la numérotation est unifiée, comme si tous vos collaborateurs étaient dans les mêmes locaux.",
   },
 ];

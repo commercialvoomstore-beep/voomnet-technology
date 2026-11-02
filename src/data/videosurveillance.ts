@@ -11,9 +11,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Voomnet Technology réalise l'installation de caméras de surveillance et de systèmes CCTV pour les bureaux, commerces, entrepôts, hôtels, écoles et résidences à Abidjan et partout en Côte d'Ivoire.",
     intro:
       "Une installation de vidéosurveillance efficace commence par une visite du site : zones à protéger, points d'entrée, éclairage de nuit, distances et contraintes de câblage. Nous définissons l'emplacement et le type de chaque caméra, puis nous réalisons une pose propre et durable : câblage protégé, alimentation PoE, fixation adaptée à l'intérieur comme à l'extérieur, réglage des angles et de l'enregistrement. Nous intervenons aussi bien sur des installations neuves que sur la modernisation d'un système CCTV analogique existant.",
-    metaTitle: "Installation Caméra de Surveillance & CCTV à Abidjan",
+    metaTitle: "Installation Caméra de Surveillance Abidjan - Devis Gratuit",
     metaDescription:
-      "Installation de caméras de surveillance et CCTV à Abidjan : étude du site, pose, câblage PoE, enregistreur et accès mobile. Visite technique gratuite et devis sous 48h.",
+      "Installation caméra de surveillance à Abidjan et en Côte d'Ivoire : pose, câblage PoE, enregistreur NVR, accès smartphone. Visite technique gratuite, devis sous 48h.",
     keywords:
       "installation caméra de surveillance, installation CCTV, installation vidéosurveillance Abidjan, pose caméra surveillance Côte d'Ivoire, CCTV entreprise",
     actions: [
@@ -47,6 +47,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         answer:
           "Oui, en partie. Selon l'état du câblage, nous pouvons conserver certains éléments avec des équipements hybrides ou planifier une migration progressive vers l'IP.",
       },
+      {
+        question: "Les caméras fonctionnent-elles pendant les coupures de courant ?",
+        answer:
+          "Oui, si les switchs PoE et l'enregistreur sont protégés par un onduleur. Nous dimensionnons l'onduleur pour maintenir le système actif pendant les coupures courtes fréquentes à Abidjan.",
+      },
+      {
+        question: "Peut-on recevoir une alerte sur son téléphone en cas d'intrusion ?",
+        answer:
+          "Oui. Les caméras avec détection intelligente envoient des notifications sur votre smartphone dès qu'un mouvement ou une présence est détecté dans une zone définie, avec un extrait vidéo pour vérifier immédiatement.",
+      },
     ],
   },
   {
@@ -59,9 +69,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Les caméras IP transmettent une image haute définition sur votre réseau informatique. Nous sélectionnons et installons des caméras IP dôme, bullet ou motorisées adaptées à chaque zone de votre site.",
     intro:
       "Une image floue ne permet ni d'identifier une personne ni de lire une plaque. Les caméras IP offrent des résolutions bien supérieures aux anciennes caméras analogiques, une vision de nuit infrarouge, des fonctions d'analyse vidéo (détection de personnes, de véhicules, franchissement de ligne) et une alimentation par le câble réseau grâce au PoE. Nous choisissons pour chaque emplacement le modèle, l'objectif et la résolution qui permettent d'obtenir une image réellement exploitable.",
-    metaTitle: "Caméra IP Haute Définition pour Entreprise à Abidjan",
+    metaTitle: "Caméra IP Abidjan - Dôme, Bullet & PTZ Haute Définition",
     metaDescription:
-      "Caméras IP pour entreprises à Abidjan : dôme, bullet, PTZ, vision de nuit, PoE et détection intelligente. Choix, installation et configuration.",
+      "Caméra IP haute définition à Abidjan : dôme, bullet, PTZ motorisée, vision nocturne, PoE, détection intelligente. Installation et configuration en Côte d'Ivoire.",
     keywords:
       "caméra IP, caméra IP Abidjan, caméra IP PoE, caméra dôme, caméra bullet, caméra PTZ, caméra vision nocturne",
     actions: [
@@ -76,6 +86,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Des images nettes pour identifier personnes et véhicules",
       "Moins de fausses alertes grâce à la détection intelligente",
       "Une installation simplifiée avec un seul câble par caméra",
+      "Un large choix de modèles adaptés à chaque environnement (intérieur, extérieur, anti-vandalisme)",
     ],
     faq: [
       {
@@ -93,6 +104,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         answer:
           "Mal configurées, elles peuvent l'être. Nous changeons les mots de passe par défaut, mettons à jour les firmwares, isolons les caméras dans un réseau dédié et n'exposons jamais directement les caméras sur Internet.",
       },
+      {
+        question: "Quelle est la différence entre une caméra dôme et une caméra bullet ?",
+        answer:
+          "La caméra dôme est discrète et résistante au vandalisme, idéale en intérieur ou sous un auvent. La caméra bullet offre une portée supérieure en infrarouge et convient mieux à la surveillance extérieure de longue distance, comme un parking ou un périmètre.",
+      },
+      {
+        question: "Les caméras résistent-elles à la chaleur et à la poussière d'Abidjan ?",
+        answer:
+          "Oui. Nous sélectionnons des modèles avec un indice de protection IP66 ou IP67, conçus pour fonctionner sous forte chaleur, pluie et poussière. L'étanchéité des boîtiers est vérifiée à chaque visite de maintenance.",
+      },
     ],
   },
   {
@@ -105,9 +126,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Le NVR (Network Video Recorder) enregistre les images de vos caméras IP. Nous dimensionnons votre enregistreur, ses disques et sa durée de conservation, et sécurisons l'accès aux enregistrements.",
     intro:
       "L'enregistreur est la mémoire de votre système de vidéosurveillance : sans lui, impossible de retrouver un incident. Le choix du NVR dépend du nombre de caméras, de leur résolution, du mode d'enregistrement (continu ou sur détection) et de la durée de conservation souhaitée. Nous calculons la capacité de stockage nécessaire, installons le NVR en baie ou en local technique, le protégeons par un onduleur et paramétrons la recherche et l'export des séquences.",
-    metaTitle: "Enregistreur NVR pour Vidéosurveillance IP à Abidjan",
+    metaTitle: "Enregistreur NVR Abidjan - Stockage Vidéosurveillance IP",
     metaDescription:
-      "Enregistreur NVR à Abidjan : dimensionnement du stockage, durée de conservation, redondance des disques, onduleur et accès sécurisé aux enregistrements.",
+      "Enregistreur NVR à Abidjan et en Côte d'Ivoire : dimensionnement stockage, disques redondants, durée de conservation, onduleur. Accès sécurisé aux images.",
     keywords:
       "NVR, enregistreur NVR, enregistreur vidéosurveillance, NVR PoE, stockage vidéosurveillance, DVR NVR Abidjan",
     actions: [
@@ -122,6 +143,8 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Des enregistrements disponibles quand vous en avez besoin",
       "Une durée de conservation conforme à vos besoins",
       "Un accès aux images réservé aux personnes autorisées",
+      "Une alerte automatique en cas de défaillance d'un disque",
+      "Un enregistrement qui continue même en cas de coupure Internet",
     ],
     faq: [
       {
@@ -139,6 +162,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         answer:
           "Avec une configuration redondante, les enregistrements sont préservés et le disque défectueux peut être remplacé sans perte. Le NVR alerte en cas de problème de disque.",
       },
+      {
+        question: "Peut-on enregistrer uniquement sur détection de mouvement ?",
+        answer:
+          "Oui. L'enregistrement sur détection réduit considérablement l'espace disque utilisé et facilite la recherche des événements. Nous configurons des plages horaires et des zones de détection adaptées à votre activité.",
+      },
+      {
+        question: "Où installer le NVR pour le protéger ?",
+        answer:
+          "L'enregistreur doit être placé dans un local fermé à clé, ventilé et protégé par un onduleur. En entreprise, la baie informatique ou le local technique est l'emplacement idéal. Nous le mettons hors de portée pour éviter tout vol ou sabotage.",
+      },
     ],
   },
   {
@@ -151,9 +184,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Consultez vos caméras en direct et vos enregistrements depuis votre smartphone, votre ordinateur ou un poste de supervision centralisé, avec des alertes en temps réel en cas de détection.",
     intro:
       "La surveillance à distance permet aux dirigeants, responsables de sécurité et gestionnaires de sites de garder un œil sur leurs locaux où qu'ils soient. Nous configurons un accès sécurisé à vos caméras, des notifications ciblées en cas d'intrusion ou de présence en dehors des horaires, et, pour les entreprises multi-sites, un poste de supervision qui regroupe toutes les caméras de vos agences sur un même écran.",
-    metaTitle: "Surveillance à Distance : Caméras sur Smartphone | Abidjan",
+    metaTitle: "Caméra Surveillance sur Smartphone Abidjan - Accès à Distance",
     metaDescription:
-      "Surveillance à distance de vos locaux en Côte d'Ivoire : caméras en direct sur smartphone, alertes intelligentes et supervision centralisée multi-sites. Accès sécurisé.",
+      "Surveillance à distance à Abidjan : caméras en direct sur smartphone, alertes intrusion, supervision multi-sites. Accès sécurisé en Côte d'Ivoire. Devis gratuit.",
     keywords:
       "surveillance à distance, vidéosurveillance à distance, caméra sur smartphone, supervision vidéo multi-sites, alerte intrusion caméra",
     actions: [
@@ -168,6 +201,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Une réaction rapide en cas d'incident",
       "Une vision de tous vos sites depuis un même écran",
       "Moins de déplacements pour vérifier une situation",
+      "Des alertes ciblées qui réduisent les rondes inutiles",
     ],
     faq: [
       {
@@ -185,6 +219,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         answer:
           "Oui. Grâce à l'interconnexion de vos sites, toutes les caméras peuvent être visionnées et administrées depuis un poste central au siège.",
       },
+      {
+        question: "Quel débit Internet faut-il pour la surveillance à distance ?",
+        answer:
+          "Le débit nécessaire dépend du nombre de caméras visionnées simultanément et de la qualité du flux. Un débit montant de 2 à 5 Mb/s suffit généralement pour consulter quelques caméras en bonne qualité. Nous optimisons les flux pour s'adapter à votre connexion.",
+      },
+      {
+        question: "Peut-on programmer des alertes uniquement la nuit ou le week-end ?",
+        answer:
+          "Oui. Les plages horaires de détection et de notification sont entièrement paramétrables. Vous recevez des alertes uniquement aux moments où vos locaux doivent être vides, sans être dérangé pendant les heures de travail.",
+      },
     ],
   },
   {
@@ -197,9 +241,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Banques, commerces, entrepôts, industries, hôtels, cliniques, écoles : nous concevons des systèmes de caméras de sécurité pour entreprise adaptés aux risques et aux contraintes de chaque activité.",
     intro:
       "Les besoins d'une entreprise vont au-delà d'une caméra à l'entrée : protection des caisses et des stocks, contrôle des quais de chargement, surveillance des parkings et des clôtures, sécurité du personnel et des visiteurs. Nous analysons vos risques, puis concevons un système cohérent qui peut s'intégrer à votre contrôle d'accès, à votre alarme et à votre réseau informatique, en respectant la vie privée de vos collaborateurs.",
-    metaTitle: "Caméra de Sécurité Entreprise en Côte d'Ivoire | Abidjan",
+    metaTitle: "Vidéosurveillance Entreprise Abidjan - Commerce & Entrepôt",
     metaDescription:
-      "Caméras de sécurité pour entreprises en Côte d'Ivoire : commerces, entrepôts, banques, hôtels, industries. Étude des risques, installation et conformité.",
+      "Vidéosurveillance entreprise à Abidjan : caméras de sécurité pour commerces, entrepôts, banques, hôtels. Étude des risques et installation en Côte d'Ivoire.",
     keywords:
       "caméra de sécurité entreprise, vidéosurveillance entreprise Abidjan, caméra surveillance magasin, vidéosurveillance entrepôt, sécurité entreprise Côte d'Ivoire",
     actions: [
@@ -214,6 +258,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Un effet dissuasif sur les vols et les intrusions",
       "Des preuves exploitables en cas d'incident",
       "Un système respectueux de la vie privée de vos collaborateurs",
+      "Une intégration possible avec le contrôle d'accès et l'alarme anti-intrusion",
     ],
     faq: [
       {
@@ -231,6 +276,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         answer:
           "Oui : surveillance des caisses, des rayons, des réserves et des entrées, avec un accès à distance pour le gérant.",
       },
+      {
+        question: "La vidéosurveillance réduit-elle vraiment les vols ?",
+        answer:
+          "Oui. L'effet dissuasif est prouvé : les caméras visibles découragent les vols internes et externes. En cas d'incident, les images permettent d'identifier les auteurs et de fournir des preuves exploitables.",
+      },
+      {
+        question: "Peut-on intégrer la vidéosurveillance à notre système d'alarme ?",
+        answer:
+          "Oui. Les caméras peuvent déclencher l'alarme sur détection d'intrusion, et inversement, une levée de doute vidéo permet de vérifier visuellement une alerte avant d'envoyer une intervention. Nous concevons les deux systèmes pour fonctionner ensemble.",
+      },
     ],
   },
   {
@@ -243,9 +298,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Nos contrats de maintenance de vidéosurveillance garantissent que vos caméras filment et que vos enregistrements sont disponibles : contrôles préventifs, nettoyage, mises à jour et dépannage.",
     intro:
       "Une caméra déréglée, un objectif sale ou un disque plein peuvent passer inaperçus pendant des semaines, jusqu'au jour où vous avez besoin des images. La maintenance de vidéosurveillance prévient ces mauvaises surprises : nous vérifions régulièrement chaque caméra, l'enregistrement et les accès à distance, appliquons les mises à jour de sécurité et intervenons rapidement en cas de panne. Nous reprenons aussi la maintenance de systèmes installés par d'autres prestataires.",
-    metaTitle: "Maintenance Vidéosurveillance à Abidjan | Côte d'Ivoire",
+    metaTitle: "Maintenance Vidéosurveillance Abidjan - Dépannage Caméra",
     metaDescription:
-      "Maintenance de vidéosurveillance à Abidjan : contrôle des caméras et du NVR, nettoyage, mises à jour, dépannage et contrats de maintenance préventive.",
+      "Maintenance vidéosurveillance à Abidjan : contrôle caméras, nettoyage, mises à jour NVR, dépannage rapide. Contrat maintenance préventive en Côte d'Ivoire.",
     keywords:
       "maintenance vidéosurveillance, maintenance caméra surveillance Abidjan, dépannage vidéosurveillance, contrat maintenance CCTV Côte d'Ivoire",
     actions: [
@@ -260,6 +315,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Des enregistrements disponibles le jour où vous en avez besoin",
       "Un système protégé contre les failles de sécurité",
       "Une durée de vie prolongée de vos équipements",
+      "Un budget de maintenance prévisible grâce au contrat annuel",
     ],
     faq: [
       {
@@ -276,6 +332,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Une caméra ne fonctionne plus, intervenez-vous rapidement ?",
         answer:
           "Oui. De nombreux problèmes se diagnostiquent à distance, et nous intervenons sur site à Abidjan et partout en Côte d'Ivoire lorsque c'est nécessaire.",
+      },
+      {
+        question: "Les mises à jour de firmware sont-elles importantes ?",
+        answer:
+          "Oui. Les mises à jour corrigent des failles de sécurité et améliorent la stabilité. Nous les appliquons dans le cadre de la maintenance après les avoir testées, pour éviter tout risque d'incompatibilité.",
+      },
+      {
+        question: "Que comprend une visite de maintenance préventive ?",
+        answer:
+          "Chaque visite inclut le nettoyage des caméras, la vérification des angles, de la vision nocturne, de l'enregistrement, de l'état des disques, de l'onduleur et des accès à distance. Un rapport vous est remis avec les éventuelles recommandations.",
       },
     ],
   },

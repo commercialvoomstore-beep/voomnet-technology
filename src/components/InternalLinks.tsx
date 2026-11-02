@@ -29,6 +29,11 @@ const ALL_LINKS: InternalLink[] = [
     description: "VPN site à site, liaisons point à point et radio, réseau multi-sites et Starlink entreprise.",
   },
   {
+    to: "/internet-par-satellite",
+    title: "Internet par satellite",
+    description: "Starlink entreprise, VSAT, Internet chantier BTP, backup satellite et connexion zone rurale en Côte d'Ivoire.",
+  },
+  {
     to: "/telephonie-entreprise",
     title: "Téléphonie d'entreprise",
     description: "Téléphonie IP et VoIP, installation IPBX, standard téléphonique IP et téléphonie DECT.",
