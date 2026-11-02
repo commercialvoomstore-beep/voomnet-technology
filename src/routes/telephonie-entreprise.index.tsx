@@ -14,9 +14,9 @@ import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { TELEPHONIE_FAQ, TELEPHONIE_SERVICES } from "@/data/telephonie-entreprise";
 
 const BASE_URL = "https://voomnettechnology.ci";
-const TITLE = "Téléphonie IP Entreprise Abidjan - IPBX & VoIP";
+const TITLE = "Dépannage & Maintenance Téléphonie IP Abidjan";
 const DESCRIPTION =
-  "Installation téléphonie IP et VoIP à Abidjan : IPBX 3CX, standard téléphonique, téléphonie DECT et LAN pour entreprise en Côte d'Ivoire. Devis gratuit.";
+  "Modernisez vos communications d'entreprise à Abidjan avec la téléphonie IP. Standards VoIP, réduction des factures télécoms et postes IP en Côte d'Ivoire.";
 
 const SERVICE_ICONS: Record<string, typeof Network> = {
   "telephonie-ip-voip": PhoneCall,
