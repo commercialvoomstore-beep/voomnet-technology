@@ -5,22 +5,22 @@ import { InternalLinks } from "@/components/InternalLinks";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Entreprise Informatique Abidjan - Réseau, Sécurité & Cloud" },
+      { title: "Maintenance & Services Informatiques à Abidjan | cote d'ivoire" },
       {
         name: "description",
         content:
-          "Prestataire informatique à Abidjan : installation réseau, cybersécurité, serveur, caméra de surveillance, Microsoft 365 et support IT 24/7. Devis gratuit en Côte d'Ivoire.",
+          "Entreprise informatique de référence à Abidjan : solutions IT complètes pour sociétés, maintenance réseau, infogérance, matériel et sécurité en Côte d'Ivoire.",
       },
       {
         name: "keywords",
         content:
           "infogérance Abidjan, ESN Côte d'Ivoire, maintenance informatique Abidjan, cybersécurité entreprise Côte d'Ivoire, création site web Abidjan, référencement SEO Côte d'Ivoire, support IT 24/7",
       },
-      { property: "og:title", content: "Entreprise Informatique Abidjan - Réseau, Sécurité & Cloud" },
+      { property: "og:title", content: "Maintenance & Services Informatiques à Abidjan | cote d'ivoire" },
       {
         property: "og:description",
         content:
-          "Prestataire informatique à Abidjan : installation réseau, cybersécurité, serveur, caméra de surveillance, Microsoft 365 et support IT 24/7. Devis gratuit en Côte d'Ivoire.",
+          "Entreprise informatique de référence à Abidjan : solutions IT complètes pour sociétés, maintenance réseau, infogérance, matériel et sécurité en Côte d'Ivoire.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://voomnettechnology.ci/" },

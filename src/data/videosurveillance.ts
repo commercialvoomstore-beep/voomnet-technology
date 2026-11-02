@@ -11,9 +11,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Voomnet Technology réalise l'installation de caméras de surveillance et de systèmes CCTV pour les bureaux, commerces, entrepôts, hôtels, écoles et résidences à Abidjan et partout en Côte d'Ivoire.",
     intro:
       "Une installation de vidéosurveillance efficace commence par une visite du site : zones à protéger, points d'entrée, éclairage de nuit, distances et contraintes de câblage. Nous définissons l'emplacement et le type de chaque caméra, puis nous réalisons une pose propre et durable : câblage protégé, alimentation PoE, fixation adaptée à l'intérieur comme à l'extérieur, réglage des angles et de l'enregistrement. Nous intervenons aussi bien sur des installations neuves que sur la modernisation d'un système CCTV analogique existant.",
-    metaTitle: "Installation Caméra de Surveillance Abidjan - Devis Gratuit",
+    metaTitle: "Installation Caméra de Surveillance Entreprise Abidjan",
     metaDescription:
-      "Installation caméra de surveillance à Abidjan et en Côte d'Ivoire : pose, câblage PoE, enregistreur NVR, accès smartphone. Visite technique gratuite, devis sous 48h.",
+      "Sécurisez vos locaux et entrepôts à Abidjan avec notre installation de caméras de vidéosurveillance CCTV. Équipement professionnel pour entreprises en CI",
     keywords:
       "installation caméra de surveillance, installation CCTV, installation vidéosurveillance Abidjan, pose caméra surveillance Côte d'Ivoire, CCTV entreprise",
     actions: [
@@ -69,9 +69,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Les caméras IP transmettent une image haute définition sur votre réseau informatique. Nous sélectionnons et installons des caméras IP dôme, bullet ou motorisées adaptées à chaque zone de votre site.",
     intro:
       "Une image floue ne permet ni d'identifier une personne ni de lire une plaque. Les caméras IP offrent des résolutions bien supérieures aux anciennes caméras analogiques, une vision de nuit infrarouge, des fonctions d'analyse vidéo (détection de personnes, de véhicules, franchissement de ligne) et une alimentation par le câble réseau grâce au PoE. Nous choisissons pour chaque emplacement le modèle, l'objectif et la résolution qui permettent d'obtenir une image réellement exploitable.",
-    metaTitle: "Caméra IP Abidjan - Dôme, Bullet & PTZ Haute Définition",
+    metaTitle: "Installation Caméra IP PoE Abidjan | cote d'ivoire",
     metaDescription:
-      "Caméra IP haute définition à Abidjan : dôme, bullet, PTZ motorisée, vision nocturne, PoE, détection intelligente. Installation et configuration en Côte d'Ivoire.",
+      "Déploiement professionnel de caméras IP PoE à Abidjan. Alimentation et réseau sur un seul câble RJ45 pour une vidéosurveillance d'entreprise fiable",
     keywords:
       "caméra IP, caméra IP Abidjan, caméra IP PoE, caméra dôme, caméra bullet, caméra PTZ, caméra vision nocturne",
     actions: [
@@ -126,9 +126,9 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Le NVR (Network Video Recorder) enregistre les images de vos caméras IP. Nous dimensionnons votre enregistreur, ses disques et sa durée de conservation, et sécurisons l'accès aux enregistrements.",
     intro:
       "L'enregistreur est la mémoire de votre système de vidéosurveillance : sans lui, impossible de retrouver un incident. Le choix du NVR dépend du nombre de caméras, de leur résolution, du mode d'enregistrement (continu ou sur détection) et de la durée de conservation souhaitée. Nous calculons la capacité de stockage nécessaire, installons le NVR en baie ou en local technique, le protégeons par un onduleur et paramétrons la recherche et l'export des séquences.",
-    metaTitle: "Enregistreur NVR Abidjan - Stockage Vidéosurveillance IP",
+    metaTitle: "Installation d'enregistreur NVR Abidjan / cote d'ivoire",
     metaDescription:
-      "Enregistreur NVR à Abidjan et en Côte d'Ivoire : dimensionnement stockage, disques redondants, durée de conservation, onduleur. Accès sécurisé aux images.",
+      "Boostez votre sécurité avec un NVR intelligent à Abidjan. Reconnaissance faciale, lecture de plaques (LAPI) et détection d'intrusion avancée en CI",
     keywords:
       "NVR, enregistreur NVR, enregistreur vidéosurveillance, NVR PoE, stockage vidéosurveillance, DVR NVR Abidjan",
     actions: [

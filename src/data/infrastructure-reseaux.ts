@@ -27,9 +27,9 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Voomnet Technology réalise l'installation de réseaux informatiques clés en main pour les bureaux, commerces, entrepôts et sites industriels à Abidjan et partout en Côte d'Ivoire.",
     intro:
       "Une installation réseau réussie commence par une étude du site et des usages : nombre de postes, téléphonie IP, vidéosurveillance, Wi-Fi, besoins futurs. Nous dimensionnons ensuite le câblage, les équipements actifs et la baie, puis nous livrons un réseau testé, étiqueté et documenté, prêt à évoluer avec votre entreprise.",
-    metaTitle: "Installation Réseau Informatique Abidjan - Devis Gratuit 48h",
+    metaTitle: "Installation Réseau Informatique Abidjan | COTE Divoire",
     metaDescription:
-      "Installateur réseau informatique à Abidjan et en Côte d'Ivoire. Câblage structuré, switchs, Wi-Fi entreprise, baie de brassage. Visite technique gratuite, devis sous 48h.",
+      "Déploiement de réseaux Wi-Fi d'entreprise à Abidjan. Couverture Mesh sans faille pour bureaux, hôtels et zones industrielles en Côte d'Ivoire.",
     keywords:
       "installation réseau informatique, installation réseau informatique Abidjan, installation réseau entreprise Côte d'Ivoire, mise en place réseau bureau",
     actions: [
@@ -84,9 +84,9 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Nous concevons et déployons des réseaux LAN d'entreprise performants : switchs administrables, VLAN, PoE, redondance et supervision, pour des échanges rapides et sécurisés entre vos postes, serveurs et équipements.",
     intro:
       "Le réseau local (LAN) relie l'ensemble de vos postes de travail, serveurs, imprimantes, téléphones IP et caméras. Un LAN mal conçu se traduit par des lenteurs, des coupures et des failles de sécurité. Nous construisons une architecture hiérarchisée et segmentée, capable d'absorber la croissance de votre activité.",
-    metaTitle: "Réseau LAN Entreprise Abidjan - Switch, VLAN & PoE",
+    metaTitle: "Configuration Réseau LAN pour entreprise / Abidjan",
     metaDescription:
-      "Conception et installation de réseau LAN en Côte d'Ivoire. Switchs administrables, VLAN, PoE, redondance et supervision réseau. Intervention à Abidjan et en région.",
+      "Optimisez le réseau local  de votre société à Abidjan. Configuration de switchs, création de VLANs, routage et priorisation des flux pour entreprises",
     keywords:
       "réseau LAN, réseau LAN entreprise, réseau local Abidjan, switch administrable, VLAN entreprise Côte d'Ivoire",
     actions: [
@@ -141,9 +141,9 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Voomnet Technology déploie des réseaux Wi-Fi professionnels pour les bureaux, hôtels, écoles, cliniques et entrepôts : étude de couverture, bornes gérées centralement, accès invités et sécurité WPA3.",
     intro:
       "Une box grand public ne suffit pas à couvrir une entreprise. Un Wi-Fi professionnel repose sur plusieurs bornes coordonnées, placées à partir d'une étude de couverture, alimentées en PoE et administrées depuis une console unique. Vos collaborateurs se déplacent sans coupure, vos visiteurs disposent d'un accès isolé et vous gardez le contrôle sur les usages.",
-    metaTitle: "Installation Wi-Fi Entreprise Abidjan - Wi-Fi 6, Hôtel & Bureau",
+    metaTitle: "Déploiement de réseaux Wi-Fi d'entreprise à Abidjan",
     metaDescription:
-      "Wi-Fi professionnel à Abidjan : bornes Wi-Fi 6/7, étude de couverture, portail captif invités, sécurité WPA3. Wi-Fi entreprise, hôtel et école en Côte d'Ivoire.",
+      "Équipez vos bureaux d'un réseau Wi-Fi d'entreprise rapide et stable à Abidjan. Déploiement de bornes Mesh sans zone d'ombre en Côte d'Ivoire.",
     keywords:
       "réseau Wi-Fi professionnel, Wi-Fi entreprise, Wi-Fi entreprise Abidjan, borne Wi-Fi professionnelle, Wi-Fi hôtel Côte d'Ivoire, portail captif",
     actions: [
@@ -198,9 +198,9 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Nous réalisons le câblage informatique de vos bureaux et bâtiments : prises RJ45, chemins de câbles, brassage en baie, repérage et recette, dans le respect des normes de câblage structuré.",
     intro:
       "Le câblage est la fondation physique de votre réseau : il reste en place 15 à 20 ans alors que les équipements changent plusieurs fois. Un câblage structuré bien conçu évite les pannes intermittentes, facilite les déménagements de postes et supporte les débits de demain. Nous intervenons aussi bien en construction neuve qu'en rénovation ou remise en ordre d'un câblage existant.",
-    metaTitle: "Câblage Informatique Abidjan - RJ45, Cat6 & Fibre Optique",
+    metaTitle: "Câblage Informatique pour entreprise à Abidjan",
     metaDescription:
-      "Câblage informatique structuré à Abidjan et en Côte d'Ivoire : prises RJ45, câble Cat6/Cat6A, fibre optique, baie de brassage. Recette et repérage normalisé.",
+      "Spécialiste du câblage informatique à Abidjan. Tirage de câbles Cat6/SFTP, brassage certifié et installation de réseau filaire aux normes en Côte d'Ivoire.",
     keywords:
       "câblage informatique, câblage informatique Abidjan, câblage réseau, câblage structuré Côte d'Ivoire, prise RJ45, brassage baie",
     actions: [
@@ -370,9 +370,9 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Voomnet Technology fournit et installe vos baies informatiques et baies réseau : choix du format, brassage, alimentation électrique, onduleur, ventilation et rangement, pour une salle technique fiable et lisible.",
     intro:
       "La baie concentre vos équipements critiques : switchs, routeur, pare-feu, serveurs, NVR et panneaux de brassage. Une baie surchargée, mal ventilée ou mal alimentée multiplie les pannes et rend chaque intervention risquée. Nous dimensionnons la baie selon vos équipements et votre croissance, puis nous organisons le brassage et l'alimentation pour une exploitation sereine.",
-    metaTitle: "Baie Informatique Abidjan - Rack 19 Pouces & Brassage",
+    metaTitle: "Installation Baie de Brassage Abidjan | Câblage Réseau & IT",
     metaDescription:
-      "Baie informatique et baie réseau à Abidjan : rack 19 pouces, brassage, onduleur, PDU, ventilation. Fourniture et installation en Côte d'Ivoire. Devis sous 48h.",
+      "paramétrage d'équipements dans votre baie réseau à Abidjan : switchs PoE, routeurs, pare-feu Fortinet et standards téléphoniques d'entreprise.",
     keywords:
       "baie informatique, installation baie réseau, baie réseau Abidjan, armoire informatique Côte d'Ivoire, baie de brassage, rack 19 pouces",
     actions: [
@@ -427,9 +427,9 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Nous configurons vos routeurs, pare-feu, switchs et bornes Wi-Fi : VLAN, routage, VPN, DHCP, DNS, qualité de service et règles de sécurité, avec une documentation claire de chaque paramètre.",
     intro:
       "Du matériel haut de gamme mal configuré offre de mauvaises performances et des failles de sécurité. La configuration réseau consiste à traduire vos besoins en règles précises : qui accède à quoi, quels flux sont prioritaires, comment relier vos sites et vos collaborateurs à distance. Nous appliquons les bonnes pratiques de sécurité et sauvegardons chaque configuration.",
-    metaTitle: "Configuration Réseau Abidjan - Routeur, Pare-feu & VPN",
+    metaTitle: "Configuration Réseau Wi-Fi  d'entreprise à Abidjan",
     metaDescription:
-      "Configuration réseau entreprise à Abidjan : routeurs, pare-feu, switchs, VLAN, VPN site à site, DHCP, DNS, QoS. Paramétrage sécurisé en Côte d'Ivoire.",
+      "Paramétrage de réseaux Wi-Fi professionnels à Abidjan. Configuration de systèmes Mesh (Wavelink, ASUS ZenWiFi) pour une couverture sans faille de vos bureaux.",
     keywords:
       "configuration réseau, configuration routeur entreprise, configuration pare-feu Abidjan, configuration VLAN, VPN entreprise Côte d'Ivoire",
     actions: [
