@@ -17,7 +17,7 @@ import { faqJsonLd } from "@/data/infrastructure-reseaux";
 import { SATELLITE_FAQ, SATELLITE_SERVICES } from "@/data/internet-satellite";
 
 const BASE_URL = "https://voomnettechnology.ci";
-const TITLE = "Internet par Satellite Côte d'Ivoire : Haut Débit Illimité";
+const TITLE = "Internet par Satellite Haut Débit Illimité / Côte d'Ivoire";
 const DESCRIPTION =
   "Une connexion internet stable et ultra-rapide par satellite, même en zone isolée. Installation complète de votre matériel partout à Abidjan.";
 
