@@ -1,6 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowRight,
+  CheckCircle2,
+  ChevronDown,
   Globe,
   HardHat,
   PhoneCall,
@@ -8,6 +10,7 @@ import {
   ShieldCheck,
   TreePine,
 } from "lucide-react";
+import { useState } from "react";
 import { FaqList } from "@/components/FaqList";
 import { InternalLinks } from "@/components/InternalLinks";
 import { faqJsonLd } from "@/data/infrastructure-reseaux";
@@ -25,6 +28,8 @@ const SERVICE_ICONS: Record<string, typeof Satellite> = {
   "liaison-satellite-secours": ShieldCheck,
   "internet-satellite-zone-rurale": TreePine,
 };
+
+const ALL_FAQ = [...SATELLITE_SERVICES.flatMap((s) => s.faq), ...SATELLITE_FAQ];
 
 const STRENGTHS = [
   {
@@ -76,7 +81,7 @@ export const Route = createFileRoute("/internet-par-satellite/")({
       {
         name: "keywords",
         content:
-          "internet par satellite, internet satellite Côte d'Ivoire, internet satellite Abidjan, Starlink entreprise, VSAT entreprise, internet satellite chantier, backup satellite, internet zone rurale, connexion satellite",
+          "internet par satellite, internet satellite Côte d'Ivoire, internet satellite Abidjan, Starlink entreprise, VSAT entreprise, internet satellite chantier, backup satellite, internet zone rurale, connexion satellite, internet satellite mine, internet satellite plantation",
       },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
@@ -87,10 +92,79 @@ export const Route = createFileRoute("/internet-par-satellite/")({
       { name: "twitter:image", content: `${BASE_URL}/images/hero-datacenter.jpg` },
     ],
     links: [{ rel: "canonical", href: `${BASE_URL}/internet-par-satellite` }],
-    scripts: [{ type: "application/ld+json", children: faqJsonLd(SATELLITE_FAQ) }],
+    scripts: [{ type: "application/ld+json", children: faqJsonLd(ALL_FAQ) }],
   }),
   component: InternetSatellitePage,
 });
+
+function ServiceSection({ service, index }: { service: (typeof SATELLITE_SERVICES)[number]; index: number }) {
+  const [open, setOpen] = useState(false);
+  const Icon = SERVICE_ICONS[service.slug] ?? Satellite;
+  const isEven = index % 2 === 0;
+
+  return (
+    <article id={service.slug} className={`${isEven ? "bg-background" : "bg-muted"} px-4 py-20 sm:px-6 lg:px-8`}>
+      <div className="mx-auto max-w-7xl">
+        <div className="mx-auto max-w-4xl">
+          <div className="flex items-center gap-3 mb-2">
+            <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
+              <Icon className="h-5 w-5" aria-hidden="true" />
+            </span>
+            <span className="text-xs font-bold uppercase tracking-wider text-primary">
+              {service.kicker}
+            </span>
+          </div>
+          <h2 className="font-display text-3xl font-extrabold text-foreground sm:text-4xl">
+            {service.name}
+          </h2>
+          <p className="mt-2 text-lg font-medium text-muted-foreground">{service.headline}</p>
+          <p className="mt-6 leading-relaxed text-muted-foreground">{service.intro}</p>
+
+          <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
+            <div>
+              <h3 className="mb-4 font-display text-xl font-bold text-foreground">Nos prestations</h3>
+              <ul className="space-y-3">
+                {service.actions.map((action) => (
+                  <li key={action} className="flex items-start gap-2 text-sm text-muted-foreground">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-primary" aria-hidden="true" />
+                    {action}
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div>
+              <h3 className="mb-4 font-display text-xl font-bold text-foreground">Ce que cela vous apporte</h3>
+              <ul className="space-y-3">
+                {service.benefits.map((benefit) => (
+                  <li key={benefit} className="flex items-start gap-2 text-sm text-muted-foreground">
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 flex-shrink-0 text-primary" aria-hidden="true" />
+                    {benefit}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="mt-10">
+            <button
+              type="button"
+              onClick={() => setOpen(!open)}
+              className="flex w-full items-center justify-between rounded-xl border border-border bg-card px-6 py-4 text-left font-display text-lg font-bold text-foreground transition-colors hover:border-primary"
+            >
+              Questions fréquentes — {service.shortName}
+              <ChevronDown className={`h-5 w-5 text-muted-foreground transition-transform ${open ? "rotate-180" : ""}`} aria-hidden="true" />
+            </button>
+            {open && (
+              <div className="mt-4">
+                <FaqList faq={service.faq} />
+              </div>
+            )}
+          </div>
+        </div>
+      </div>
+    </article>
+  );
+}
 
 function InternetSatellitePage() {
   return (
@@ -182,46 +256,27 @@ function InternetSatellitePage() {
           </div>
         </section>
 
-        <section className="bg-muted px-4 py-20 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-7xl">
-            <div className="mx-auto mb-12 max-w-2xl text-center">
-              <h2 className="text-balance font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-                Nos solutions Internet par satellite
-              </h2>
-              <p className="mt-4 text-muted-foreground">
-                Choisissez un service pour découvrir notre approche, nos prestations et les réponses
-                à vos questions.
-              </p>
-            </div>
-            <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {SATELLITE_SERVICES.map((service) => {
-                const Icon = SERVICE_ICONS[service.slug] ?? Satellite;
-                return (
-                  <li key={service.slug}>
-                    <Link
-                      to="/internet-par-satellite/$service"
-                      params={{ service: service.slug }}
-                      className="group flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
-                    >
-                      <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                        <Icon className="h-6 w-6" aria-hidden="true" />
-                      </span>
-                      <h3 className="font-display text-lg font-bold text-foreground group-hover:text-primary">
-                        {service.name}
-                      </h3>
-                      <p className="mt-2 flex-1 text-sm leading-relaxed text-muted-foreground">
-                        {service.summary}
-                      </p>
-                      <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
-                        En savoir plus <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                      </span>
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
+        <nav className="border-y border-border bg-muted/60 px-4 py-6 sm:px-6 lg:px-8">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-3">
+            {SATELLITE_SERVICES.map((service) => {
+              const Icon = SERVICE_ICONS[service.slug] ?? Satellite;
+              return (
+                <a
+                  key={service.slug}
+                  href={`#${service.slug}`}
+                  className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+                >
+                  <Icon className="h-4 w-4" aria-hidden="true" />
+                  {service.shortName}
+                </a>
+              );
+            })}
           </div>
-        </section>
+        </nav>
+
+        {SATELLITE_SERVICES.map((service, index) => (
+          <ServiceSection key={service.slug} service={service} index={index} />
+        ))}
 
         <section className="bg-background px-4 py-20 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-7xl">
@@ -273,7 +328,7 @@ function InternetSatellitePage() {
         <section className="bg-background px-4 py-20 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-4xl">
             <h2 className="mb-8 text-center font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-              Questions fréquentes
+              Questions fréquentes — Internet par satellite
             </h2>
             <FaqList faq={SATELLITE_FAQ} />
           </div>

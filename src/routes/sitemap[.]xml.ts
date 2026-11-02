@@ -11,7 +11,6 @@ import { CONTROLE_ACCES_SERVICES } from "@/data/controle-acces";
 import { ALARME_SERVICES } from "@/data/alarme-anti-intrusion";
 import { INCENDIE_SERVICES } from "@/data/securite-incendie";
 import { SERVEURS_SERVICES } from "@/data/serveurs-systemes";
-import { SATELLITE_SERVICES } from "@/data/internet-satellite";
 
 const BASE_URL = "https://voomnettechnology.ci";
 
@@ -88,11 +87,6 @@ export const Route = createFileRoute("/sitemap.xml")({
             priority: "0.8",
           })),
           { path: "/internet-par-satellite", changefreq: "weekly" as const, priority: "0.9" },
-          ...SATELLITE_SERVICES.map((service) => ({
-            path: `/internet-par-satellite/${service.slug}`,
-            changefreq: "monthly" as const,
-            priority: "0.8",
-          })),
           ...IT_DOMAINS.map((domain) => ({
             path: `/Infogerance/${encodeURIComponent(domain.slug)}`,
             changefreq: "monthly" as const,

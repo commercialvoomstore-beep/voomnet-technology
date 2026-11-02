@@ -31,7 +31,6 @@ import { Route as InfrastructureReseauxServiceRouteImport } from './routes/infra
 import { Route as InterconnexionSitesIndexRouteImport } from './routes/interconnexion-sites.index'
 import { Route as InterconnexionSitesServiceRouteImport } from './routes/interconnexion-sites.$service'
 import { Route as InternetParSatelliteIndexRouteImport } from './routes/internet-par-satellite.index'
-import { Route as InternetParSatelliteServiceRouteImport } from './routes/internet-par-satellite.$service'
 import { Route as SecuriteIncendieIndexRouteImport } from './routes/securite-incendie.index'
 import { Route as SecuriteIncendieServiceRouteImport } from './routes/securite-incendie.$service'
 import { Route as ServeursSystemesIndexRouteImport } from './routes/serveurs-systemes.index'
@@ -161,12 +160,6 @@ const InternetParSatelliteIndexRoute =
     path: '/internet-par-satellite/',
     getParentRoute: () => rootRouteImport,
   } as any)
-const InternetParSatelliteServiceRoute =
-  InternetParSatelliteServiceRouteImport.update({
-    id: '/internet-par-satellite/$service',
-    path: '/internet-par-satellite/$service',
-    getParentRoute: () => rootRouteImport,
-  } as any)
 const SecuriteIncendieIndexRoute = SecuriteIncendieIndexRouteImport.update({
   id: '/securite-incendie/',
   path: '/securite-incendie/',
@@ -239,7 +232,6 @@ export interface FileRoutesByFullPath {
   '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
-  '/internet-par-satellite/$service': typeof InternetParSatelliteServiceRoute
   '/securite-incendie/$service': typeof SecuriteIncendieServiceRoute
   '/serveurs-systemes/$service': typeof ServeursSystemesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
@@ -274,7 +266,6 @@ export interface FileRoutesByTo {
   '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
-  '/internet-par-satellite/$service': typeof InternetParSatelliteServiceRoute
   '/securite-incendie/$service': typeof SecuriteIncendieServiceRoute
   '/serveurs-systemes/$service': typeof ServeursSystemesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
@@ -310,7 +301,6 @@ export interface FileRoutesById {
   '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
-  '/internet-par-satellite/$service': typeof InternetParSatelliteServiceRoute
   '/securite-incendie/$service': typeof SecuriteIncendieServiceRoute
   '/serveurs-systemes/$service': typeof ServeursSystemesServiceRoute
   '/telephonie-entreprise/$service': typeof TelephonieEntrepriseServiceRoute
@@ -347,7 +337,6 @@ export interface FileRouteTypes {
     | '/controle-acces/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
-    | '/internet-par-satellite/$service'
     | '/securite-incendie/$service'
     | '/serveurs-systemes/$service'
     | '/telephonie-entreprise/$service'
@@ -382,7 +371,6 @@ export interface FileRouteTypes {
     | '/controle-acces/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
-    | '/internet-par-satellite/$service'
     | '/securite-incendie/$service'
     | '/serveurs-systemes/$service'
     | '/telephonie-entreprise/$service'
@@ -417,7 +405,6 @@ export interface FileRouteTypes {
     | '/controle-acces/$service'
     | '/infrastructure-reseaux/$service'
     | '/interconnexion-sites/$service'
-    | '/internet-par-satellite/$service'
     | '/securite-incendie/$service'
     | '/serveurs-systemes/$service'
     | '/telephonie-entreprise/$service'
@@ -453,7 +440,6 @@ export interface RootRouteChildren {
   ControleAccesServiceRoute: typeof ControleAccesServiceRoute
   InfrastructureReseauxServiceRoute: typeof InfrastructureReseauxServiceRoute
   InterconnexionSitesServiceRoute: typeof InterconnexionSitesServiceRoute
-  InternetParSatelliteServiceRoute: typeof InternetParSatelliteServiceRoute
   SecuriteIncendieServiceRoute: typeof SecuriteIncendieServiceRoute
   ServeursSystemesServiceRoute: typeof ServeursSystemesServiceRoute
   TelephonieEntrepriseServiceRoute: typeof TelephonieEntrepriseServiceRoute
@@ -627,13 +613,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InternetParSatelliteIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/internet-par-satellite/$service': {
-      id: '/internet-par-satellite/$service'
-      path: '/internet-par-satellite/$service'
-      fullPath: '/internet-par-satellite/$service'
-      preLoaderRoute: typeof InternetParSatelliteServiceRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/securite-incendie/': {
       id: '/securite-incendie/'
       path: '/securite-incendie'
@@ -725,7 +704,6 @@ const rootRouteChildren: RootRouteChildren = {
   ControleAccesServiceRoute: ControleAccesServiceRoute,
   InfrastructureReseauxServiceRoute: InfrastructureReseauxServiceRoute,
   InterconnexionSitesServiceRoute: InterconnexionSitesServiceRoute,
-  InternetParSatelliteServiceRoute: InternetParSatelliteServiceRoute,
   SecuriteIncendieServiceRoute: SecuriteIncendieServiceRoute,
   ServeursSystemesServiceRoute: ServeursSystemesServiceRoute,
   TelephonieEntrepriseServiceRoute: TelephonieEntrepriseServiceRoute,
