@@ -12,6 +12,7 @@ import { CONTROLE_ACCES_SERVICES } from "@/data/controle-acces";
 import { ALARME_SERVICES } from "@/data/alarme-anti-intrusion";
 import { INCENDIE_SERVICES } from "@/data/securite-incendie";
 import { SERVEURS_SERVICES } from "@/data/serveurs-systemes";
+import { SATELLITE_SERVICES } from "@/data/internet-satellite";
 
 const TITLE = "Services Informatiques Abidjan - Réseau, Sécurité & Cloud";
 const DESCRIPTION =
@@ -61,6 +62,17 @@ const SERVICE_POLES: ServicePole[] = [
     imageAlt: "Équipe Voomnet Technology coordonnant l'interconnexion des sites de ses clients",
     cta: "Découvrir l'interconnexion de sites",
     highlights: INTERCONNEXION_SERVICES.map((service) => service.shortName),
+  },
+  {
+    to: "/internet-par-satellite",
+    kicker: "Internet par satellite",
+    title: "Internet satellite Starlink & VSAT",
+    description:
+      "Connectez vos sites isolés, chantiers et zones rurales par satellite Starlink ou VSAT, ou ajoutez une liaison de secours indépendante des opérateurs terrestres.",
+    image: "/images/hero-datacenter.jpg",
+    imageAlt: "Installation d'antenne satellite pour entreprise en Côte d'Ivoire",
+    cta: "Découvrir l'Internet par satellite",
+    highlights: SATELLITE_SERVICES.map((service) => service.shortName),
   },
   {
     to: "/telephonie-entreprise",
