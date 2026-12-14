@@ -45,6 +45,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Un réseau dimensionné pour vos usages actuels et votre croissance",
       "Une documentation complète : plans, repérage des prises, configurations",
       "Un démarrage sans coupure grâce à une bascule planifiée",
+      "Une garantie sur la main-d'œuvre et les équipements fournis",
     ],
     faq: [
       {
@@ -71,6 +72,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Quel budget prévoir pour l'installation d'un réseau informatique à Abidjan ?",
         answer:
           "Le coût dépend de la surface, du nombre de postes, des équipements choisis et de la complexité du câblage. Nous réalisons une visite technique gratuite pour vous remettre un devis détaillé et transparent sous 48 heures.",
+      },
+      {
+        question: "Installez-vous des réseaux dans les zones industrielles de Yopougon et Vridi ?",
+        answer:
+          "Oui. Nous intervenons dans toutes les zones industrielles d'Abidjan — Yopougon, Vridi, Zone 4, PK 24 — ainsi que dans les entrepôts, usines et ateliers. L'installation est adaptée aux contraintes de poussière, chaleur et distances propres à ces environnements.",
+      },
+      {
+        question: "Peut-on intégrer la vidéosurveillance et la téléphonie IP dès l'installation réseau ?",
+        answer:
+          "Oui, c'est même recommandé. Nous dimensionnons le câblage, les switchs PoE et la bande passante pour supporter les caméras IP, les téléphones VoIP et les bornes Wi-Fi dès le départ, ce qui évite de devoir recâbler plus tard.",
       },
     ],
   },
@@ -102,6 +113,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Une sécurité renforcée grâce à l'isolement des flux sensibles",
       "Des incidents localisés plus vite et un réseau plus simple à administrer",
       "Un réseau évolutif qui absorbe l'ajout de postes et d'équipements sans refonte",
+      "Une administration centralisée de tous les ports et VLAN depuis une interface unique",
     ],
     faq: [
       {
@@ -128,6 +140,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Le réseau LAN peut-il alimenter mes caméras et téléphones IP ?",
         answer:
           "Oui, grâce au PoE (Power over Ethernet). Les switchs PoE fournissent l'alimentation électrique par le câble réseau, ce qui simplifie l'installation des caméras, téléphones IP et bornes Wi-Fi sans prise électrique à proximité.",
+      },
+      {
+        question: "Le réseau LAN fonctionne-t-il encore pendant les coupures d'électricité ?",
+        answer:
+          "Si vos switchs et routeurs sont protégés par un onduleur, le réseau local reste opérationnel pendant la coupure. Nous dimensionnons l'onduleur pour maintenir le LAN actif le temps du relais par un groupe électrogène ou le retour du courant.",
+      },
+      {
+        question: "Pouvez-vous améliorer un réseau LAN existant sans tout refaire ?",
+        answer:
+          "Oui. Nous auditons votre réseau, identifions les points faibles (switchs non administrables, absence de VLAN, câblage saturé) et proposons des améliorations ciblées : remplacement de switchs, ajout de VLAN ou migration vers le Gigabit, sans interrompre votre activité.",
       },
     ],
   },
@@ -159,6 +181,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Un accès invités isolé de votre réseau interne",
       "Une gestion simple depuis une console unique",
       "Une solution adaptée aux hôtels, restaurants, écoles et espaces de coworking",
+      "Un roaming transparent : vos collaborateurs se déplacent sans coupure Wi-Fi",
     ],
     faq: [
       {
@@ -185,6 +208,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Peut-on limiter les usages sur le Wi-Fi (streaming, réseaux sociaux) ?",
         answer:
           "Oui. Nous configurons des règles de filtrage et de limitation de bande passante par réseau ou par catégorie d'usage, afin de garantir la fluidité des applications métiers prioritaires.",
+      },
+      {
+        question: "Le Wi-Fi professionnel est-il adapté aux hôtels et restaurants d'Abidjan ?",
+        answer:
+          "Oui. Nous déployons des réseaux Wi-Fi dans les hôtels, restaurants, cafés et espaces de coworking avec portail captif personnalisé, limitation de bande passante par client et séparation des réseaux personnel et invités.",
+      },
+      {
+        question: "Quelle est la portée d'une borne Wi-Fi professionnelle ?",
+        answer:
+          "En intérieur, une borne Wi-Fi professionnelle couvre environ 20 à 30 mètres selon les murs et les obstacles. L'étude de couverture permet de placer le bon nombre de bornes pour éliminer les zones blanches dans vos locaux.",
       },
     ],
   },
@@ -217,6 +250,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Des changements de postes réalisés en quelques minutes au brassage",
       "Un câblage prêt pour les futures évolutions du réseau",
       "Un rapport de recette et un plan de repérage remis à la fin du chantier",
+      "Un câblage conforme aux normes internationales TIA/EIA pour une fiabilité maximale",
     ],
     faq: [
       {
@@ -243,6 +277,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Intervenez-vous pendant les heures de bureau ?",
         answer:
           "Nous nous adaptons à vos contraintes. Pour les locaux occupés, nous planifions les travaux par zones ou en dehors des heures de bureau afin de ne pas perturber vos équipes.",
+      },
+      {
+        question: "Quel type de goulotte utilisez-vous pour le câblage informatique ?",
+        answer:
+          "Nous utilisons des goulottes PVC ou aluminium de section adaptée au nombre de câbles, posées horizontalement le long des murs ou en chemin de câbles au plafond. Le choix dépend de l'esthétique souhaitée et du volume de câbles à passer.",
+      },
+      {
+        question: "Combien de prises RJ45 prévoir par bureau à Abidjan ?",
+        answer:
+          "Nous recommandons au minimum deux prises RJ45 par poste de travail (une pour le PC, une pour le téléphone IP ou une réserve) plus des prises pour les imprimantes, bornes Wi-Fi et caméras. Le nombre exact est défini lors de la visite technique.",
       },
     ],
   },
@@ -274,6 +318,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Une meilleure immunité aux perturbations électriques",
       "Un support optimal du PoE pour bornes Wi-Fi, caméras et téléphones IP",
       "Un investissement durable pour les 15 à 20 prochaines années",
+      "Un câblage certifié avec rapport de test remis pour chaque lien",
     ],
     faq: [
       {
@@ -300,6 +345,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Peut-on mélanger du Cat6 et du Cat6A dans une même installation ?",
         answer:
           "C'est techniquement possible, mais chaque lien n'atteindra que la performance de son composant le plus faible. Nous recommandons une catégorie homogène pour simplifier l'administration et préparer l'avenir.",
+      },
+      {
+        question: "Le câblage Cat6A est-il recommandé pour un data center à Abidjan ?",
+        answer:
+          "Oui. Dans un data center ou une salle serveur, le Cat6A est le minimum recommandé : il supporte le 10 Gb/s nécessaire aux interconnexions entre serveurs et tolère mieux la chaleur générée par les alimentations PoE haute puissance.",
+      },
+      {
+        question: "Quelle est la durée de vie d'un câblage Cat6A bien installé ?",
+        answer:
+          "Un câblage Cat6A posé dans les règles de l'art dure 15 à 20 ans. C'est un investissement pérenne qui accompagne plusieurs générations d'équipements réseau sans avoir à recâbler.",
       },
     ],
   },
@@ -331,6 +386,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Une insensibilité aux perturbations électriques",
       "Une protection de vos bâtiments contre la propagation des surtensions",
       "Un rapport de recette avec mesures d'atténuation et de réflectométrie",
+      "Une liaison évolutive : passage de 1 Gb/s à 10 Gb/s ou plus par simple changement de module SFP",
     ],
     faq: [
       {
@@ -357,6 +413,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Peut-on faire passer la fibre entre deux bâtiments en aérien ?",
         answer:
           "Oui, à condition de respecter les règles de tirage et d'utiliser un câble conçu pour l'extérieur avec une portée adaptée. Nous étudions la distance, les supports disponibles et les conditions climatiques avant de valider le tracé.",
+      },
+      {
+        question: "Réalisez-vous la soudure de fibre optique sur site à Abidjan ?",
+        answer:
+          "Oui. Nos techniciens disposent de soudeuses par fusion professionnelles et interviennent directement sur votre site pour souder, raccorder et mesurer chaque liaison fibre optique.",
+      },
+      {
+        question: "La fibre optique est-elle utile pour relier les étages d'un immeuble de bureaux ?",
+        answer:
+          "Oui. Les rocades fibre entre étages offrent des débits très élevés et ne sont pas perturbées par les courants forts des gaines techniques. C'est la solution standard pour les immeubles de bureaux modernes à Abidjan.",
       },
     ],
   },
@@ -388,6 +454,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Des interventions plus rapides grâce à un brassage lisible",
       "Un local technique propre et prêt pour les extensions",
       "Un accès physique sécurisé par fermeture à clé",
+      "Une organisation claire qui accélère le diagnostic en cas de panne",
     ],
     faq: [
       {
@@ -414,6 +481,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Peut-on installer une baie dans un bureau plutôt que dans un local technique ?",
         answer:
           "C'est possible avec une baie murale fermée et silencieuse, mais un local technique dédié reste préférable pour la sécurité physique, la ventilation et la réduction du bruit. Nous vous conseillons la meilleure option selon vos locaux.",
+      },
+      {
+        question: "Quelles marques de baies informatiques installez-vous à Abidjan ?",
+        answer:
+          "Nous travaillons avec des baies de marques professionnelles reconnues (19 pouces standard). Le choix dépend de la taille, de la profondeur requise et de votre budget. Nous vous conseillons le modèle le plus adapté à vos équipements.",
+      },
+      {
+        question: "Faut-il un local dédié pour la baie informatique dans une PME ?",
+        answer:
+          "Pour une PME avec une baie de 12 à 24U, un local technique fermé et ventilé est idéal. Si ce n'est pas possible, une baie murale dans un placard technique correctement ventilé convient pour un nombre réduit d'équipements.",
       },
     ],
   },
@@ -446,6 +523,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Des flux prioritaires toujours fluides",
       "Des sites et des collaborateurs nomades reliés de façon sécurisée",
       "Une remise en service rapide grâce aux configurations sauvegardées",
+      "Un réseau optimisé pour les applications cloud et la visioconférence",
     ],
     faq: [
       {
@@ -472,6 +550,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "Les configurations sont-elles sauvegardées ?",
         answer:
           "Oui. Nous sauvegardons chaque configuration après validation. En cas de panne matérielle, un équipement de remplacement peut être reconfiguré rapidement à partir de cette sauvegarde.",
+      },
+      {
+        question: "Configurez-vous les pare-feu Fortinet et MikroTik à Abidjan ?",
+        answer:
+          "Oui. Nous configurons les pare-feu Fortinet (FortiGate), MikroTik, Ubiquiti et d'autres marques professionnelles : règles de filtrage, VPN, QoS, segmentation VLAN et supervision. Le choix de la marque dépend de vos besoins et de votre budget.",
+      },
+      {
+        question: "Pouvez-vous configurer la priorisation de la téléphonie IP sur le réseau ?",
+        answer:
+          "Oui. La qualité de service (QoS) donne la priorité aux flux voix et visio sur le réseau, ce qui élimine les coupures et la latence lors des appels, même quand la bande passante est sollicitée par d'autres usages.",
       },
     ],
   },
@@ -503,6 +591,7 @@ export const NETWORK_SERVICES: NetworkService[] = [
       "Des équipements à jour et mieux protégés",
       "Un budget informatique prévisible",
       "Une équipe qui connaît votre réseau et intervient vite",
+      "Des rapports mensuels sur l'état de santé de votre infrastructure",
     ],
     faq: [
       {
@@ -529,6 +618,16 @@ export const NETWORK_SERVICES: NetworkService[] = [
         question: "La supervision fonctionne-t-elle 24 heures sur 24 ?",
         answer:
           "Oui. Nos outils de supervision surveillent vos équipements en continu et envoient des alertes automatiques dès qu'un seuil critique est atteint, y compris la nuit et le week-end.",
+      },
+      {
+        question: "Quel est le délai d'intervention en cas de panne réseau à Abidjan ?",
+        answer:
+          "En fonction de votre contrat, nous intervenons sous quelques heures pour les pannes critiques. De nombreux incidents sont résolus à distance en moins d'une heure grâce à nos outils de supervision et d'accès à distance.",
+      },
+      {
+        question: "La maintenance réseau inclut-elle la mise à jour des équipements ?",
+        answer:
+          "Oui. Les mises à jour de firmwares et les correctifs de sécurité font partie de la maintenance préventive. Nous planifions les mises à jour en dehors des heures de production pour éviter toute interruption.",
       },
     ],
   },

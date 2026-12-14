@@ -29,6 +29,7 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Des appels internes gratuits entre tous vos sites",
       "Une joignabilité au bureau, en télétravail et en déplacement",
       "Une solution qui évolue avec vos effectifs",
+      "Un numéro professionnel accessible depuis le bureau, le domicile ou en déplacement",
     ],
     faq: [
       {
@@ -55,6 +56,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Peut-on intégrer la téléphonie IP avec un CRM ou un logiciel métier ?",
         answer:
           "Oui. La plupart des IPBX modernes proposent des connecteurs qui permettent d'afficher la fiche client à la réception d'un appel, de lancer un appel depuis le logiciel ou de remonter des statistiques dans vos outils de suivi.",
+      },
+      {
+        question: "Combien coûte la téléphonie IP par rapport à la téléphonie classique à Abidjan ?",
+        answer:
+          "Les appels internes entre sites sont gratuits et les abonnements SIP coûtent moins cher que les lignes traditionnelles. En moyenne, les entreprises à Abidjan réduisent leur facture télécom de 30 à 60 % après le passage à la VoIP.",
+      },
+      {
+        question: "Peut-on utiliser un softphone sur ordinateur ou mobile en Côte d'Ivoire ?",
+        answer:
+          "Oui. Un softphone transforme votre ordinateur ou smartphone en poste téléphonique avec votre numéro professionnel. C'est idéal pour le télétravail ou les déplacements. Nous configurons l'application et la sécurisons.",
       },
     ],
   },
@@ -87,6 +98,7 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Une sécurité renforcée contre les appels frauduleux",
       "Des mises à jour et ajouts de postes sans intervention physique",
       "Un historique complet des appels pour le suivi d'activité",
+      "Une migration progressive depuis votre ancien standard, sans interruption du service téléphonique",
     ],
     faq: [
       {
@@ -113,6 +125,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Combien de temps dure l'installation d'un IPBX ?",
         answer:
           "Pour une entreprise de 10 à 50 postes, l'installation complète prend en général deux à cinq jours, incluant la configuration, les tests et la formation. La bascule est planifiée pour éviter toute interruption du service téléphonique.",
+      },
+      {
+        question: "Quel IPBX choisir pour une entreprise à Abidjan : 3CX ou Asterisk ?",
+        answer:
+          "3CX offre une interface graphique simple et des applications mobiles intégrées, idéal pour les entreprises qui veulent une gestion autonome. Asterisk est plus flexible et personnalisable, adapté aux projets sur mesure. Nous vous conseillons selon vos besoins et votre budget.",
+      },
+      {
+        question: "Assurez-vous la maintenance de l'IPBX après l'installation ?",
+        answer:
+          "Oui. Nous proposons un contrat de maintenance incluant les mises à jour, la supervision, l'ajout de postes et l'assistance en cas de problème. Votre standard téléphonique reste opérationnel en permanence.",
       },
     ],
   },
@@ -145,6 +167,7 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Des indicateurs pour piloter votre accueil",
       "Une flexibilité totale : ajout de services, de messages et de renvois en quelques clics",
       "Un accueil maintenu même en dehors des heures de bureau",
+      "Des statistiques détaillées pour mesurer la performance de votre accueil téléphonique",
     ],
     faq: [
       {
@@ -171,6 +194,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Combien d'appels simultanés le standard peut-il gérer ?",
         answer:
           "Le nombre d'appels simultanés dépend du nombre de lignes SIP et de la capacité de votre accès Internet. Nous dimensionnons le système pour absorber vos pics d'appels sans qu'aucun appelant ne reçoive de tonalité occupée.",
+      },
+      {
+        question: "Peut-on personnaliser le message d'accueil du standard en plusieurs langues ?",
+        answer:
+          "Oui. Nous configurons des messages d'accueil en français, anglais ou toute autre langue souhaitée, avec un enregistrement studio professionnel ou un message que vous enregistrez vous-même depuis l'interface d'administration.",
+      },
+      {
+        question: "Le standard téléphonique IP convient-il à un cabinet médical ou juridique à Abidjan ?",
+        answer:
+          "Oui. Le standard IP gère les prises de rendez-vous, les renvois vers les praticiens de garde, la messagerie vocale personnalisée et les horaires de consultation. Les appels manqués sont notifiés par e-mail pour ne perdre aucun patient ou client.",
       },
     ],
   },
@@ -202,6 +235,7 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Des postes alimentés et installés simplement",
       "Une voix protégée même quand le réseau est chargé",
       "Un réseau prêt à absorber la croissance du nombre de postes",
+      "Un diagnostic réseau complet avant la migration pour éviter les mauvaises surprises",
     ],
     faq: [
       {
@@ -228,6 +262,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Faut-il refaire le réseau avant de passer à la VoIP ?",
         answer:
           "Pas toujours. Un audit préalable permet de savoir si votre câblage et vos switchs actuels supportent la voix. Dans de nombreux cas, des ajustements de configuration suffisent sans remplacement matériel.",
+      },
+      {
+        question: "Comment prioriser la voix sur le réseau d'une entreprise à Abidjan ?",
+        answer:
+          "Nous configurons la qualité de service (QoS) sur vos switchs et votre routeur pour que les paquets voix passent en priorité, même lorsque le réseau est chargé par les téléchargements ou la navigation web. Le résultat : des appels clairs en permanence.",
+      },
+      {
+        question: "Peut-on alimenter les téléphones IP sans prise électrique à côté de chaque bureau ?",
+        answer:
+          "Oui. Les switchs PoE (Power over Ethernet) alimentent les téléphones IP directement par le câble réseau. Plus besoin de multiprise ou de bloc d'alimentation à chaque poste, ce qui simplifie l'installation et réduit le câblage.",
       },
     ],
   },
@@ -260,6 +304,7 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
       "Une autonomie importante des combinés",
       "Des combinés durcis disponibles pour les environnements exigeants (entrepôts, ateliers)",
       "Un déploiement rapide sans nouveau câblage de postes",
+      "Une qualité vocale dédiée, indépendante de la charge du réseau Wi-Fi",
     ],
     faq: [
       {
@@ -286,6 +331,16 @@ export const TELEPHONIE_SERVICES: NetworkService[] = [
         question: "Le DECT convient-il aux hôtels et cliniques ?",
         answer:
           "Oui, c'est l'un des usages les plus courants. Le personnel d'étage, de réception ou soignant reste joignable dans tout le bâtiment avec un combiné léger et une autonomie d'une journée complète.",
+      },
+      {
+        question: "Le DECT fonctionne-t-il dans les environnements bruyants comme les entrepôts à Abidjan ?",
+        answer:
+          "Oui. Des combinés DECT durcis et résistants à la poussière sont disponibles, avec un haut-parleur puissant et une alarme homme mort pour la sécurité du personnel. Ils sont conçus pour fonctionner dans les ateliers, entrepôts et environnements industriels.",
+      },
+      {
+        question: "Combien de combinés DECT peut-on utiliser simultanément ?",
+        answer:
+          "Chaque base DECT supporte un nombre défini d'appels simultanés (généralement 4 à 8 selon le modèle). En installant plusieurs bases multicellulaires, nous couvrons des dizaines voire des centaines de combinés sur un même site.",
       },
     ],
   },

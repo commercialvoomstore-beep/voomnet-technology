@@ -29,6 +29,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une évacuation plus rapide des occupants",
       "Un système documenté, prêt pour les contrôles",
       "Un coût maîtrisé grâce à un dimensionnement adapté à chaque bâtiment",
+      "Un dossier d'installation complet pour vos assureurs et vos contrôles de conformité",
     ],
     faq: [
       {
@@ -55,6 +56,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Un bureau de 200 m² a-t-il besoin d'une détection incendie ?",
         answer:
           "Même un petit local peut être concerné selon son activité et son classement. Un système compact avec quelques détecteurs et une centrale suffit souvent, pour un investissement modéré et une sécurité réelle.",
+      },
+      {
+        question: "Installez-vous la détection incendie dans les hôtels et résidences à Abidjan ?",
+        answer:
+          "Oui. Les hôtels, résidences meublées et auberges sont parmi les établissements les plus équipés. Nous installons des systèmes couvrant les chambres, les couloirs, les cuisines et les espaces communs, avec des alertes adaptées à chaque zone.",
+      },
+      {
+        question: "Le système de détection incendie peut-il alerter les pompiers automatiquement ?",
+        answer:
+          "Oui. La centrale peut être équipée d'un transmetteur téléphonique ou GSM qui envoie automatiquement une alerte au responsable sécurité, au gardien ou au centre de secours, même en dehors des heures d'ouverture.",
       },
     ],
   },
@@ -86,6 +97,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une surveillance permanente de l'état du système",
       "Une évacuation déclenchée sans délai",
       "Une extension possible au fil de la croissance du bâtiment",
+      "Une formation du personnel incluse pour une réaction efficace en cas d'alarme",
     ],
     faq: [
       {
@@ -112,6 +124,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Combien de zones peut gérer une centrale ?",
         answer:
           "Cela dépend du modèle. Une centrale conventionnelle gère généralement de 2 à 32 zones, une adressable peut surveiller plusieurs centaines de points. Nous dimensionnons selon la taille et la configuration de votre bâtiment.",
+      },
+      {
+        question: "Peut-on moderniser une ancienne centrale incendie à Abidjan ?",
+        answer:
+          "Oui. Nous réalisons un diagnostic de votre installation existante et proposons le remplacement de la centrale en conservant le câblage et les détecteurs compatibles, ce qui réduit le coût et la durée de l'intervention.",
+      },
+      {
+        question: "La centrale incendie peut-elle commander la fermeture automatique des portes coupe-feu ?",
+        answer:
+          "Oui. Les centrales modernes peuvent piloter des asservissements : fermeture des portes coupe-feu, coupure de la ventilation, déverrouillage des issues de secours. Nous programmons ces actions selon le plan de sécurité de votre bâtiment.",
       },
     ],
   },
@@ -143,6 +165,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une couverture adaptée à chaque local",
       "Un entretien simple et régulier",
       "Une technologie éprouvée compatible avec toutes les centrales du marché",
+      "Un remplacement rapide des détecteurs en fin de vie pour maintenir la conformité",
     ],
     faq: [
       {
@@ -169,6 +192,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Le détecteur de fumée se déclenche-t-il avec la poussière ?",
         answer:
           "Un détecteur encrassé peut provoquer des fausses alarmes. C'est pourquoi un nettoyage et un test périodiques font partie de la maintenance. Dans les locaux très poussiéreux, nous installons plutôt des détecteurs thermiques.",
+      },
+      {
+        question: "Combien de détecteurs de fumée faut-il pour un open space à Abidjan ?",
+        answer:
+          "Le nombre dépend de la surface et de la hauteur sous plafond. En règle générale, un détecteur couvre environ 60 à 80 m² dans un bureau standard. Nous effectuons un calcul précis lors de la visite technique.",
+      },
+      {
+        question: "Les détecteurs de fumée sont-ils obligatoires dans les bureaux en Côte d'Ivoire ?",
+        answer:
+          "Les exigences varient selon le type d'établissement et son activité. Votre assureur ou votre bureau de contrôle peut confirmer les obligations applicables. Dans tous les cas, un système de détection protège vos collaborateurs et vos biens.",
       },
     ],
   },
@@ -200,6 +233,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "La fin des fausses alarmes en cuisine ou en atelier",
       "Une couverture complète du bâtiment avec les détecteurs de fumée",
       "Un fonctionnement fiable même dans les environnements chauds et humides d'Abidjan",
+      "Un choix de seuils adapté à chaque local pour zéro fausse alarme",
     ],
     faq: [
       {
@@ -226,6 +260,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Combien de détecteurs thermiques faut-il dans une cuisine collective ?",
         answer:
           "Cela dépend de la surface et de la configuration. Nous effectuons un calcul précis pour garantir que chaque zone est couverte, sans angle mort ni faux déclenchement.",
+      },
+      {
+        question: "Le détecteur thermique convient-il pour un parking couvert à Abidjan ?",
+        answer:
+          "Oui. Les parkings couverts sont exposés aux gaz d'échappement qui déclencheraient un détecteur de fumée. Le détecteur thermique y est plus adapté, car il réagit uniquement à l'élévation de température.",
+      },
+      {
+        question: "Peut-on combiner détecteurs thermiques et détecteurs de fumée dans un même bâtiment ?",
+        answer:
+          "Oui, c'est même recommandé. Les détecteurs de fumée protègent les bureaux et couloirs, tandis que les détecteurs thermiques couvrent les cuisines, chaufferies et ateliers. Les deux types se raccordent à la même centrale incendie.",
       },
     ],
   },
@@ -257,6 +301,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Des boîtiers faciles à trouver en situation d'urgence",
       "Un réarmement rapide après un essai ou une fausse manœuvre",
       "Un coût unitaire faible pour une protection accessible à tous les bâtiments",
+      "Une signalisation conforme aux normes pour une identification immédiate en cas d'urgence",
     ],
     faq: [
       {
@@ -283,6 +328,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Le personnel doit-il être formé à l'utilisation du déclencheur ?",
         answer:
           "Oui, une formation courte suffit. Les occupants doivent savoir localiser les boîtiers et les utiliser. Nous intégrons cette sensibilisation lors de la mise en service ou des exercices d'évacuation.",
+      },
+      {
+        question: "Combien de déclencheurs manuels faut-il dans un immeuble de bureaux à Abidjan ?",
+        answer:
+          "Un déclencheur manuel est placé à chaque sortie de niveau, près des escaliers et sur les principaux chemins d'évacuation. Le nombre exact dépend du plan du bâtiment ; nous le déterminons lors de l'étude de sécurité.",
+      },
+      {
+        question: "Le déclencheur manuel peut-il être utilisé par n'importe qui ?",
+        answer:
+          "Oui, c'est son principe : toute personne témoin d'un départ de feu peut déclencher l'alarme en appuyant sur le boîtier, sans formation technique. Le geste est intuitif et les boîtiers sont signalés par une couleur rouge vif.",
       },
     ],
   },
@@ -314,6 +369,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Une évacuation plus rapide et mieux organisée",
       "Une solution adaptée aux environnements bruyants",
       "Une conformité renforcée pour les établissements recevant du public",
+      "Un dimensionnement précis pour que chaque local soit couvert, des bureaux aux sanitaires",
     ],
     faq: [
       {
@@ -340,6 +396,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Peut-on intégrer l'alarme incendie à un système de sonorisation ?",
         answer:
           "Oui, dans certains établissements comme les hôtels ou les centres commerciaux, le message d'évacuation peut être diffusé via la sonorisation. Nous configurons la priorité du signal incendie sur tout autre message audio.",
+      },
+      {
+        question: "Les sirènes d'alarme incendie sont-elles suffisamment puissantes pour un entrepôt ?",
+        answer:
+          "Oui. Nous dimensionnons la puissance et le nombre de diffuseurs selon la surface et le niveau de bruit ambiant. Dans un entrepôt bruyant, nous ajoutons des flashs lumineux pour compléter le signal sonore.",
+      },
+      {
+        question: "Quelle est la différence entre une alarme incendie et une alarme anti-intrusion ?",
+        answer:
+          "L'alarme incendie est un système dédié à la détection de feu et à l'évacuation, avec un signal sonore spécifique. Elle est totalement indépendante de l'alarme anti-intrusion. Les deux systèmes peuvent coexister et être gérés séparément.",
       },
     ],
   },
@@ -371,6 +437,7 @@ export const INCENDIE_SERVICES: NetworkService[] = [
       "Des interventions tracées et documentées",
       "Moins de fausses alarmes grâce à des détecteurs entretenus",
       "Un historique des interventions utile pour les assureurs et les bureaux de contrôle",
+      "Une reprise possible de systèmes installés par d'autres prestataires, après un état des lieux complet",
     ],
     faq: [
       {
@@ -397,6 +464,16 @@ export const INCENDIE_SERVICES: NetworkService[] = [
         question: "Que comprend une visite de maintenance type ?",
         answer:
           "Nous vérifions la centrale et ses batteries, testons chaque détecteur et déclencheur, contrôlons les sirènes, nettoyons les appareils encrassés et dressons un rapport détaillé avec les éventuels remplacements à prévoir.",
+      },
+      {
+        question: "Proposez-vous des contrats de maintenance incendie à Abidjan ?",
+        answer:
+          "Oui. Nous proposons des contrats annuels ou pluriannuels avec une ou plusieurs visites par an, selon les exigences de votre assureur. Chaque visite donne lieu à un rapport utilisable pour vos contrôles de conformité.",
+      },
+      {
+        question: "Pouvez-vous reprendre la maintenance d'un système incendie que vous n'avez pas installé ?",
+        answer:
+          "Oui. Nous commençons par un état des lieux complet : vérification de chaque élément, identification des défauts et des pièces à remplacer. Ensuite, nous assurons la maintenance courante et les interventions de dépannage.",
       },
     ],
   },

@@ -29,6 +29,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Des données centralisées et protégées",
       "Une installation propre et documentée",
       "Un accompagnement dans le choix entre serveur physique, cloud ou hybride",
+      "Un serveur opérationnel rapidement grâce à une installation clé en main",
     ],
     faq: [
       {
@@ -55,6 +56,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Quelle est la durée de vie moyenne d'un serveur d'entreprise ?",
         answer:
           "Un serveur professionnel dure généralement 4 à 6 ans. Au-delà, les pannes se multiplient et la garantie constructeur expire. Nous anticipons le renouvellement pour éviter les arrêts imprévus.",
+      },
+      {
+        question: "Quel budget prévoir pour un serveur d'entreprise à Abidjan ?",
+        answer:
+          "Le budget dépend du type de serveur (tour ou rack), de la puissance et du stockage requis. Nous proposons des solutions adaptées à chaque taille d'entreprise, avec un devis détaillé incluant le matériel, l'installation, l'onduleur et la mise en service.",
+      },
+      {
+        question: "Livrez-vous et installez-vous les serveurs partout en Côte d'Ivoire ?",
+        answer:
+          "Oui. Nous livrons et installons les serveurs à Abidjan et dans les principales villes de Côte d'Ivoire. L'installation inclut le montage physique, la configuration logicielle et la formation de votre équipe technique.",
       },
     ],
   },
@@ -86,6 +97,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Des serveurs protégés contre les failles connues",
       "Une équipe d'administrateurs sans recrutement interne",
       "Un budget prévisible grâce à un contrat mensuel ou annuel",
+      "Une réactivité garantie avec des délais d'intervention contractuels",
     ],
     faq: [
       {
@@ -112,6 +124,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Pouvez-vous administrer un seul serveur ou faut-il un parc complet ?",
         answer:
           "Nous nous adaptons à votre situation. Que vous ayez un seul serveur ou une dizaine, nous proposons un niveau de service adapté à la taille de votre infrastructure.",
+      },
+      {
+        question: "Comment surveillez-vous les serveurs de vos clients à Abidjan ?",
+        answer:
+          "Nous utilisons des outils de supervision qui remontent des alertes en temps réel : espace disque, charge processeur, état des services et tentatives d'accès suspectes. Cette surveillance proactive permet d'intervenir avant que l'incident ne touche les utilisateurs.",
+      },
+      {
+        question: "Quel est le délai d'intervention en cas de panne serveur ?",
+        answer:
+          "Selon votre contrat, nous intervenons à distance dans l'heure et sur site à Abidjan sous quelques heures. Les incidents critiques sont traités en priorité, y compris en dehors des heures de bureau.",
       },
     ],
   },
@@ -143,6 +165,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Des règles de sécurité appliquées partout",
       "Un environnement Microsoft cohérent du poste au cloud",
       "Un départ de collaborateur géré en quelques clics grâce à l'annuaire centralisé",
+      "Une politique de mot de passe et de verrouillage appliquée automatiquement à tous les postes",
     ],
     faq: [
       {
@@ -169,6 +192,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Peut-on utiliser Active Directory avec Microsoft 365 ?",
         answer:
           "Oui, la synchronisation Azure AD Connect permet aux collaborateurs d'utiliser le même identifiant pour le réseau local et les services cloud Microsoft 365, simplifiant la gestion quotidienne.",
+      },
+      {
+        question: "Active Directory est-il nécessaire pour une PME de 10 postes à Abidjan ?",
+        answer:
+          "Dès 10 postes, l'Active Directory simplifie considérablement la gestion : un seul compte par utilisateur, des droits d'accès centralisés et la possibilité de bloquer tous les accès d'un collaborateur en un clic. C'est un investissement vite rentabilisé en temps d'administration.",
+      },
+      {
+        question: "Pouvez-vous reprendre la gestion d'un serveur Windows existant ?",
+        answer:
+          "Oui. Nous auditons votre serveur Windows existant, documentons la configuration en place, corrigeons les problèmes identifiés et prenons en charge l'administration courante, que nous l'ayons installé ou non.",
       },
     ],
   },
@@ -200,6 +233,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Des coûts de licence réduits",
       "Une sécurité renforcée dès l'installation",
       "Un large écosystème de logiciels open source pour tous les besoins métiers",
+      "Une consommation de ressources optimisée pour des performances élevées même sur du matériel modeste",
     ],
     faq: [
       {
@@ -226,6 +260,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Administrez-vous des conteneurs Docker ?",
         answer:
           "Oui. Nous déployons et gérons des applications conteneurisées sur vos serveurs Linux, avec supervision, mises à jour et sauvegardes adaptées à cet environnement.",
+      },
+      {
+        question: "Quel serveur Linux choisir pour héberger un site web à Abidjan ?",
+        answer:
+          "Pour un site web d'entreprise, nous recommandons Ubuntu Server ou Debian, avec un serveur web Nginx ou Apache, un certificat SSL et une sauvegarde automatique. Nous dimensionnons le serveur selon le trafic attendu et le type d'application.",
+      },
+      {
+        question: "Proposez-vous la maintenance de serveurs Linux existants ?",
+        answer:
+          "Oui. Nous prenons en charge la maintenance de serveurs Linux que nous n'avons pas installés : mises à jour de sécurité, supervision, résolution d'incidents et optimisation des performances.",
       },
     ],
   },
@@ -257,6 +301,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "De nouveaux serveurs disponibles en quelques minutes",
       "Une reprise plus rapide après une panne",
       "Une isolation entre les services qui renforce la sécurité",
+      "Une réduction significative de la consommation électrique et de la climatisation en salle serveur",
     ],
     faq: [
       {
@@ -283,6 +328,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Faut-il un serveur puissant pour virtualiser ?",
         answer:
           "Le serveur doit avoir assez de mémoire et de processeur pour héberger toutes les machines virtuelles prévues. Nous dimensionnons le matériel avec une marge de croissance pour éviter de saturer l'hôte.",
+      },
+      {
+        question: "La virtualisation est-elle adaptée aux entreprises en Côte d'Ivoire ?",
+        answer:
+          "Oui. La virtualisation réduit le nombre de machines physiques et donc la consommation électrique, un avantage important face aux coûts énergétiques. Elle simplifie aussi la sauvegarde et la reprise après sinistre, essentielles dans un contexte de coupures de courant fréquentes.",
+      },
+      {
+        question: "Peut-on virtualiser un serveur sans interruption de service ?",
+        answer:
+          "La conversion d'un serveur physique en machine virtuelle nécessite un arrêt planifié, mais de courte durée. Nous planifions la bascule en dehors des heures de production pour minimiser l'impact sur votre activité.",
       },
     ],
   },
@@ -314,6 +369,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Une panne de disque sans perte de données",
       "Une solution économique et simple à administrer",
       "Un accès à vos fichiers depuis l'extérieur, en toute sécurité",
+      "Une mise en place rapide sans compétences techniques internes requises",
     ],
     faq: [
       {
@@ -340,6 +396,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Quelle capacité de stockage choisir pour mon NAS ?",
         answer:
           "Nous estimons le volume actuel de vos fichiers et la croissance prévisible sur 3 à 5 ans. Nous recommandons aussi de prévoir un espace supplémentaire pour les sauvegardes locales des postes et serveurs.",
+      },
+      {
+        question: "Quelle marque de NAS recommandez-vous pour une entreprise à Abidjan ?",
+        answer:
+          "Nous travaillons principalement avec Synology et QNAP, qui offrent une interface simple, des applications intégrées et une fiabilité éprouvée. Le choix dépend du nombre d'utilisateurs, du volume de données et des fonctionnalités souhaitées.",
+      },
+      {
+        question: "Le NAS fonctionne-t-il en cas de coupure de courant ?",
+        answer:
+          "Sans onduleur, le NAS s'éteint à la coupure. Nous connectons systématiquement le NAS à un onduleur qui lui laisse le temps de s'arrêter proprement, protégeant ainsi les données et les disques contre la corruption.",
       },
     ],
   },
@@ -371,6 +437,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Une protection efficace contre les rançongiciels",
       "Des sauvegardes vérifiées, pas seulement lancées",
       "Une restauration possible en quelques heures, pas en quelques jours",
+      "Des rapports de sauvegarde réguliers pour une visibilité complète sur la protection de vos données",
     ],
     faq: [
       {
@@ -397,6 +464,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Comment protéger les sauvegardes contre les rançongiciels ?",
         answer:
           "Nous mettons en place au moins une copie immuable, c'est-à-dire non modifiable pendant une durée définie, et une copie hors ligne ou hors réseau. Un rançongiciel ne peut pas chiffrer ce qu'il ne peut pas atteindre.",
+      },
+      {
+        question: "Sauvegardez-vous les données des entreprises à Abidjan vers le cloud ?",
+        answer:
+          "Oui. Nous configurons une copie externalisée de vos données vers un cloud sécurisé, en complément de la sauvegarde locale. Cette copie hors site protège vos données même en cas de sinistre dans vos locaux (incendie, inondation, vol).",
+      },
+      {
+        question: "Comment vérifiez-vous que les sauvegardes fonctionnent correctement ?",
+        answer:
+          "Nous effectuons des tests de restauration réguliers et vous remettons un rapport. Un test de restauration est la seule façon de confirmer que vos sauvegardes sont réellement exploitables le jour où vous en avez besoin.",
       },
     ],
   },
@@ -428,6 +505,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Une reprise plus rapide en cas d'incident",
       "Des équipes capables de repérer les tentatives d'arnaque",
       "Une conformité renforcée avec les bonnes pratiques de sécurité informatique",
+      "Une sensibilisation des collaborateurs qui transforme chaque employé en première ligne de défense",
     ],
     faq: [
       {
@@ -454,6 +532,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Que comprend un audit de cybersécurité ?",
         answer:
           "Nous examinons vos mots de passe, vos mises à jour, vos sauvegardes, la configuration du réseau et des postes, les accès à distance et la sensibilisation de vos équipes. Vous recevez un rapport avec les actions prioritaires classées par niveau de risque.",
+      },
+      {
+        question: "Proposez-vous des formations en cybersécurité pour les employés à Abidjan ?",
+        answer:
+          "Oui. Nous organisons des sessions de sensibilisation adaptées à vos équipes : reconnaissance des e-mails de hameçonnage, bonnes pratiques de mot de passe, réflexes en cas de comportement suspect. La formation des utilisateurs est l'un des leviers les plus efficaces pour réduire les risques.",
+      },
+      {
+        question: "Comment protéger une entreprise contre les rançongiciels en Côte d'Ivoire ?",
+        answer:
+          "La protection repose sur plusieurs couches : antivirus de nouvelle génération (EDR) sur chaque poste, sauvegardes immuables, filtrage des e-mails, mises à jour systématiques et sensibilisation des utilisateurs. Nous mettons en place l'ensemble et vérifions régulièrement que chaque couche fonctionne.",
       },
     ],
   },
@@ -485,6 +573,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Une propagation limitée en cas d'infection interne",
       "Une visibilité sur l'usage d'Internet dans l'entreprise",
       "Une journalisation complète pour analyser les incidents de sécurité",
+      "Un contrôle précis de la bande passante pour optimiser les performances des applications métiers",
     ],
     faq: [
       {
@@ -511,6 +600,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Le firewall peut-il bloquer les réseaux sociaux pendant les heures de travail ?",
         answer:
           "Oui. Le filtrage web permet de restreindre ou bloquer des catégories de sites par groupe d'utilisateurs ou par horaire, selon la politique de votre entreprise.",
+      },
+      {
+        question: "Quelles marques de firewall installez-vous à Abidjan ?",
+        answer:
+          "Nous travaillons avec les principaux fabricants de firewalls d'entreprise : Fortinet, Sophos, WatchGuard et pfSense. Le choix dépend de votre débit Internet, du nombre d'utilisateurs et des fonctionnalités requises. Nous vous conseillons la solution la plus adaptée à votre budget.",
+      },
+      {
+        question: "Faut-il remplacer le firewall régulièrement ?",
+        answer:
+          "Un firewall matériel dure en général 5 à 7 ans. Au-delà, les performances ne suivent plus les débits actuels et les mises à jour de sécurité s'arrêtent. Nous anticipons le renouvellement pour maintenir votre réseau protégé.",
       },
     ],
   },
@@ -542,6 +641,7 @@ export const SERVEURS_SERVICES: NetworkService[] = [
       "Des accès révocables instantanément",
       "Aucun service interne exposé directement sur Internet",
       "Une traçabilité complète de toutes les connexions distantes",
+      "Une compatibilité avec tous les appareils : ordinateurs, tablettes et smartphones",
     ],
     faq: [
       {
@@ -568,6 +668,16 @@ export const SERVEURS_SERVICES: NetworkService[] = [
         question: "Comment gérer les accès VPN quand un collaborateur quitte l'entreprise ?",
         answer:
           "Son compte VPN est désactivé immédiatement. Avec un annuaire centralisé comme Active Directory, la suppression de son compte coupe tous ses accès réseau en une seule action.",
+      },
+      {
+        question: "Le VPN fonctionne-t-il bien avec les connexions Internet en Côte d'Ivoire ?",
+        answer:
+          "Oui. Le VPN ajoute un léger surcoût de chiffrement, mais il reste fluide sur une connexion fibre ou 4G. Pour les sites avec un débit limité, nous optimisons la configuration pour prioriser les applications essentielles dans le tunnel VPN.",
+      },
+      {
+        question: "Peut-on utiliser un VPN d'entreprise sur un smartphone à Abidjan ?",
+        answer:
+          "Oui. Nous configurons le VPN sur les smartphones iOS et Android de vos collaborateurs. Ils accèdent aux mêmes ressources internes que depuis un ordinateur au bureau, avec la même authentification sécurisée.",
       },
     ],
   },

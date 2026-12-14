@@ -30,6 +30,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Des images nettes de jour comme de nuit",
       "Une installation propre, discrète et durable",
       "Un seul interlocuteur de l'étude à la mise en service",
+      "Un devis gratuit avec plan d'implantation détaillé sous 48h",
     ],
     faq: [
       {
@@ -56,6 +57,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Peut-on recevoir une alerte sur son téléphone en cas d'intrusion ?",
         answer:
           "Oui. Les caméras avec détection intelligente envoient des notifications sur votre smartphone dès qu'un mouvement ou une présence est détecté dans une zone définie, avec un extrait vidéo pour vérifier immédiatement.",
+      },
+      {
+        question: "Quel est le délai d'installation d'un système de vidéosurveillance à Abidjan ?",
+        answer:
+          "Pour un site standard (bureau ou commerce), l'installation prend 1 à 2 jours après la visite technique. Les grands sites (entrepôts, usines) peuvent nécessiter 3 à 5 jours selon le nombre de caméras et la complexité du câblage.",
+      },
+      {
+        question: "Proposez-vous un devis gratuit pour l'installation de caméras à Abidjan ?",
+        answer:
+          "Oui. Nous réalisons une visite technique gratuite de vos locaux à Abidjan et dans toute la Côte d'Ivoire, suivie d'un devis détaillé sous 48 heures avec le plan d'implantation des caméras.",
       },
     ],
   },
@@ -87,6 +98,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Moins de fausses alertes grâce à la détection intelligente",
       "Une installation simplifiée avec un seul câble par caméra",
       "Un large choix de modèles adaptés à chaque environnement (intérieur, extérieur, anti-vandalisme)",
+      "Une évolutivité simple : ajoutez des caméras sans changer l'infrastructure",
     ],
     faq: [
       {
@@ -113,6 +125,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Les caméras résistent-elles à la chaleur et à la poussière d'Abidjan ?",
         answer:
           "Oui. Nous sélectionnons des modèles avec un indice de protection IP66 ou IP67, conçus pour fonctionner sous forte chaleur, pluie et poussière. L'étanchéité des boîtiers est vérifiée à chaque visite de maintenance.",
+      },
+      {
+        question: "Combien coûte une caméra IP professionnelle à Abidjan ?",
+        answer:
+          "Le prix dépend de la résolution, des fonctions (PTZ, vision nocturne couleur, détection IA) et de la marque. Nous proposons des caméras IP adaptées à chaque budget d'entreprise, avec un devis détaillé incluant la pose et la configuration.",
+      },
+      {
+        question: "Peut-on ajouter des caméras IP à un système existant ?",
+        answer:
+          "Oui. Les caméras IP s'ajoutent facilement sur un réseau existant, à condition que le NVR et le switch PoE disposent de ports libres. Nous vérifions la compatibilité et intégrons les nouvelles caméras à votre système en place.",
       },
     ],
   },
@@ -145,6 +167,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Un accès aux images réservé aux personnes autorisées",
       "Une alerte automatique en cas de défaillance d'un disque",
       "Un enregistrement qui continue même en cas de coupure Internet",
+      "Un accès distant sécurisé aux enregistrements depuis smartphone ou PC",
     ],
     faq: [
       {
@@ -171,6 +194,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Où installer le NVR pour le protéger ?",
         answer:
           "L'enregistreur doit être placé dans un local fermé à clé, ventilé et protégé par un onduleur. En entreprise, la baie informatique ou le local technique est l'emplacement idéal. Nous le mettons hors de portée pour éviter tout vol ou sabotage.",
+      },
+      {
+        question: "Quel NVR choisir pour 16 caméras ou plus à Abidjan ?",
+        answer:
+          "Pour 16 caméras et plus, nous recommandons un NVR professionnel avec au moins 2 baies de disques pour la redondance. Nous dimensionnons la capacité selon la résolution de vos caméras et la durée de conservation souhaitée, et installons le tout en baie informatique.",
+      },
+      {
+        question: "Peut-on accéder aux enregistrements du NVR à distance depuis Abidjan ?",
+        answer:
+          "Oui. Le NVR est accessible via une application mobile ou un navigateur web, de façon sécurisée. Vous pouvez relire les enregistrements, exporter des séquences et recevoir des alertes où que vous soyez.",
       },
     ],
   },
@@ -202,6 +235,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Une vision de tous vos sites depuis un même écran",
       "Moins de déplacements pour vérifier une situation",
       "Des alertes ciblées qui réduisent les rondes inutiles",
+      "Un accès fluide en 4G depuis votre smartphone, même en déplacement",
     ],
     faq: [
       {
@@ -228,6 +262,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Peut-on programmer des alertes uniquement la nuit ou le week-end ?",
         answer:
           "Oui. Les plages horaires de détection et de notification sont entièrement paramétrables. Vous recevez des alertes uniquement aux moments où vos locaux doivent être vides, sans être dérangé pendant les heures de travail.",
+      },
+      {
+        question: "Quelle application mobile utiliser pour surveiller ses caméras à Abidjan ?",
+        answer:
+          "L'application dépend de la marque de votre NVR (Hik-Connect, DMSS, Reolink, etc.). Nous installons et configurons l'application sur votre smartphone lors de la mise en service, avec un accès sécurisé et des notifications paramétrées.",
+      },
+      {
+        question: "La surveillance à distance fonctionne-t-elle avec une connexion 4G en Côte d'Ivoire ?",
+        answer:
+          "Oui. L'accès à distance fonctionne en 4G depuis votre smartphone. Nous optimisons la qualité du flux vidéo pour qu'il reste fluide même sur un réseau mobile, tout en conservant l'enregistrement en haute qualité sur le NVR local.",
       },
     ],
   },
@@ -259,6 +303,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Des preuves exploitables en cas d'incident",
       "Un système respectueux de la vie privée de vos collaborateurs",
       "Une intégration possible avec le contrôle d'accès et l'alarme anti-intrusion",
+      "Des solutions adaptées à chaque secteur : commerce, hôtel, industrie, résidence",
     ],
     faq: [
       {
@@ -285,6 +330,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Peut-on intégrer la vidéosurveillance à notre système d'alarme ?",
         answer:
           "Oui. Les caméras peuvent déclencher l'alarme sur détection d'intrusion, et inversement, une levée de doute vidéo permet de vérifier visuellement une alerte avant d'envoyer une intervention. Nous concevons les deux systèmes pour fonctionner ensemble.",
+      },
+      {
+        question: "Quelles marques de caméras professionnelles installez-vous à Abidjan ?",
+        answer:
+          "Nous travaillons avec des marques reconnues dans la vidéosurveillance professionnelle (Hikvision, Dahua, Axis, etc.), sélectionnées pour leur fiabilité dans les conditions climatiques d'Abidjan. Le choix dépend de vos besoins et de votre budget.",
+      },
+      {
+        question: "Installez-vous des caméras pour les hôtels et résidences à Abidjan ?",
+        answer:
+          "Oui. Nous concevons des systèmes adaptés aux hôtels, résidences et copropriétés : surveillance des accès, parkings, couloirs et espaces communs, avec un accès centralisé pour le responsable de sécurité et le respect de la vie privée des résidents.",
       },
     ],
   },
@@ -316,6 +371,7 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
       "Un système protégé contre les failles de sécurité",
       "Une durée de vie prolongée de vos équipements",
       "Un budget de maintenance prévisible grâce au contrat annuel",
+      "Une reprise de maintenance possible même sur les systèmes installés par d'autres",
     ],
     faq: [
       {
@@ -342,6 +398,16 @@ export const VIDEOSURVEILLANCE_SERVICES: NetworkService[] = [
         question: "Que comprend une visite de maintenance préventive ?",
         answer:
           "Chaque visite inclut le nettoyage des caméras, la vérification des angles, de la vision nocturne, de l'enregistrement, de l'état des disques, de l'onduleur et des accès à distance. Un rapport vous est remis avec les éventuelles recommandations.",
+      },
+      {
+        question: "Combien coûte un contrat de maintenance vidéosurveillance à Abidjan ?",
+        answer:
+          "Le tarif dépend du nombre de caméras, de la fréquence des visites et du niveau de service (préventif seul ou avec dépannage inclus). Nous établissons un devis personnalisé après un état des lieux de votre installation.",
+      },
+      {
+        question: "Que faire si mes caméras ont été installées par un autre prestataire qui ne répond plus ?",
+        answer:
+          "Nous prenons en charge la maintenance de systèmes installés par d'autres entreprises à Abidjan. Nous réalisons un audit complet, récupérons les accès administrateur et remettons votre système en état de marche avant de proposer un contrat de suivi.",
       },
     ],
   },
