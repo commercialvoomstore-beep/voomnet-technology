@@ -29,6 +29,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Des alertes immédiates sur votre téléphone",
       "Très peu de fausses alarmes grâce à un réglage soigné",
       "Un fonctionnement maintenu même en cas de coupure de courant ou d'Internet",
+      "Une installation rapide et propre, sans interruption de votre activité à Abidjan",
     ],
     faq: [
       {
@@ -55,6 +56,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         question: "Proposez-vous un contrat de maintenance pour l'alarme ?",
         answer:
           "Oui. Un contrôle annuel permet de vérifier les détecteurs, les batteries, la transmission des alertes et le bon fonctionnement de la centrale. Cela garantit une protection fiable dans la durée.",
+      },
+      {
+        question: "Quel est le délai d'installation d'une alarme à Abidjan ?",
+        answer:
+          "Pour un local standard (bureau, commerce ou villa), l'installation prend généralement un à deux jours. Nous planifions l'intervention pour limiter la gêne et livrons le système prêt à fonctionner, avec formation des utilisateurs.",
+      },
+      {
+        question: "Quelles marques d'alarmes installez-vous à Abidjan ?",
+        answer:
+          "Nous travaillons avec des marques professionnelles reconnues (Ajax, Hikvision, Paradox, DSC, entre autres) et sélectionnons le matériel le mieux adapté à vos besoins et à votre budget.",
       },
     ],
   },
@@ -86,6 +97,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Une tranquillité d'esprit pendant vos déplacements",
       "Un système simple à utiliser pour toute la famille",
       "Une levée de doute vidéo depuis votre téléphone avant d'appeler la sécurité",
+      "Un système évolutif : ajoutez des détecteurs ou des caméras à tout moment",
     ],
     faq: [
       {
@@ -112,6 +124,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         question: "Comment fonctionne l'alerte sur smartphone ?",
         answer:
           "Dès qu'un détecteur se déclenche, la centrale envoie une notification instantanée sur votre téléphone via l'application. Vous pouvez voir quelle zone est concernée et, si des caméras sont installées, visionner en direct.",
+      },
+      {
+        question: "Combien coûte une alarme pour une villa à Abidjan ?",
+        answer:
+          "Le prix varie selon la taille de la villa, le nombre d'ouvertures et le type de détecteurs. Nous réalisons une visite gratuite et vous remettons un devis détaillé sous 48h, sans engagement.",
+      },
+      {
+        question: "L'alarme maison fonctionne-t-elle dans les quartiers avec des coupures fréquentes ?",
+        answer:
+          "Oui. La centrale dispose d'une batterie de secours qui maintient la protection pendant les coupures de courant, et le transmetteur GSM envoie les alertes même sans Internet. C'est un point essentiel pour les villas à Abidjan.",
       },
     ],
   },
@@ -143,6 +165,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Une traçabilité des mises en service et à l'arrêt",
       "Une réponse adaptée à chaque niveau de risque",
       "Une intégration possible avec la vidéosurveillance et le contrôle d'accès",
+      "Un système conforme aux exigences des assureurs pour la couverture de vos locaux professionnels",
     ],
     faq: [
       {
@@ -169,6 +192,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         question: "L'alarme fonctionne-t-elle si la ligne Internet est coupée ?",
         answer:
           "Oui. La centrale dispose d'un transmetteur GSM de secours qui envoie les alertes par le réseau mobile même en cas de coupure de la connexion Internet.",
+      },
+      {
+        question: "Peut-on installer une alarme dans un commerce à Abidjan ?",
+        answer:
+          "Oui. Les commerces (boutiques, pharmacies, supérettes, agences) sont parmi les locaux les plus équipés. Nous protégeons les accès, les réserves et les caisses, avec un bouton d'alerte silencieuse pour le personnel en cas de braquage.",
+      },
+      {
+        question: "L'alarme peut-elle être reliée à une société de sécurité privée ?",
+        answer:
+          "Oui. Nous configurons la transmission des alertes vers le centre de télésurveillance ou la société de gardiennage de votre choix. Vous recevez également les alertes sur votre téléphone en parallèle.",
       },
     ],
   },
@@ -200,6 +233,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Une couverture sans angle mort",
       "Moins de fausses alertes grâce à des détecteurs adaptés",
       "Des détecteurs sans fil disponibles pour les locaux difficiles à câbler",
+      "Un positionnement optimisé par nos techniciens pour éliminer les angles morts",
     ],
     faq: [
       {
@@ -226,6 +260,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         question: "Les détecteurs fonctionnent-ils dans un entrepôt climatisé ?",
         answer:
           "Oui, à condition de choisir des détecteurs adaptés. Les modèles double technologie résistent mieux aux variations de température et aux courants d'air que les infrarouges passifs seuls.",
+      },
+      {
+        question: "Peut-on ajouter des détecteurs à un système d'alarme existant ?",
+        answer:
+          "Oui. Si votre centrale le permet, nous ajoutons des détecteurs pour couvrir de nouvelles zones sans remplacer l'ensemble du système. C'est une solution courante lors d'un agrandissement de locaux.",
+      },
+      {
+        question: "Les détecteurs de mouvement fonctionnent-ils avec la chaleur d'Abidjan ?",
+        answer:
+          "Oui. Nous choisissons des détecteurs adaptés au climat tropical, avec des seuils de sensibilité calibrés pour les températures élevées. Les modèles double technologie sont particulièrement fiables dans ces conditions.",
       },
     ],
   },
@@ -257,6 +301,7 @@ export const ALARME_SERVICES: NetworkService[] = [
       "Un temps de réaction plus long pour le gardiennage",
       "Une protection adaptée aux grands sites",
       "Un couplage avec l'éclairage automatique pour renforcer l'effet dissuasif",
+      "Une solution idéale pour les usines, entrepôts et grandes villas en périphérie d'Abidjan",
     ],
     faq: [
       {
@@ -283,6 +328,16 @@ export const ALARME_SERVICES: NetworkService[] = [
         question: "Peut-on protéger un parking ou un chantier temporaire ?",
         answer:
           "Oui. Pour les sites temporaires, nous proposons des détecteurs sans fil alimentés par batterie ou par panneau solaire, faciles à déplacer en fin de chantier.",
+      },
+      {
+        question: "Quel périmètre l'alarme périmétrique peut-elle couvrir à Abidjan ?",
+        answer:
+          "Il n'y a pas de limite théorique. Nous protégeons aussi bien les clôtures de villas à Cocody ou Riviera que les enceintes de sites industriels à Yopougon ou en zone PK. Le nombre de détecteurs est dimensionné selon la longueur du périmètre.",
+      },
+      {
+        question: "L'alarme périmétrique est-elle efficace contre les cambriolages de nuit ?",
+        answer:
+          "Oui. L'alarme périmétrique détecte toute tentative de franchissement de la clôture avant que l'intrus n'atteigne le bâtiment. Couplée à l'éclairage automatique et à la vidéosurveillance, elle est un puissant moyen de dissuasion nocturne.",
       },
     ],
   },

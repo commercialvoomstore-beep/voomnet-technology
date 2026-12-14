@@ -29,6 +29,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Une identification fiable de chaque personne",
       "Une traçabilité complète des accès aux zones sensibles",
       "Un système combinable avec le pointage des heures de présence",
+      "Une technologie adaptée aux conditions climatiques d'Abidjan (humidité, chaleur)",
     ],
     faq: [
       {
@@ -55,6 +56,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "La reconnaissance faciale fonctionne-t-elle avec un masque ou des lunettes ?",
         answer:
           "Les lecteurs récents intègrent des algorithmes capables de reconnaître un visage avec des lunettes ou un masque chirurgical. Nous testons la fiabilité lors de l'installation et ajustons les seuils si nécessaire.",
+      },
+      {
+        question: "Le contrôle biométrique fonctionne-t-il avec l'humidité d'Abidjan ?",
+        answer:
+          "Oui. Les lecteurs professionnels que nous installons sont conçus pour fonctionner dans des environnements chauds et humides. Nous sélectionnons des modèles adaptés au climat tropical de la Côte d'Ivoire.",
+      },
+      {
+        question: "Peut-on installer un contrôle biométrique dans une banque ou une pharmacie à Abidjan ?",
+        answer:
+          "Oui. Les banques, pharmacies, bijouteries et autres locaux à forte valeur sont les premiers bénéficiaires du contrôle biométrique. Nous sécurisons les coffres, les réserves de médicaments et les zones de caisse avec des lecteurs à empreinte ou à reconnaissance faciale.",
       },
     ],
   },
@@ -86,6 +97,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Une traçabilité de tous les passages",
       "Une sécurité adaptée à chaque zone de votre site",
       "Une gestion centralisée de tous vos sites depuis un seul logiciel",
+      "Un investissement rentabilisé par la réduction des pertes et des vols internes",
     ],
     faq: [
       {
@@ -112,6 +124,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Peut-on intégrer le contrôle d'accès à notre vidéosurveillance existante ?",
         answer:
           "Oui. Nous connectons le système de contrôle d'accès à votre enregistreur vidéo pour associer automatiquement chaque passage à l'image de la caméra correspondante, facilitant les vérifications en cas d'incident.",
+      },
+      {
+        question: "Quel budget prévoir pour un contrôle d'accès d'entreprise à Abidjan ?",
+        answer:
+          "Le budget dépend du nombre de portes, du type de lecteurs et du verrouillage choisi. Après une visite technique gratuite, nous fournissons un devis précis sous 48h avec plusieurs options adaptées à votre budget.",
+      },
+      {
+        question: "Peut-on gérer les accès des prestataires et livreurs à Abidjan ?",
+        answer:
+          "Oui. Des badges temporaires ou des codes à durée limitée sont attribués aux visiteurs, prestataires et livreurs. L'historique de leurs passages est conservé et consultable à tout moment par vos responsables.",
       },
     ],
   },
@@ -143,6 +165,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Un gain de temps pour les RH et la paie",
       "La fin du pointage pour un collègue",
       "Des rapports automatiques de présence et de retards",
+      "Une conformité avec le code du travail ivoirien sur le suivi du temps de travail",
     ],
     faq: [
       {
@@ -169,6 +192,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "La badgeuse fonctionne-t-elle sans connexion Internet ?",
         answer:
           "Oui. La badgeuse stocke les pointages en mémoire locale et les synchronise automatiquement dès que la connexion est rétablie. Aucun pointage n'est perdu en cas de coupure réseau.",
+      },
+      {
+        question: "La pointeuse biométrique est-elle adaptée aux grandes entreprises à Abidjan ?",
+        answer:
+          "Oui. Nous installons des pointeuses capables de gérer plusieurs milliers d'employés, avec des rapports centralisés pour toutes vos agences en Côte d'Ivoire. Le logiciel gère les équipes, les plannings et les heures supplémentaires.",
+      },
+      {
+        question: "Comment éviter le pointage frauduleux entre collègues ?",
+        answer:
+          "La pointeuse biométrique (empreinte ou reconnaissance faciale) rend le pointage par un collègue physiquement impossible. Chaque pointage est lié à l'identité réelle de l'employé, sans possibilité de substitution.",
       },
     ],
   },
@@ -200,6 +233,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Une ouverture à distance depuis l'accueil",
       "Une évacuation possible en toute situation",
       "Un raccordement compatible avec les interphones et visiophones existants",
+      "Une durabilité renforcée grâce à du matériel professionnel résistant à l'usage intensif",
     ],
     faq: [
       {
@@ -226,6 +260,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Peut-on installer une serrure électrique sur une porte existante ?",
         answer:
           "Oui, dans la majorité des cas. Les ventouses se posent en applique sans modifier la porte, et les gâches s'intègrent dans le cadre. Nous vérifions la compatibilité lors de la visite technique.",
+      },
+      {
+        question: "Quelle serrure électrique choisir pour un portail d'entreprise à Abidjan ?",
+        answer:
+          "Pour un portail lourd ou coulissant, nous recommandons une ventouse électromagnétique haute résistance ou une serrure motorisée. Le choix dépend du poids du portail, de la fréquence de passage et du niveau de sécurité souhaité.",
+      },
+      {
+        question: "La serrure électrique résiste-t-elle aux tentatives d'effraction ?",
+        answer:
+          "Les ventouses professionnelles exercent une force de maintien de 300 à 600 kg, ce qui rend l'ouverture par la force très difficile. Les gâches renforcées et les serrures motorisées offrent également une résistance élevée à l'effraction.",
       },
     ],
   },
@@ -257,6 +301,7 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
       "Une réaction rapide en cas d'événement anormal",
       "Un système évolutif au rythme de votre croissance",
       "Une intégration native avec la vidéosurveillance IP",
+      "Un déploiement possible sur le réseau informatique existant, sans câblage supplémentaire",
     ],
     faq: [
       {
@@ -283,6 +328,16 @@ export const CONTROLE_ACCES_SERVICES: NetworkService[] = [
         question: "Peut-on recevoir des alertes en temps réel sur son téléphone ?",
         answer:
           "Oui. Le logiciel de gestion envoie des notifications en cas de porte forcée, de badge refusé ou de porte laissée ouverte trop longtemps. Vous pouvez aussi consulter l'historique des accès à distance.",
+      },
+      {
+        question: "Le contrôle d'accès IP fonctionne-t-il entre Abidjan et les villes de l'intérieur ?",
+        answer:
+          "Oui. Dès lors que vos sites disposent d'une connexion Internet (fibre, liaison radio ou satellite), le logiciel centralise les accès de toutes vos agences, qu'elles soient à Abidjan, Bouaké, San Pedro ou ailleurs en Côte d'Ivoire.",
+      },
+      {
+        question: "Peut-on migrer un ancien système de contrôle d'accès vers l'IP ?",
+        answer:
+          "Oui. Nous réalisons un audit de votre installation existante et proposons une migration progressive : remplacement des contrôleurs, conservation du câblage si possible, et mise en place du logiciel centralisé. L'objectif est de minimiser les interruptions.",
       },
     ],
   },

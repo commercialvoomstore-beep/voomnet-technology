@@ -29,6 +29,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Des échanges chiffrés, protégés des interceptions",
       "Un ajout rapide de nouvelles agences",
       "Un coût maîtrisé, basé sur vos abonnements Internet",
+      "Un accès sécurisé aux logiciels métiers du siège depuis chaque agence",
     ],
     faq: [
       {
@@ -55,6 +56,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "Peut-on ajouter un nouveau site au VPN sans interrompre les autres ?",
         answer:
           "Oui. L'ajout d'un nouveau tunnel VPN n'affecte pas les tunnels déjà en service. Nous configurons le nouveau site et il rejoint le réseau sans coupure pour les autres agences.",
+      },
+      {
+        question: "Le VPN site à site est-il fiable avec les connexions Internet disponibles à Abidjan ?",
+        answer:
+          "Oui. Nous configurons un double accès Internet (deux opérateurs différents, 4G/5G ou Starlink) avec basculement automatique. Le tunnel VPN se rétablit en quelques secondes sur la liaison de secours, ce qui garantit la continuité même en cas de coupure d'un opérateur.",
+      },
+      {
+        question: "Peut-on utiliser un VPN site à site pour la téléphonie IP entre agences ?",
+        answer:
+          "Oui. Le VPN transporte la téléphonie IP entre vos sites comme s'ils étaient sur le même réseau local. Nous configurons la qualité de service (QoS) pour prioriser les appels et éviter les coupures de voix.",
       },
     ],
   },
@@ -86,6 +97,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Une latence faible pour la voix, la vidéo et les applications",
       "Aucun abonnement mensuel dans le cas d'un pont radio privé",
       "Une liaison privée dont le trafic ne transite pas par Internet",
+      "Une installation sans abonnement mensuel pour un pont radio entre deux sites proches",
     ],
     faq: [
       {
@@ -112,6 +124,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "Quel débit peut atteindre une liaison point à point ?",
         answer:
           "Avec un pont radio en 60 GHz, les débits atteignent plusieurs gigabits par seconde sur quelques centaines de mètres. En 5 GHz, comptez plusieurs centaines de mégabits sur des distances de quelques kilomètres. La fibre privée offre les débits les plus élevés.",
+      },
+      {
+        question: "Une liaison point à point convient-elle pour relier deux bâtiments d'un campus à Abidjan ?",
+        answer:
+          "Oui, c'est un cas d'usage idéal. Un pont radio ou une fibre privée entre deux bâtiments d'un même campus offre un débit dédié et une latence très faible, sans abonnement opérateur récurrent.",
+      },
+      {
+        question: "Quelle est la fiabilité d'une liaison point à point en Côte d'Ivoire ?",
+        answer:
+          "Avec un dimensionnement correct (marge de pluie, alignement précis des antennes), une liaison point à point atteint une disponibilité supérieure à 99,9 %. Nous la dimensionnons pour résister aux conditions climatiques locales, y compris les fortes pluies.",
       },
     ],
   },
@@ -143,6 +165,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Des débits élevés sur de longues distances",
       "Aucun abonnement opérateur pour la liaison elle-même",
       "Une solution idéale pour les sites industriels, agricoles et miniers",
+      "Un déploiement en quelques jours, sans tranchée ni génie civil",
     ],
     faq: [
       {
@@ -169,6 +192,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "La végétation peut-elle gêner une liaison radio ?",
         answer:
           "Oui, les arbres en croissance peuvent obstruer la zone de Fresnel et dégrader le signal. Nous anticipons ce risque lors de l'étude de visibilité et prévoyons une hauteur de mât suffisante pour garantir la liaison dans le temps.",
+      },
+      {
+        question: "Le pont radio est-il adapté aux plantations et sites miniers en Côte d'Ivoire ?",
+        answer:
+          "Oui. Le pont radio est la solution privilégiée pour les plantations (cacao, hévéa, palmier), les sites miniers et les chantiers isolés où le câble n'est pas envisageable. Nous installons des liaisons robustes avec protection contre la foudre.",
+      },
+      {
+        question: "Faut-il un permis ou une autorisation pour installer un pont radio ?",
+        answer:
+          "Les bandes de fréquences libres (5 GHz, 60 GHz) ne nécessitent pas d'autorisation spécifique en Côte d'Ivoire pour un usage privé. Les bandes sous licence exigent une autorisation. Nous vous orientons vers la solution la plus adaptée.",
       },
     ],
   },
@@ -200,6 +233,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Une ouverture de nouvelle agence rapide et maîtrisée",
       "Une visibilité en temps réel sur l'état de tout le réseau",
       "Un modèle standardisé qui réduit les coûts et les délais d'ouverture",
+      "Une téléphonie unifiée entre toutes les agences sans surcoût d'appel",
     ],
     faq: [
       {
@@ -226,6 +260,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "Combien de temps faut-il pour ouvrir une nouvelle agence ?",
         answer:
           "Avec un modèle d'agence standardisé, l'installation réseau d'une nouvelle agence prend généralement quelques jours une fois l'accès Internet disponible. La configuration est préparée à l'avance et testée avant le déplacement.",
+      },
+      {
+        question: "Comment gérer les agences avec une connexion Internet instable en zone rurale ?",
+        answer:
+          "Nous combinons plusieurs accès (fibre quand disponible, 4G/5G et Starlink) avec basculement automatique. L'agence reste connectée au siège même si l'un des accès tombe, ce qui garantit l'accès aux applications métiers.",
+      },
+      {
+        question: "Pouvez-vous interconnecter un réseau de microfinance en Côte d'Ivoire ?",
+        answer:
+          "Oui. Nous avons l'expérience de l'interconnexion d'agences bancaires et de microfinance : accès sécurisé au système d'information central, centralisation de la vidéosurveillance, téléphonie IP unifiée et supervision de toutes les agences depuis le siège.",
       },
     ],
   },
@@ -257,6 +301,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Des applications critiques prioritaires sur les meilleures liaisons",
       "Une sécurité homogène sur l'ensemble des sites",
       "Une architecture prête pour vos futures implantations",
+      "Un tableau de bord unique pour visualiser l'état de tous vos sites en temps réel",
     ],
     faq: [
       {
@@ -284,6 +329,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         answer:
           "Nous déployons site par site, en commençant par le siège, puis en intégrant chaque agence au rythme qui vous convient. Chaque étape est testée avant la suivante, sans interruption de vos services.",
       },
+      {
+        question: "Le SD-WAN est-il adapté aux entreprises de taille moyenne à Abidjan ?",
+        answer:
+          "Oui. Le SD-WAN n'est plus réservé aux grands groupes. Les solutions actuelles sont accessibles aux PME et permettent de piloter 3 à 20 sites depuis une console unique, avec une gestion intelligente des liaisons Internet disponibles.",
+      },
+      {
+        question: "Comment superviser tous les sites depuis Abidjan ?",
+        answer:
+          "Nous déployons une console de supervision centralisée qui affiche en temps réel l'état de chaque site, chaque liaison et chaque équipement. Des alertes automatiques sont envoyées en cas de dégradation, ce qui permet d'intervenir avant que l'incident n'affecte vos utilisateurs.",
+      },
     ],
   },
   {
@@ -296,7 +351,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Voomnet Technology installe et intègre Starlink pour les entreprises en Côte d'Ivoire : connexion des sites isolés, des chantiers et des agences en zone rurale, ou liaison de secours pour vos sites principaux.",
     intro:
       "Starlink s'appuie sur une constellation de satellites en orbite basse, qui offre une latence bien plus faible que le satellite géostationnaire classique et des débits compatibles avec la visioconférence et les applications cloud. Pour une entreprise, ce n'est pas qu'un kit à poser : nous étudions l'emplacement de l'antenne, réalisons une installation durable, l'intégrons à votre pare-feu et à votre VPN site à site, et la configurons en accès principal ou en secours automatique.",
-    metaTitle: "Starlink Entreprise Côte d'Ivoire - Installation & Internet",
+    metaTitle: "Starlink Abidjan & Côte d'Ivoire : kit en stock, installation, abonnement",
     metaDescription:
       "Installation Starlink entreprise en Côte d'Ivoire : Internet satellite haut débit, intégration réseau et VPN, sites isolés et liaison de secours. Pose professionnelle.",
     keywords:
@@ -314,6 +369,7 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
       "Une continuité d'activité en cas de panne de l'opérateur principal",
       "Une mise en service rapide pour les chantiers et sites temporaires",
       "Un réseau totalement indépendant des infrastructures terrestres locales",
+      "Un kit disponible en stock via notre partenaire, avec installation professionnelle incluse",
     ],
     faq: [
       {
@@ -340,6 +396,16 @@ export const INTERCONNEXION_SERVICES: NetworkService[] = [
         question: "Peut-on utiliser Starlink sur un chantier temporaire ?",
         answer:
           "Oui, c'est l'un des cas d'usage les plus fréquents. L'antenne se déplace facilement et ne nécessite ni câble enterré ni abonnement opérateur local. Nous installons un support transportable adapté aux conditions de chantier.",
+      },
+      {
+        question: "Quel est le prix d'un kit Starlink en Côte d'Ivoire ?",
+        answer:
+          "Le prix du kit Starlink varie selon le modèle (résidentiel ou entreprise). Nous fournissons le kit via notre partenaire starlinkci.ci avec un tarif transparent incluant l'antenne, le routeur et les accessoires. Contactez-nous pour un devis adapté à votre besoin.",
+      },
+      {
+        question: "Starlink peut-il remplacer la fibre optique pour une entreprise à Abidjan ?",
+        answer:
+          "Dans les zones couvertes par la fibre, Starlink est surtout recommandé comme liaison de secours. Dans les zones non desservies par la fibre (zone industrielle éloignée, chantier, site rural), Starlink offre une connexion haut débit immédiate et reste la meilleure option disponible.",
       },
     ],
   },

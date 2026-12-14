@@ -30,6 +30,7 @@ export const SATELLITE_SERVICES: NetworkService[] = [
       "Une intégration complète à votre réseau d'entreprise (VPN, pare-feu, supervision)",
       "Un déploiement rapide, sans attendre le passage de câbles ou d'antennes relais",
       "Une solution fiable même en cas de coupure des réseaux terrestres",
+      "Un support technique continu avec supervision proactive de la liaison",
     ],
     faq: [
       {
@@ -57,6 +58,16 @@ export const SATELLITE_SERVICES: NetworkService[] = [
         answer:
           "Oui, avec une configuration QoS adaptée qui priorise les flux voix. La latence plus élevée du VSAT géostationnaire est perceptible mais reste acceptable pour les appels professionnels. Pour les visioconférences intensives, Starlink peut être préférable.",
       },
+      {
+        question: "Quel opérateur VSAT utilisez-vous en Côte d'Ivoire ?",
+        answer:
+          "Nous travaillons avec plusieurs opérateurs satellite présents en Côte d'Ivoire pour proposer la meilleure couverture et le meilleur rapport qualité-prix selon la localisation de votre site. Le choix est fait après l'étude de faisabilité.",
+      },
+      {
+        question: "Le VSAT nécessite-t-il un groupe électrogène sur un site isolé ?",
+        answer:
+          "Le VSAT consomme plus qu'un kit Starlink. Sur un site sans réseau électrique fiable, nous recommandons un groupe électrogène ou un système solaire dimensionné pour alimenter l'antenne, le modem et les équipements réseau en continu.",
+      },
     ],
   },
   {
@@ -69,7 +80,7 @@ export const SATELLITE_SERVICES: NetworkService[] = [
       "Voomnet Technology installe et intègre Starlink pour les entreprises en Côte d'Ivoire : connexion haut débit des sites isolés, chantiers et agences rurales, ou liaison de secours pour vos sites principaux.",
     intro:
       "Starlink s'appuie sur une constellation de satellites en orbite basse (550 km), offrant une latence bien plus faible que le satellite géostationnaire classique et des débits compatibles avec la visioconférence, le cloud et les applications métiers. Pour une entreprise, ce n'est pas qu'un kit à poser : nous étudions l'emplacement optimal de l'antenne, réalisons une installation durable et sécurisée, l'intégrons à votre pare-feu et à votre VPN site à site, et la configurons en accès principal ou en secours automatique de votre connexion fibre ou 4G.",
-    metaTitle: "Starlink Entreprise Abidjan - Internet Satellite Haut Débit Côte d'Ivoire",
+    metaTitle: "Starlink Abidjan & Côte d'Ivoire : kit en stock, installation, abonnement",
     metaDescription:
       "Installation Starlink entreprise à Abidjan et en Côte d'Ivoire : Internet satellite haut débit, faible latence, intégration réseau et VPN. Sites isolés et liaison de secours. Devis gratuit.",
     keywords:
@@ -89,6 +100,7 @@ export const SATELLITE_SERVICES: NetworkService[] = [
       "Un déploiement en quelques heures sur n'importe quel site",
       "Une liaison totalement indépendante des opérateurs terrestres ivoiriens",
       "Un coût mensuel prévisible, sans engagement de durée longue",
+      "Un kit en stock à Abidjan avec installation sous 48h",
     ],
     faq: [
       {
@@ -115,6 +127,16 @@ export const SATELLITE_SERVICES: NetworkService[] = [
         question: "Peut-on utiliser Starlink sur un chantier temporaire ?",
         answer:
           "Oui. Le kit Starlink est transportable et peut être installé sur un mât temporaire. Nous le configurons avec un pare-feu et un switch pour créer un réseau complet de chantier en quelques heures, que vous déplacerez d'un site à l'autre.",
+      },
+      {
+        question: "Starlink est-il disponible à Abidjan et dans toute la Côte d'Ivoire ?",
+        answer:
+          "Oui. Starlink couvre l'ensemble de la Côte d'Ivoire, y compris Abidjan, les villes secondaires et les zones rurales. Nous avons le kit en stock et assurons l'installation professionnelle sur tout le territoire.",
+      },
+      {
+        question: "Quel est le prix de l'abonnement Starlink entreprise en Côte d'Ivoire ?",
+        answer:
+          "L'abonnement Starlink standard est accessible à partir d'environ 30 000 FCFA par mois, sans engagement longue durée. Le forfait entreprise avec IP fixe et support prioritaire est disponible à un tarif supérieur. Contactez-nous pour un devis adapté à vos besoins.",
       },
     ],
   },
@@ -147,6 +169,7 @@ export const SATELLITE_SERVICES: NetworkService[] = [
       "Un réseau sécurisé avec séparation des accès (équipe interne / sous-traitants)",
       "Un VPN vers le siège pour accéder aux plans, à l'ERP et aux e-mails",
       "Un interlocuteur unique pour la connexion, le réseau et la sécurité",
+      "Une possibilité d'ajouter vidéosurveillance et téléphonie IP sur le même réseau",
     ],
     faq: [
       {
@@ -173,6 +196,16 @@ export const SATELLITE_SERVICES: NetworkService[] = [
         question: "Le coût est-il adapté à un chantier de quelques mois ?",
         answer:
           "Oui. Avec Starlink, l'abonnement est mensuel sans engagement de longue durée. Le matériel réseau (bornes, pare-feu, switch) est réutilisable sur vos prochains chantiers, ce qui amortit l'investissement.",
+      },
+      {
+        question: "Installez-vous Internet sur les chantiers BTP à Abidjan et en Côte d'Ivoire ?",
+        answer:
+          "Oui. Nous intervenons sur les chantiers de construction, routes, ponts et infrastructures dans tout le pays. L'installation est rapide et le matériel conçu pour résister aux conditions de chantier (poussière, vibrations, intempéries).",
+      },
+      {
+        question: "Peut-on installer la vidéosurveillance sur un chantier connecté par satellite ?",
+        answer:
+          "Oui. Une fois le réseau Wi-Fi de chantier déployé, nous pouvons y ajouter des caméras IP pour surveiller le matériel, les accès et l'avancement des travaux, avec un accès à distance pour le directeur de chantier.",
       },
     ],
   },
@@ -205,6 +238,7 @@ export const SATELLITE_SERVICES: NetworkService[] = [
       "Une liaison totalement indépendante des opérateurs terrestres",
       "Une supervision en temps réel des deux connexions",
       "Un investissement rentable face au coût d'une journée sans Internet",
+      "Un basculement testé et validé lors de l'installation pour garantir son bon fonctionnement",
     ],
     faq: [
       {
@@ -231,6 +265,16 @@ export const SATELLITE_SERVICES: NetworkService[] = [
         question: "La liaison satellite de secours fonctionne-t-elle avec notre VPN ?",
         answer:
           "Oui. Le VPN est configuré pour fonctionner sur les deux liaisons. En cas de basculement, le tunnel VPN se rétablit automatiquement via la liaison satellite, maintenant l'accès aux ressources du siège ou du cloud.",
+      },
+      {
+        question: "Combien de temps dure le basculement vers la liaison satellite de secours ?",
+        answer:
+          "Le basculement prend généralement entre 5 et 30 secondes selon la configuration du pare-feu et le type de panne détecté. Les sessions en cours (e-mail, ERP) reprennent automatiquement sans intervention manuelle.",
+      },
+      {
+        question: "Le backup satellite est-il rentable pour une PME à Abidjan ?",
+        answer:
+          "Oui. Avec Starlink, l'abonnement mensuel est modeste comparé au coût d'une journée sans Internet (perte de ventes, impossibilité de facturer, employés inactifs). Pour une PME dont l'activité dépend du réseau, le retour sur investissement est immédiat.",
       },
     ],
   },
@@ -264,6 +308,7 @@ export const SATELLITE_SERVICES: NetworkService[] = [
       "Une traçabilité améliorée grâce à la connexion des balances et scanners",
       "Un Wi-Fi local qui couvre les bureaux, magasins et zones opérationnelles",
       "Une solution alimentable par panneau solaire pour les sites sans électricité fiable",
+      "Une formation sur place pour que vos équipes terrain utilisent le réseau en autonomie",
     ],
     faq: [
       {
@@ -290,6 +335,16 @@ export const SATELLITE_SERVICES: NetworkService[] = [
         question: "Combien d'utilisateurs peuvent se connecter simultanément ?",
         answer:
           "Starlink supporte facilement 20 à 50 utilisateurs simultanés pour des usages professionnels (e-mail, ERP, navigation). Avec une bonne gestion de la bande passante (QoS), nous optimisons l'expérience pour tous les utilisateurs.",
+      },
+      {
+        question: "Internet satellite est-il adapté aux plantations de cacao en Côte d'Ivoire ?",
+        answer:
+          "Oui. De nombreuses plantations et coopératives de cacao utilisent Starlink pour la traçabilité, la pesée connectée, l'accès à l'ERP et la communication avec le siège. L'antenne se monte sur le toit du magasin ou sur un mât au-dessus des arbres.",
+      },
+      {
+        question: "Peut-on installer Internet satellite dans un village sans électricité en Côte d'Ivoire ?",
+        answer:
+          "Oui. Nous proposons des kits avec alimentation solaire autonome pour les sites sans réseau électrique. Le système solaire alimente l'antenne satellite, le routeur et les bornes Wi-Fi en continu, avec une autonomie de batterie pour la nuit.",
       },
     ],
   },
