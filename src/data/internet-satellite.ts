@@ -69,7 +69,7 @@ export const SATELLITE_SERVICES: NetworkService[] = [
       "Voomnet Technology installe et intègre Starlink pour les entreprises en Côte d'Ivoire : connexion haut débit des sites isolés, chantiers et agences rurales, ou liaison de secours pour vos sites principaux.",
     intro:
       "Starlink s'appuie sur une constellation de satellites en orbite basse (550 km), offrant une latence bien plus faible que le satellite géostationnaire classique et des débits compatibles avec la visioconférence, le cloud et les applications métiers. Pour une entreprise, ce n'est pas qu'un kit à poser : nous étudions l'emplacement optimal de l'antenne, réalisons une installation durable et sécurisée, l'intégrons à votre pare-feu et à votre VPN site à site, et la configurons en accès principal ou en secours automatique de votre connexion fibre ou 4G.",
-    metaTitle: "Starlink Entreprise Abidjan - Internet Satellite Haut Débit Côte d'Ivoire",
+    metaTitle: "Starlink Abidjan & Côte d'Ivoire : kit en stock, installation, abonnement",
     metaDescription:
       "Installation Starlink entreprise à Abidjan et en Côte d'Ivoire : Internet satellite haut débit, faible latence, intégration réseau et VPN. Sites isolés et liaison de secours. Devis gratuit.",
     keywords:
