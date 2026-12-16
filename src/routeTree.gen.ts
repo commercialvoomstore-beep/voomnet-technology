@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AProposRouteImport } from './routes/a-propos'
+import { Route as BoutiqueInformatiqueRouteImport } from './routes/boutique-informatique'
 import { Route as BoutiquesRouteImport } from './routes/boutiques'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DeveloppementApplicationRouteImport } from './routes/developpement-application'
@@ -51,6 +52,11 @@ const IndexRoute = IndexRouteImport.update({
 const AProposRoute = AProposRouteImport.update({
   id: '/a-propos',
   path: '/a-propos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BoutiqueInformatiqueRoute = BoutiqueInformatiqueRouteImport.update({
+  id: '/boutique-informatique',
+  path: '/boutique-informatique',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BoutiquesRoute = BoutiquesRouteImport.update({
@@ -223,6 +229,7 @@ const FormationPoleModuleRoute = FormationPoleModuleRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
+  '/boutique-informatique': typeof BoutiqueInformatiqueRoute
   '/boutiques': typeof BoutiquesRoute
   '/contact': typeof ContactRoute
   '/developpement-application': typeof DeveloppementApplicationRoute
@@ -258,6 +265,7 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
+  '/boutique-informatique': typeof BoutiqueInformatiqueRoute
   '/boutiques': typeof BoutiquesRoute
   '/contact': typeof ContactRoute
   '/developpement-application': typeof DeveloppementApplicationRoute
@@ -294,6 +302,7 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/a-propos': typeof AProposRoute
+  '/boutique-informatique': typeof BoutiqueInformatiqueRoute
   '/boutiques': typeof BoutiquesRoute
   '/contact': typeof ContactRoute
   '/developpement-application': typeof DeveloppementApplicationRoute
@@ -331,6 +340,7 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/a-propos'
+    | '/boutique-informatique'
     | '/boutiques'
     | '/contact'
     | '/developpement-application'
@@ -366,6 +376,7 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/a-propos'
+    | '/boutique-informatique'
     | '/boutiques'
     | '/contact'
     | '/developpement-application'
@@ -401,6 +412,7 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/a-propos'
+    | '/boutique-informatique'
     | '/boutiques'
     | '/contact'
     | '/developpement-application'
@@ -437,6 +449,7 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AProposRoute: typeof AProposRoute
+  BoutiqueInformatiqueRoute: typeof BoutiqueInformatiqueRoute
   BoutiquesRoute: typeof BoutiquesRoute
   ContactRoute: typeof ContactRoute
   DeveloppementApplicationRoute: typeof DeveloppementApplicationRoute
@@ -484,6 +497,13 @@ declare module '@tanstack/react-router' {
       path: '/a-propos'
       fullPath: '/a-propos'
       preLoaderRoute: typeof AProposRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/boutique-informatique': {
+      id: '/boutique-informatique'
+      path: '/boutique-informatique'
+      fullPath: '/boutique-informatique'
+      preLoaderRoute: typeof BoutiqueInformatiqueRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/boutiques': {
@@ -709,6 +729,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AProposRoute: AProposRoute,
+  BoutiqueInformatiqueRoute: BoutiqueInformatiqueRoute,
   BoutiquesRoute: BoutiquesRoute,
   ContactRoute: ContactRoute,
   DeveloppementApplicationRoute: DeveloppementApplicationRoute,
