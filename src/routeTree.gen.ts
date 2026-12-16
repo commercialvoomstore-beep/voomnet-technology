@@ -16,6 +16,7 @@ import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DeveloppementApplicationRouteImport } from './routes/developpement-application'
 import { Route as FormationRouteImport } from './routes/formation'
 import { Route as InfogeranceRouteImport } from './routes/infogerance'
+import { Route as LogicielOffice365RouteImport } from './routes/logiciel-office-365'
 import { Route as Microsoft365RouteImport } from './routes/microsoft-365'
 import { Route as NosServicesRouteImport } from './routes/nos-services'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -76,6 +77,11 @@ const FormationRoute = FormationRouteImport.update({
 const InfogeranceRoute = InfogeranceRouteImport.update({
   id: '/infogerance',
   path: '/infogerance',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LogicielOffice365Route = LogicielOffice365RouteImport.update({
+  id: '/logiciel-office-365',
+  path: '/logiciel-office-365',
   getParentRoute: () => rootRouteImport,
 } as any)
 const Microsoft365Route = Microsoft365RouteImport.update({
@@ -222,6 +228,7 @@ export interface FileRoutesByFullPath {
   '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
+  '/logiciel-office-365': typeof LogicielOffice365Route
   '/microsoft-365': typeof Microsoft365Route
   '/nos-services': typeof NosServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -256,6 +263,7 @@ export interface FileRoutesByTo {
   '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
+  '/logiciel-office-365': typeof LogicielOffice365Route
   '/microsoft-365': typeof Microsoft365Route
   '/nos-services': typeof NosServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -291,6 +299,7 @@ export interface FileRoutesById {
   '/developpement-application': typeof DeveloppementApplicationRoute
   '/formation': typeof FormationRoute
   '/infogerance': typeof InfogeranceRoute
+  '/logiciel-office-365': typeof LogicielOffice365Route
   '/microsoft-365': typeof Microsoft365Route
   '/nos-services': typeof NosServicesRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -327,6 +336,7 @@ export interface FileRouteTypes {
     | '/developpement-application'
     | '/formation'
     | '/infogerance'
+    | '/logiciel-office-365'
     | '/microsoft-365'
     | '/nos-services'
     | '/sitemap.xml'
@@ -361,6 +371,7 @@ export interface FileRouteTypes {
     | '/developpement-application'
     | '/formation'
     | '/infogerance'
+    | '/logiciel-office-365'
     | '/microsoft-365'
     | '/nos-services'
     | '/sitemap.xml'
@@ -395,6 +406,7 @@ export interface FileRouteTypes {
     | '/developpement-application'
     | '/formation'
     | '/infogerance'
+    | '/logiciel-office-365'
     | '/microsoft-365'
     | '/nos-services'
     | '/sitemap.xml'
@@ -430,6 +442,7 @@ export interface RootRouteChildren {
   DeveloppementApplicationRoute: typeof DeveloppementApplicationRoute
   FormationRoute: typeof FormationRoute
   InfogeranceRoute: typeof InfogeranceRoute
+  LogicielOffice365Route: typeof LogicielOffice365Route
   Microsoft365Route: typeof Microsoft365Route
   NosServicesRoute: typeof NosServicesRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -506,6 +519,13 @@ declare module '@tanstack/react-router' {
       path: '/infogerance'
       fullPath: '/infogerance'
       preLoaderRoute: typeof InfogeranceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/logiciel-office-365': {
+      id: '/logiciel-office-365'
+      path: '/logiciel-office-365'
+      fullPath: '/logiciel-office-365'
+      preLoaderRoute: typeof LogicielOffice365RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/microsoft-365': {
@@ -694,6 +714,7 @@ const rootRouteChildren: RootRouteChildren = {
   DeveloppementApplicationRoute: DeveloppementApplicationRoute,
   FormationRoute: FormationRoute,
   InfogeranceRoute: InfogeranceRoute,
+  LogicielOffice365Route: LogicielOffice365Route,
   Microsoft365Route: Microsoft365Route,
   NosServicesRoute: NosServicesRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
