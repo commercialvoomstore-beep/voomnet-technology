@@ -3,17 +3,20 @@ import {
   ArrowRight,
   BadgeCheck,
   CheckCircle2,
+  CreditCard,
   Cpu,
   HardDrive,
   Headset,
   Laptop,
-  Monitor,
   Network,
+  Package,
   PhoneCall,
   Printer,
   Server,
   Shield,
+  ShoppingBag,
   ShoppingCart,
+  Star,
   Truck,
   Wifi,
 } from "lucide-react";
@@ -33,7 +36,7 @@ export const Route = createFileRoute("/boutique-informatique")({
       {
         name: "keywords",
         content:
-          "boutique informatique abidjan, magasin informatique abidjan, matériel informatique abidjan, achat ordinateur abidjan, pc entreprise côte d'ivoire, serveur informatique abidjan, onduleur abidjan, fournisseur informatique abidjan, vente matériel réseau abidjan, équipement IT côte d'ivoire",
+          "boutique informatique abidjan, magasin informatique abidjan, matériel informatique abidjan, achat ordinateur abidjan, pc entreprise côte d'ivoire, serveur informatique abidjan, onduleur abidjan, fournisseur informatique abidjan, vente matériel réseau abidjan, équipement IT côte d'ivoire, microsoft 365 abidjan prix",
       },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESCRIPTION },
@@ -70,12 +73,46 @@ export const Route = createFileRoute("/boutique-informatique")({
   component: BoutiqueInformatiquePage,
 });
 
+const PRODUCTS = [
+  {
+    name: "Microsoft 365 Business Basic",
+    image: "/images/microsoft-365-business-basic.webp",
+    price: "639 000",
+    period: "/utilisateur/an",
+    description:
+      "Outlook, Teams, Word, Excel, PowerPoint en ligne, OneDrive 1 To, SharePoint.",
+    badge: null,
+    link: "/logiciel-office-365",
+  },
+  {
+    name: "Microsoft 365 Business Premium",
+    image: "/images/microsoft-365-business-premium.webp",
+    price: "1 129 000",
+    period: "/utilisateur/an",
+    description:
+      "Toutes les apps Office + sécurité avancée, gestion des appareils et protection contre les menaces.",
+    badge: "Sécurité avancée",
+    badgeColor: "bg-blue-600",
+    link: "/logiciel-office-365",
+  },
+  {
+    name: "Microsoft 365 Business Standard",
+    image: "/images/microsoft-365-business-standard.webp",
+    price: "2 489 000",
+    period: "/utilisateur/an",
+    description:
+      "Suite complète Office bureau + Teams, OneDrive 1 To, SharePoint, Exchange. La formule pro.",
+    badge: "Populaire",
+    badgeColor: "bg-primary",
+    link: "/logiciel-office-365",
+  },
+];
+
 const CATEGORIES = [
   {
     icon: Laptop,
     name: "Ordinateurs & PC portables",
-    description:
-      "PC portables professionnels, stations de travail, PC de bureau et tout-en-un. Marques HP, Dell, Lenovo, Asus. Configurations sur mesure pour votre activité.",
+    description: "PC portables HP, Dell, Lenovo, Asus. Stations de travail et tout-en-un.",
     examples: [
       "PC portable HP ProBook & EliteBook",
       "Dell Latitude & OptiPlex",
@@ -83,12 +120,13 @@ const CATEGORIES = [
       "Stations de travail CAO/DAO",
       "Mini PC et Thin Client",
     ],
+    shopUrl: "https://magasininformatique.ci",
+    shopLabel: "Voir sur magasininformatique.ci",
   },
   {
     icon: Server,
     name: "Serveurs & stockage",
-    description:
-      "Serveurs rack et tour pour PME et grandes entreprises. NAS Synology et QNAP, disques durs et SSD. Dimensionnement et installation inclus.",
+    description: "Serveurs rack & tour, NAS Synology & QNAP, SSD & HDD entreprise.",
     examples: [
       "Serveurs Dell PowerEdge",
       "HPE ProLiant",
@@ -96,12 +134,13 @@ const CATEGORIES = [
       "Disques SSD et HDD entreprise",
       "Baies de stockage",
     ],
+    shopUrl: "https://voomstore.ci",
+    shopLabel: "Voir sur voomstore.ci",
   },
   {
     icon: Network,
     name: "Réseau & câblage",
-    description:
-      "Switches, routeurs, points d'accès Wi-Fi, câbles Cat6/Cat6A, baies de brassage, panneaux de brassage et fibre optique pour entreprise.",
+    description: "Switches, routeurs, Wi-Fi, câbles Cat6/Cat6A, baies de brassage.",
     examples: [
       "Switches Cisco, HP Aruba, TP-Link",
       "Routeurs et firewalls",
@@ -109,12 +148,13 @@ const CATEGORIES = [
       "Câbles réseau Cat6 et Cat6A",
       "Baies et panneaux de brassage",
     ],
+    shopUrl: "https://voomstore.ci",
+    shopLabel: "Voir sur voomstore.ci",
   },
   {
     icon: Shield,
     name: "Sécurité & vidéosurveillance",
-    description:
-      "Caméras IP, enregistreurs NVR, contrôle d'accès biométrique, alarmes anti-intrusion et détection incendie. Installation complète.",
+    description: "Caméras IP Hikvision, NVR, contrôle d'accès, alarmes, détection incendie.",
     examples: [
       "Caméras IP Hikvision, Dahua",
       "Enregistreurs NVR 4 à 32 voies",
@@ -122,12 +162,13 @@ const CATEGORIES = [
       "Alarmes et détecteurs",
       "Centrales incendie",
     ],
+    shopUrl: "https://voomstore.ci",
+    shopLabel: "Voir sur voomstore.ci",
   },
   {
     icon: HardDrive,
     name: "Onduleurs & énergie",
-    description:
-      "Onduleurs en ligne et line-interactive pour protéger vos équipements contre les coupures et les surtensions. Batteries et régulateurs de tension.",
+    description: "Onduleurs APC, Eaton, CyberPower. Batteries et régulateurs de tension.",
     examples: [
       "Onduleurs APC, Eaton, CyberPower",
       "UPS rack et tour",
@@ -135,12 +176,13 @@ const CATEGORIES = [
       "Régulateurs de tension",
       "Prises parafoudre",
     ],
+    shopUrl: "https://onduleurs.ci",
+    shopLabel: "Voir sur onduleurs.ci",
   },
   {
     icon: Printer,
     name: "Imprimantes & périphériques",
-    description:
-      "Imprimantes laser et jet d'encre, multifonctions, scanners, vidéoprojecteurs, écrans et accessoires pour le bureau.",
+    description: "Imprimantes laser, multifonctions, scanners, vidéoprojecteurs, écrans.",
     examples: [
       "Imprimantes HP LaserJet & OfficeJet",
       "Multifonctions Brother, Canon",
@@ -148,6 +190,8 @@ const CATEGORIES = [
       "Vidéoprojecteurs Epson, BenQ",
       "Écrans et claviers",
     ],
+    shopUrl: "https://magasininformatique.ci",
+    shopLabel: "Voir sur magasininformatique.ci",
   },
 ];
 
@@ -195,33 +239,6 @@ const BOUTIQUES = [
   },
 ];
 
-const AVANTAGES = [
-  {
-    icon: BadgeCheck,
-    title: "Produits authentiques",
-    description:
-      "Matériel neuf, garanti constructeur, importé directement auprès des distributeurs officiels. Pas de contrefaçon, pas de reconditionné non signalé.",
-  },
-  {
-    icon: Headset,
-    title: "Conseil d'experts IT",
-    description:
-      "Nos ingénieurs réseau et systèmes dimensionnent votre matériel selon vos besoins réels. Pas de sur-équipement, pas de sous-équipement.",
-  },
-  {
-    icon: Truck,
-    title: "Livraison à Abidjan",
-    description:
-      "Livraison sur site à Abidjan et envoi dans toute la Côte d'Ivoire. Installation et mise en service par nos techniciens certifiés.",
-  },
-  {
-    icon: ShoppingCart,
-    title: "Paiement en francs CFA",
-    description:
-      "Facturation en XOF, paiement par virement, chèque ou Mobile Money (Orange Money, Wave, MTN). Pas de frais cachés ni de conversion.",
-  },
-];
-
 const FAQ = [
   {
     q: "Où se trouve votre boutique informatique à Abidjan ?",
@@ -264,8 +281,8 @@ const FAQ = [
 function BoutiqueInformatiquePage() {
   return (
     <main>
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-brand-navy pt-32 pb-16 text-secondary-foreground sm:pt-36 sm:pb-20">
+      {/* Hero e-commerce */}
+      <section className="relative overflow-hidden bg-brand-navy pt-32 pb-10 text-secondary-foreground sm:pt-36 sm:pb-14">
         <div
           className="pointer-events-none absolute inset-0 opacity-40"
           style={{
@@ -275,379 +292,202 @@ function BoutiqueInformatiquePage() {
           aria-hidden="true"
         />
         <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
-          <span className="mb-4 inline-flex items-center rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-primary">
-            Boutique Informatique
-          </span>
+          <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-green-400/30 bg-green-400/10 px-5 py-2 text-sm font-semibold text-green-300">
+            <Truck className="h-4 w-4" aria-hidden="true" />
+            Livraison gratuite à Abidjan
+          </div>
           <h1 className="text-balance font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-            Boutique informatique pour entreprises à Abidjan
+            Votre boutique informatique en ligne à Abidjan
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-secondary-foreground/75">
-            Matériel informatique professionnel en Côte d&#x27;Ivoire :
-            ordinateurs, serveurs, réseau, onduleurs, sécurité et logiciels.
-            Vente, installation et maintenance par des experts IT à Abidjan.
+            Achetez votre matériel IT professionnel : ordinateurs, serveurs,
+            réseau, onduleurs, licences Microsoft 365. Prix en F CFA,
+            livraison et installation par nos techniciens.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-            <Link
-              to="/contact"
+            <a
+              href="https://voomstore.ci"
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/30 transition-transform hover:-translate-y-0.5"
             >
-              Demander un devis gratuit{" "}
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
+              <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+              Visiter la boutique en ligne
+            </a>
             <a
-              href="tel:+2250100949494"
+              href="https://wa.me/2250100949494?text=Bonjour%20Voomnet%2C%20je%20souhaite%20commander%20du%20mat%C3%A9riel%20informatique."
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-7 py-3.5 font-semibold transition-colors hover:bg-white/20"
             >
-              <PhoneCall className="h-4 w-4" aria-hidden="true" /> +225 01 00
-              94 94 94
+              <PhoneCall className="h-4 w-4" aria-hidden="true" />
+              Commander par WhatsApp
             </a>
           </div>
         </div>
       </section>
 
-      {/* Intro + image */}
-      <section className="bg-background px-4 py-20 sm:px-6 lg:px-8">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
-          <div className="overflow-hidden rounded-3xl border border-border shadow-sm">
-            <img
-              src="/images/team-it-abidjan.jpg"
-              alt="Boutique informatique et équipe technique Voomnet Technology à Abidjan"
-              loading="lazy"
-              decoding="async"
-              width={1408}
-              height={912}
-              className="h-auto w-full object-cover"
-            />
-          </div>
-          <div>
-            <h2 className="font-display text-3xl font-extrabold text-foreground">
-              Votre fournisseur informatique de confiance à Abidjan
-            </h2>
-            <p className="mt-4 leading-relaxed text-muted-foreground">
-              Voomnet Technology n&#x27;est pas un simple revendeur de matériel
-              informatique. Nous sommes une ESN (Entreprise de Services du
-              Numérique) qui vend, installe, configure et maintient tout votre
-              parc informatique. De l&#x27;ordinateur portable au serveur rack,
-              du câblage réseau à la vidéosurveillance, nous équipons les
-              entreprises à Abidjan et dans toute la Côte d&#x27;Ivoire.
-            </p>
-            <p className="mt-4 leading-relaxed text-muted-foreground">
-              Nos ingénieurs dimensionnent votre matériel selon vos besoins
-              réels : nombre d&#x27;utilisateurs, applications métiers,
-              contraintes de sécurité et budget. Vous achetez ce qu&#x27;il
-              vous faut, ni plus ni moins.
-            </p>
-            <div className="mt-6 flex flex-wrap gap-3">
-              <a
-                href="https://voomstore.ci"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
-              >
-                <ShoppingCart className="h-4 w-4" aria-hidden="true" />
-                Boutique en ligne
-              </a>
-              <Link
-                to="/contact"
-                className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
-              >
-                Devis sur mesure
-              </Link>
-            </div>
-          </div>
+      {/* Trust bar */}
+      <section className="border-b border-border bg-card px-4 py-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-6 text-xs font-medium text-muted-foreground sm:gap-10 sm:text-sm">
+          <span className="flex items-center gap-2">
+            <Truck className="h-4 w-4 text-primary" aria-hidden="true" />
+            Livraison Abidjan &amp; CI
+          </span>
+          <span className="flex items-center gap-2">
+            <BadgeCheck className="h-4 w-4 text-primary" aria-hidden="true" />
+            Produits garantis
+          </span>
+          <span className="flex items-center gap-2">
+            <CreditCard className="h-4 w-4 text-primary" aria-hidden="true" />
+            Mobile Money &amp; Virement
+          </span>
+          <span className="flex items-center gap-2">
+            <Headset className="h-4 w-4 text-primary" aria-hidden="true" />
+            Support technique inclus
+          </span>
         </div>
       </section>
 
-      {/* Microsoft 365 — Offres vedettes */}
-      <section className="bg-gradient-to-b from-background to-muted px-4 py-20 sm:px-6 lg:px-8">
+      {/* Produits vedettes — Microsoft 365 */}
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <div className="mx-auto mb-12 max-w-2xl text-center">
-            <span className="mb-3 inline-flex items-center rounded-full bg-primary/10 px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-primary">
-              Licences Microsoft 365
-            </span>
-            <h2 className="mt-4 font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-              Microsoft 365 pour entreprises à Abidjan
-            </h2>
-            <p className="mt-4 text-muted-foreground">
-              Licences officielles Microsoft, activation immédiate, support
-              technique inclus. Paiement en francs CFA.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
-            {/* Business Basic */}
-            <div className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
-              <div className="aspect-video overflow-hidden bg-white flex items-center justify-center p-6">
-                <img
-                  src="/images/microsoft-365-business-basic.webp"
-                  alt="Microsoft 365 Business Basic - Outlook, Exchange, Teams, SharePoint, OneDrive à Abidjan"
-                  loading="lazy"
-                  decoding="async"
-                  width={800}
-                  height={800}
-                  className="h-full w-auto max-h-full object-contain"
-                />
-              </div>
-              <div className="p-7">
-                <h3 className="font-display text-2xl font-extrabold text-foreground">
-                  Microsoft 365 Business Basic
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Messagerie Outlook, Teams, Word, Excel et PowerPoint en ligne,
-                  OneDrive 1 To et SharePoint. Idéal pour les PME à Abidjan.
-                </p>
-                <div className="mt-5 rounded-2xl border border-primary/20 bg-primary/5 p-5">
-                  <p className="text-sm font-medium text-muted-foreground">
-                    Tarif annuel par utilisateur
-                  </p>
-                  <p className="mt-1 font-display text-4xl font-extrabold text-primary">
-                    639 000 <span className="text-xl">F CFA</span>
-                  </p>
-                </div>
-                <div className="mt-5 flex flex-wrap gap-3">
-                  <Link
-                    to="/logiciel-office-365"
-                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
-                  >
-                    En savoir plus{" "}
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                  <Link
-                    to="/contact"
-                    className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
-                  >
-                    Devis gratuit
-                  </Link>
-                </div>
-              </div>
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Produits vedettes
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Licences Microsoft 365
+              </h2>
             </div>
-            {/* Business Standard */}
-            <div className="overflow-hidden rounded-3xl border border-primary bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
-              <div className="aspect-video overflow-hidden bg-white flex items-center justify-center p-8">
-                <img
-                  src="/images/microsoft-365-business-standard.webp"
-                  alt="Microsoft 365 Business Standard - Suite complète pour entreprises à Abidjan"
-                  loading="lazy"
-                  decoding="async"
-                  width={800}
-                  height={800}
-                  className="h-full w-auto max-h-full object-contain"
-                />
-              </div>
-              <div className="p-7">
-                <div className="mb-2 inline-flex items-center rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground">
-                  Recommandé
-                </div>
-                <h3 className="font-display text-2xl font-extrabold text-foreground">
-                  Microsoft 365 Business Standard
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Toutes les applications Office en version bureau (Word, Excel,
-                  PowerPoint, Outlook) + Teams, OneDrive 1 To, SharePoint et
-                  Exchange. La formule complète pour les entreprises.
-                </p>
-                <div className="mt-5 rounded-2xl border border-primary/20 bg-primary/5 p-5">
-                  <p className="text-sm font-medium text-muted-foreground">
-                    Tarif annuel par utilisateur
-                  </p>
-                  <p className="mt-1 font-display text-4xl font-extrabold text-primary">
-                    2 489 000 <span className="text-xl">F CFA</span>
-                  </p>
-                </div>
-                <div className="mt-5 flex flex-wrap gap-3">
-                  <Link
-                    to="/logiciel-office-365"
-                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
-                  >
-                    En savoir plus{" "}
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                  <Link
-                    to="/contact"
-                    className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
-                  >
-                    Devis gratuit
-                  </Link>
-                </div>
-              </div>
-            </div>
-            {/* Business Premium */}
-            <div className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
-              <div className="aspect-video overflow-hidden bg-white flex items-center justify-center p-6">
-                <img
-                  src="/images/microsoft-365-business-premium.webp"
-                  alt="Microsoft 365 Business Premium - Office 365 Enterprise E3 pour entreprises à Abidjan"
-                  loading="lazy"
-                  decoding="async"
-                  width={800}
-                  height={800}
-                  className="h-full w-auto max-h-full object-contain"
-                />
-              </div>
-              <div className="p-7">
-                <div className="mb-2 inline-flex items-center rounded-full bg-blue-600 px-3 py-1 text-xs font-bold text-white">
-                  Sécurité avancée
-                </div>
-                <h3 className="font-display text-2xl font-extrabold text-foreground">
-                  Microsoft 365 Business Premium
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  Sécurité avancée, gestion des appareils, protection contre les
-                  menaces et toutes les applications Office en version bureau.
-                  Idéal pour les entreprises soucieuses de la cybersécurité.
-                </p>
-                <div className="mt-5 rounded-2xl border border-primary/20 bg-primary/5 p-5">
-                  <p className="text-sm font-medium text-muted-foreground">
-                    Tarif annuel par utilisateur
-                  </p>
-                  <p className="mt-1 font-display text-4xl font-extrabold text-primary">
-                    1 129 000 <span className="text-xl">F CFA</span>
-                  </p>
-                </div>
-                <div className="mt-5 flex flex-wrap gap-3">
-                  <Link
-                    to="/logiciel-office-365"
-                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
-                  >
-                    En savoir plus{" "}
-                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </Link>
-                  <Link
-                    to="/contact"
-                    className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
-                  >
-                    Devis gratuit
-                  </Link>
-                </div>
-              </div>
-            </div>
+            <Link
+              to="/logiciel-office-365"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir toutes les formules
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
           </div>
-        </div>
-      </section>
-
-      {/* Catégories de produits */}
-      <section className="bg-muted px-4 py-20 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-7xl">
-          <div className="mx-auto mb-12 max-w-2xl text-center">
-            <h2 className="text-balance font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-              Notre catalogue de matériel informatique
-            </h2>
-            <p className="mt-4 text-muted-foreground">
-              Équipement professionnel neuf et garanti, disponible à Abidjan
-              et livrable dans toute la Côte d&#x27;Ivoire.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {CATEGORIES.map((cat) => (
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {PRODUCTS.map((product) => (
               <article
-                key={cat.name}
-                className="flex flex-col rounded-2xl border border-border bg-card p-7 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+                key={product.name}
+                className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
               >
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                  <cat.icon className="h-6 w-6" aria-hidden="true" />
-                </div>
-                <h3 className="font-display text-lg font-bold text-foreground">
-                  {cat.name}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                  {cat.description}
-                </p>
-                <ul className="mt-4 flex-1 space-y-1.5">
-                  {cat.examples.map((ex) => (
-                    <li
-                      key={ex}
-                      className="flex items-start gap-2 text-xs text-muted-foreground"
+                <div className="relative aspect-square overflow-hidden bg-white p-8">
+                  {product.badge && (
+                    <span
+                      className={`absolute top-3 left-3 z-10 rounded-lg px-3 py-1 text-xs font-bold text-white ${product.badgeColor}`}
                     >
-                      <CheckCircle2
-                        className="mt-0.5 h-3.5 w-3.5 flex-shrink-0 text-primary"
-                        aria-hidden="true"
-                      />
-                      {ex}
-                    </li>
-                  ))}
-                </ul>
+                      {product.badge}
+                    </span>
+                  )}
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-contain transition-transform group-hover:scale-105"
+                  />
+                </div>
+                <div className="flex flex-1 flex-col p-5">
+                  <h3 className="font-display text-base font-bold text-foreground">
+                    {product.name}
+                  </h3>
+                  <p className="mt-1.5 flex-1 text-xs leading-relaxed text-muted-foreground">
+                    {product.description}
+                  </p>
+                  <div className="mt-4 flex items-baseline gap-1">
+                    <span className="font-display text-2xl font-extrabold text-foreground">
+                      {product.price}
+                    </span>
+                    <span className="text-sm font-medium text-muted-foreground">
+                      F CFA
+                    </span>
+                    <span className="text-xs text-muted-foreground">
+                      {product.period}
+                    </span>
+                  </div>
+                  <div className="mt-4 flex gap-2">
+                    <Link
+                      to="/contact"
+                      className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
+                    >
+                      <ShoppingCart className="h-4 w-4" aria-hidden="true" />
+                      Commander
+                    </Link>
+                    <Link
+                      to={product.link}
+                      className="flex items-center justify-center rounded-xl border border-border px-3 py-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:border-primary hover:text-primary"
+                    >
+                      Détails
+                    </Link>
+                  </div>
+                </div>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Avantages */}
-      <section className="bg-background px-4 py-20 sm:px-6 lg:px-8">
+      {/* Rayons / Catégories */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <h2 className="mb-12 text-center font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-            Pourquoi acheter chez Voomnet Technology ?
-          </h2>
-          <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
-            {AVANTAGES.map((item) => (
-              <div
-                key={item.title}
-                className="rounded-2xl border border-border bg-card p-6 shadow-sm"
-              >
-                <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                  <item.icon className="h-5 w-5" aria-hidden="true" />
-                </div>
-                <h3 className="font-display text-lg font-bold text-foreground">
-                  {item.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {item.description}
-                </p>
-              </div>
-            ))}
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Nos rayons
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Catalogue matériel informatique
+              </h2>
+            </div>
+            <Link
+              to="/contact"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Demander un devis sur mesure
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
           </div>
-        </div>
-      </section>
-
-      {/* Nos boutiques en ligne */}
-      <section className="bg-muted px-4 py-20 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-7xl">
-          <div className="mx-auto mb-12 max-w-2xl text-center">
-            <h2 className="text-balance font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-              Nos boutiques en ligne
-            </h2>
-            <p className="mt-4 text-muted-foreground">
-              6 plateformes e-commerce spécialisées, opérées par Voomnet
-              Technology, pour commander votre matériel en ligne.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {BOUTIQUES.map((b) => (
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {CATEGORIES.map((cat) => (
               <a
-                key={b.name}
-                href={b.url}
+                key={cat.name}
+                href={cat.shopUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
               >
-                <div className="mb-4 flex h-14 items-center">
-                  {b.logoBg ? (
-                    <span className="flex items-center rounded-lg bg-brand-navy px-3 py-2">
-                      <img
-                        src={b.logo}
-                        alt={`Logo ${b.name}`}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-9 w-auto object-contain"
-                      />
-                    </span>
-                  ) : (
-                    <img
-                      src={b.logo}
-                      alt={`Logo ${b.name}`}
-                      loading="lazy"
-                      decoding="async"
-                      className="h-10 w-auto max-w-[160px] object-contain"
-                    />
-                  )}
+                <div className="mb-4 flex items-center gap-3">
+                  <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                    <cat.icon className="h-5 w-5" aria-hidden="true" />
+                  </div>
+                  <h3 className="font-display text-lg font-bold text-foreground group-hover:text-primary">
+                    {cat.name}
+                  </h3>
                 </div>
-                <h3 className="font-display text-lg font-bold text-foreground group-hover:text-primary">
-                  {b.name}
-                </h3>
-                <p className="mt-1 flex-1 text-sm text-muted-foreground">
-                  {b.description}
+                <p className="text-sm leading-relaxed text-muted-foreground">
+                  {cat.description}
                 </p>
+                <ul className="mt-3 flex-1 space-y-1">
+                  {cat.examples.slice(0, 3).map((ex) => (
+                    <li
+                      key={ex}
+                      className="flex items-center gap-2 text-xs text-muted-foreground"
+                    >
+                      <CheckCircle2
+                        className="h-3 w-3 flex-shrink-0 text-primary"
+                        aria-hidden="true"
+                      />
+                      {ex}
+                    </li>
+                  ))}
+                </ul>
                 <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                  Visiter la boutique
+                  <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
+                  {cat.shopLabel}
                   <ArrowRight
                     className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1"
                     aria-hidden="true"
@@ -659,67 +499,120 @@ function BoutiqueInformatiquePage() {
         </div>
       </section>
 
-      {/* Comment commander */}
-      <section className="bg-background px-4 py-20 sm:px-6 lg:px-8">
+      {/* Nos boutiques en ligne */}
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
-          <h2 className="mb-12 text-center font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-            Comment commander votre matériel informatique ?
+          <div className="mb-10 text-center">
+            <span className="text-xs font-bold uppercase tracking-wider text-primary">
+              6 boutiques spécialisées
+            </span>
+            <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+              Nos boutiques en ligne
+            </h2>
+          </div>
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+            {BOUTIQUES.map((b) => (
+              <a
+                key={b.name}
+                href={b.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex flex-col items-center rounded-2xl border border-border bg-card p-4 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
+              >
+                <div className="flex h-16 w-full items-center justify-center">
+                  {b.logoBg ? (
+                    <span className="flex items-center rounded-lg bg-brand-navy px-3 py-1.5">
+                      <img
+                        src={b.logo}
+                        alt={`Logo ${b.name}`}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-8 w-auto object-contain"
+                      />
+                    </span>
+                  ) : (
+                    <img
+                      src={b.logo}
+                      alt={`Logo ${b.name}`}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-8 w-auto max-w-[120px] object-contain"
+                    />
+                  )}
+                </div>
+                <span className="mt-2 text-center text-xs font-semibold text-foreground group-hover:text-primary">
+                  {b.name}
+                </span>
+                <span className="mt-0.5 text-center text-[10px] text-muted-foreground">
+                  {b.description}
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Comment commander — style e-commerce */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <h2 className="mb-10 text-center font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+            Commander en 4 étapes
           </h2>
-          <ol className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {[
               {
-                title: "Décrivez vos besoins",
-                description:
-                  "Par téléphone, WhatsApp, e-mail ou via notre formulaire de contact. Précisez le nombre d'utilisateurs et vos applications métiers.",
+                icon: PhoneCall,
+                title: "1. Contactez-nous",
+                description: "WhatsApp, téléphone, e-mail ou formulaire en ligne.",
               },
               {
-                title: "Recevez votre devis",
-                description:
-                  "Devis détaillé en francs CFA sous 48h ouvrées, avec le matériel recommandé par nos ingénieurs et les options disponibles.",
+                icon: Package,
+                title: "2. Devis gratuit",
+                description: "Devis détaillé en F CFA sous 48h ouvrées.",
               },
               {
-                title: "Commandez & payez",
-                description:
-                  "Validation du devis, paiement par virement, Mobile Money ou chèque. Nous commandons votre matériel auprès des distributeurs.",
+                icon: CreditCard,
+                title: "3. Payez",
+                description: "Virement, Mobile Money (Orange, Wave, MTN) ou chèque.",
               },
               {
-                title: "Livraison & installation",
-                description:
-                  "Livraison sur site à Abidjan, installation et configuration par nos techniciens. Formation de vos équipes incluse.",
+                icon: Truck,
+                title: "4. Livraison",
+                description: "Livré et installé par nos techniciens à Abidjan.",
               },
-            ].map((step, index) => (
-              <li
+            ].map((step) => (
+              <div
                 key={step.title}
-                className="rounded-2xl border border-border bg-card p-8 shadow-sm"
+                className="flex flex-col items-center rounded-2xl border border-border bg-card p-5 text-center shadow-sm"
               >
-                <span className="font-display text-5xl font-extrabold text-primary/15">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <h3 className="mt-4 font-display text-xl font-bold text-foreground">
+                <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+                  <step.icon className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <h3 className="font-display text-sm font-bold text-foreground">
                   {step.title}
                 </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
                   {step.description}
                 </p>
-              </li>
+              </div>
             ))}
-          </ol>
+          </div>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="bg-muted px-4 py-20 sm:px-6 lg:px-8">
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl">
-          <h2 className="mb-10 text-center font-display text-3xl font-extrabold text-foreground sm:text-4xl">
-            Questions fréquentes — Boutique informatique
+          <h2 className="mb-10 text-center font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+            Questions fréquentes
           </h2>
-          <div className="space-y-4">
+          <div className="space-y-3">
             {FAQ.map((item) => (
               <details
                 key={item.q}
-                className="group rounded-2xl border border-border bg-card p-6 shadow-sm open:border-primary"
+                className="group rounded-2xl border border-border bg-card p-5 shadow-sm open:border-primary"
               >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base font-bold text-foreground">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-foreground">
                   {item.q}
                   <Cpu
                     className="h-4 w-4 flex-shrink-0 text-primary transition-transform group-open:rotate-180"
@@ -736,7 +629,7 @@ function BoutiqueInformatiquePage() {
       </section>
 
       {/* CTA final */}
-      <section className="bg-background px-4 pb-20 sm:px-6 lg:px-8">
+      <section className="bg-muted px-4 pb-16 sm:px-6 lg:px-8">
         <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-primary px-6 py-14 text-center text-primary-foreground shadow-xl sm:px-12">
           <div
             className="pointer-events-none absolute inset-0 opacity-30"
@@ -748,7 +641,7 @@ function BoutiqueInformatiquePage() {
           />
           <div className="relative">
             <h2 className="mx-auto max-w-2xl text-balance font-display text-3xl font-bold sm:text-4xl">
-              Équipez votre entreprise avec du matériel de qualité
+              Équipez votre entreprise dès aujourd&#x27;hui
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-pretty text-primary-foreground/85">
               Devis gratuit sous 48h. Matériel garanti, livré et installé par
@@ -759,11 +652,11 @@ function BoutiqueInformatiquePage() {
                 to="/contact"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-secondary px-7 py-3.5 font-semibold text-secondary-foreground shadow-lg transition-transform hover:-translate-y-0.5"
               >
-                Demander un devis{" "}
-                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <ShoppingCart className="h-4 w-4" aria-hidden="true" />
+                Demander un devis
               </Link>
               <a
-                href="https://wa.me/2250100949494?text=Bonjour%20Voomnet%20Technology%2C%20je%20souhaite%20un%20devis%20mat%C3%A9riel%20informatique."
+                href="https://wa.me/2250100949494?text=Bonjour%20Voomnet%20Technology%2C%20je%20souhaite%20commander%20du%20mat%C3%A9riel%20informatique."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-7 py-3.5 font-semibold text-primary-foreground transition-colors hover:bg-white/20"
