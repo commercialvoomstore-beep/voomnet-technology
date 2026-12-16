@@ -23,7 +23,7 @@ const BASE_URL = "https://voomnettechnology.ci";
 const TITLE =
   "Boutique Informatique Abidjan - PC, Serveurs, Microsoft 365 & Réseau";
 const DESCRIPTION =
-  "Boutique informatique à Abidjan : PC, serveurs, onduleurs, Microsoft 365 Business Basic 639 000 F CFA, Business Standard 2 489 000 F CFA, réseau et sécurité. Livraison et installation en Côte d'Ivoire.";
+  "Boutique informatique à Abidjan : PC, serveurs, onduleurs, Microsoft 365 dès 329 000 F CFA (Business Premium, Basic, Standard), réseau et sécurité. Livraison et installation en Côte d'Ivoire.";
 
 export const Route = createFileRoute("/boutique-informatique")({
   head: () => ({
@@ -257,7 +257,7 @@ const FAQ = [
   },
   {
     q: "Quel est le prix de Microsoft 365 à Abidjan ?",
-    a: "Chez Voomnet Technology, Microsoft 365 Business Basic est à 639 000 F CFA/utilisateur/an et Microsoft 365 Business Standard à 2 489 000 F CFA/utilisateur/an. Licences officielles Microsoft avec Outlook, Teams, Word, Excel, PowerPoint, OneDrive (1 To) et SharePoint. Activation immédiate et support technique inclus.",
+    a: "Chez Voomnet Technology : Microsoft 365 Business Premium à 329 000 F CFA, Business Basic à 639 000 F CFA et Business Standard à 2 489 000 F CFA par utilisateur et par an. Licences officielles Microsoft avec Outlook, Teams, Word, Excel, PowerPoint, OneDrive et SharePoint. Activation immédiate et support technique inclus.",
   },
 ];
 
@@ -373,7 +373,7 @@ function BoutiqueInformatiquePage() {
               technique inclus. Paiement en francs CFA.
             </p>
           </div>
-          <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {/* Business Basic */}
             <div className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
               <div className="aspect-video overflow-hidden">
@@ -451,6 +451,56 @@ function BoutiqueInformatiquePage() {
                   </p>
                   <p className="mt-1 font-display text-4xl font-extrabold text-primary">
                     2 489 000 <span className="text-xl">F CFA</span>
+                  </p>
+                </div>
+                <div className="mt-5 flex flex-wrap gap-3">
+                  <Link
+                    to="/logiciel-office-365"
+                    className="inline-flex items-center gap-2 rounded-xl bg-primary px-5 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
+                  >
+                    En savoir plus{" "}
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                  <Link
+                    to="/contact"
+                    className="inline-flex items-center gap-2 rounded-xl border border-border bg-card px-5 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+                  >
+                    Devis gratuit
+                  </Link>
+                </div>
+              </div>
+            </div>
+            {/* Business Premium */}
+            <div className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
+              <div className="aspect-video overflow-hidden bg-white flex items-center justify-center p-6">
+                <img
+                  src="/images/microsoft-365-business-premium.webp"
+                  alt="Microsoft 365 Business Premium - Office 365 Enterprise E3 pour entreprises à Abidjan"
+                  loading="lazy"
+                  decoding="async"
+                  width={800}
+                  height={800}
+                  className="h-full w-auto max-h-full object-contain"
+                />
+              </div>
+              <div className="p-7">
+                <div className="mb-2 inline-flex items-center rounded-full bg-green-600 px-3 py-1 text-xs font-bold text-white">
+                  Meilleur prix
+                </div>
+                <h3 className="font-display text-2xl font-extrabold text-foreground">
+                  Microsoft 365 Business Premium
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Sécurité avancée, gestion des appareils, protection contre les
+                  menaces et toutes les applications Office en version bureau.
+                  Idéal pour les entreprises soucieuses de la cybersécurité.
+                </p>
+                <div className="mt-5 rounded-2xl border border-green-500/20 bg-green-500/5 p-5">
+                  <p className="text-sm font-medium text-muted-foreground">
+                    Tarif annuel par utilisateur
+                  </p>
+                  <p className="mt-1 font-display text-4xl font-extrabold text-green-600">
+                    329 000 <span className="text-xl">F CFA</span>
                   </p>
                 </div>
                 <div className="mt-5 flex flex-wrap gap-3">
