@@ -23,7 +23,7 @@ const BASE_URL = "https://voomnettechnology.ci";
 const TITLE =
   "Boutique Informatique Abidjan - PC, Serveurs, Microsoft 365 & Réseau";
 const DESCRIPTION =
-  "Boutique informatique à Abidjan : PC, serveurs, onduleurs, Microsoft 365 dès 329 000 F CFA (Business Premium, Basic, Standard), réseau et sécurité. Livraison et installation en Côte d'Ivoire.";
+  "Boutique informatique à Abidjan : PC, serveurs, onduleurs, Microsoft 365 dès 639 000 F CFA (Business Basic, Standard, Premium), réseau et sécurité. Livraison et installation en Côte d'Ivoire.";
 
 export const Route = createFileRoute("/boutique-informatique")({
   head: () => ({
@@ -257,7 +257,7 @@ const FAQ = [
   },
   {
     q: "Quel est le prix de Microsoft 365 à Abidjan ?",
-    a: "Chez Voomnet Technology : Microsoft 365 Business Premium à 329 000 F CFA, Business Basic à 639 000 F CFA et Business Standard à 2 489 000 F CFA par utilisateur et par an. Licences officielles Microsoft avec Outlook, Teams, Word, Excel, PowerPoint, OneDrive et SharePoint. Activation immédiate et support technique inclus.",
+    a: "Chez Voomnet Technology : Microsoft 365 Business Basic à 639 000 F CFA, Business Premium à 1 129 000 F CFA et Business Standard à 2 489 000 F CFA par utilisateur et par an. Licences officielles Microsoft avec Outlook, Teams, Word, Excel, PowerPoint, OneDrive et SharePoint. Activation immédiate et support technique inclus.",
   },
 ];
 
@@ -484,8 +484,8 @@ function BoutiqueInformatiquePage() {
                 />
               </div>
               <div className="p-7">
-                <div className="mb-2 inline-flex items-center rounded-full bg-green-600 px-3 py-1 text-xs font-bold text-white">
-                  Meilleur prix
+                <div className="mb-2 inline-flex items-center rounded-full bg-blue-600 px-3 py-1 text-xs font-bold text-white">
+                  Sécurité avancée
                 </div>
                 <h3 className="font-display text-2xl font-extrabold text-foreground">
                   Microsoft 365 Business Premium
@@ -495,12 +495,12 @@ function BoutiqueInformatiquePage() {
                   menaces et toutes les applications Office en version bureau.
                   Idéal pour les entreprises soucieuses de la cybersécurité.
                 </p>
-                <div className="mt-5 rounded-2xl border border-green-500/20 bg-green-500/5 p-5">
+                <div className="mt-5 rounded-2xl border border-primary/20 bg-primary/5 p-5">
                   <p className="text-sm font-medium text-muted-foreground">
                     Tarif annuel par utilisateur
                   </p>
-                  <p className="mt-1 font-display text-4xl font-extrabold text-green-600">
-                    329 000 <span className="text-xl">F CFA</span>
+                  <p className="mt-1 font-display text-4xl font-extrabold text-primary">
+                    1 129 000 <span className="text-xl">F CFA</span>
                   </p>
                 </div>
                 <div className="mt-5 flex flex-wrap gap-3">
