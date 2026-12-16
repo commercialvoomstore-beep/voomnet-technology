@@ -376,15 +376,15 @@ function BoutiqueInformatiquePage() {
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
             {/* Business Basic */}
             <div className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
-              <div className="aspect-video overflow-hidden">
+              <div className="aspect-video overflow-hidden bg-white flex items-center justify-center p-6">
                 <img
-                  src="/images/microsoft-365-apps.png"
-                  alt="Microsoft 365 Business Basic - Outlook, Teams, Word, Excel, PowerPoint, OneDrive à Abidjan"
+                  src="/images/microsoft-365-business-basic.webp"
+                  alt="Microsoft 365 Business Basic - Outlook, Exchange, Teams, SharePoint, OneDrive à Abidjan"
                   loading="lazy"
                   decoding="async"
-                  width={1024}
-                  height={576}
-                  className="h-full w-full object-cover"
+                  width={800}
+                  height={800}
+                  className="h-full w-auto max-h-full object-contain"
                 />
               </div>
               <div className="p-7">
