@@ -304,8 +304,53 @@ function LogicielOffice365Page() {
         </div>
       </section>
 
-      {/* Logiciels inclus */}
+      {/* Image + intro */}
       <section className="bg-background px-4 py-20 sm:px-6 lg:px-8">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-14">
+          <div className="flex items-center justify-center">
+            <img
+              src="/images/office-365-logiciels.png"
+              alt="Logiciels Microsoft Office 365 : Outlook, PowerPoint, OneDrive, Teams, Word, OneNote, Excel"
+              loading="lazy"
+              decoding="async"
+              width={600}
+              height={500}
+              className="h-auto w-full max-w-md object-contain"
+            />
+          </div>
+          <div>
+            <h2 className="font-display text-3xl font-extrabold text-foreground">
+              La suite Office 365 pour votre entreprise à Abidjan
+            </h2>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              Office 365 (désormais Microsoft 365) regroupe tous les logiciels
+              bureautiques dont votre entreprise a besoin : Word pour vos
+              documents, Excel pour vos tableaux et analyses, PowerPoint pour
+              vos présentations, Outlook pour votre messagerie professionnelle
+              et Teams pour la communication d&#x27;équipe.
+            </p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              Contrairement aux anciennes licences Office achetées une fois,
+              Office 365 est un abonnement qui vous garantit toujours la
+              dernière version des logiciels, 1 To de stockage cloud par
+              utilisateur et des mises à jour de sécurité automatiques.
+              Voomnet Technology installe et administre vos licences à Abidjan
+              et partout en Côte d&#x27;Ivoire.
+            </p>
+            <div className="mt-6">
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-6 py-3 font-semibold text-primary-foreground shadow-md transition-transform hover:-translate-y-0.5"
+              >
+                Obtenir un devis gratuit <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Logiciels inclus */}
+      <section className="bg-muted px-4 py-20 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mx-auto mb-12 max-w-2xl text-center">
             <h2 className="text-balance font-display text-3xl font-extrabold text-foreground sm:text-4xl">
