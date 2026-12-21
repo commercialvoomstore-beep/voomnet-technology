@@ -40,7 +40,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/microsoft-365", changefreq: "weekly", priority: "0.9" },
           { path: "/logiciel-office-365", changefreq: "weekly", priority: "0.9" },
           { path: "/boutique-informatique", changefreq: "weekly", priority: "0.9" },
-          ...["ordinateurs", "serveurs", "reseau", "securite", "onduleurs", "imprimantes", "logiciels", "windows-10", "microsoft-office", "microsoft-365", "gestion-de-projet"].map((cat) => ({
+          ...["ordinateurs", "serveurs", "reseau", "securite", "onduleurs", "imprimantes", "logiciels", "windows-10", "microsoft-office", "microsoft-365", "gestion-de-projet", "windows-server", "logiciel-de-caisse", "microsoft-system-center"].map((cat) => ({
             path: `/boutique-informatique/${cat}`,
             changefreq: "weekly" as const,
             priority: "0.8",
@@ -50,6 +50,9 @@ export const Route = createFileRoute("/sitemap.xml")({
             { cat: "microsoft-office", slugs: ["office-2021-pro-plus", "office-2021-ltsc-mac", "office-2021-home-student-mac", "office-2024-pro-plus", "office-2024-ltsc-mac", "office-2024-home-business"] },
             { cat: "microsoft-365", slugs: ["microsoft-365-business-basic", "microsoft-365-business-premium", "microsoft-365-business-standard"] },
             { cat: "gestion-de-projet", slugs: ["project-2019-pro", "project-2024-pro", "visio-2016-pro", "visio-2019-pro", "visio-2024-pro"] },
+            { cat: "windows-server", slugs: ["windows-server-standard-2019", "windows-server-standard-2022", "windows-server-2022-rds-50-user", "windows-server-2022-rds-50-device", "windows-server-2022-datacenter"] },
+            { cat: "logiciel-de-caisse", slugs: ["lotus-pecas-alacarte", "lotus-pecas-onset", "lotus-pecas-retail", "lotus-pecas-beauty"] },
+            { cat: "microsoft-system-center", slugs: ["system-center-2025-datacenter"] },
           ].flatMap(({ cat, slugs }) =>
             slugs.map((slug) => ({
               path: `/boutique-informatique/${cat}/${slug}`,

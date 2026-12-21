@@ -36,6 +36,9 @@ const CATEGORIES: { slug: string; name: string }[] = [
   { slug: "microsoft-office", name: "Microsoft Office" },
   { slug: "microsoft-365", name: "Microsoft 365 Business" },
   { slug: "gestion-de-projet", name: "Gestion de projet" },
+  { slug: "windows-server", name: "Windows Server" },
+  { slug: "logiciel-de-caisse", name: "Logiciel de caisse" },
+  { slug: "microsoft-system-center", name: "Microsoft System Center" },
 ];
 
 const PRODUCTS: Product[] = [
@@ -691,6 +694,246 @@ const PRODUCTS: Product[] = [
       "Microsoft Visio 2024 Pro - 99 000 F CFA | Licence officielle Abidjan",
     metaDescription:
       "Achetez Microsoft Visio 2024 Pro à 99 000 F CFA à Abidjan. Dernière version, diagrammes intelligents. Licence perpétuelle officielle, activation immédiate.",
+  },
+  {
+    name: "Windows Server Standard 2019",
+    slug: "windows-server-standard-2019",
+    image: "/images/windows-server-2019.svg",
+    price: "199 000",
+    period: "",
+    description:
+      "Licence authentique Windows Server Standard 2019. Clé d'activation à vie pour 1 serveur. Idéal pour PME, virtualisation limitée.",
+    badge: null,
+    badgeColor: "",
+    category: "windows-server",
+    features: [
+      "Licence perpétuelle à vie",
+      "Clé d'activation officielle Microsoft",
+      "16 cœurs physiques couverts",
+      "Virtualisation 2 VM incluses",
+      "Windows Server 2019 avec Hyper-V",
+      "Lien de téléchargement officiel",
+    ],
+    metaTitle:
+      "Windows Server Standard 2019 - 199 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Licence Windows Server Standard 2019 à 199 000 F CFA à Abidjan. Clé officielle Microsoft, virtualisation 2 VM incluses. Activation immédiate.",
+  },
+  {
+    name: "Windows Server Standard 2022",
+    slug: "windows-server-standard-2022",
+    image: "/images/windows-server-2022.svg",
+    price: "199 000",
+    period: "",
+    description:
+      "Licence authentique Windows Server Standard 2022. Dernière version, Secured-core, conteneurs, stockage avancé. 1 serveur.",
+    badge: null,
+    badgeColor: "",
+    category: "windows-server",
+    features: [
+      "Dernière version Windows Server",
+      "Secured-core server intégré",
+      "Conteneurs Windows et Linux",
+      "Stockage avancé et déduplication",
+      "Azure Arc management",
+      "Licence pour 1 serveur",
+    ],
+    metaTitle:
+      "Windows Server Standard 2022 - 199 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Licence Windows Server Standard 2022 à 199 000 F CFA à Abidjan. Secured-core, conteneurs, Azure Arc. Clé officielle, activation immédiate.",
+  },
+  {
+    name: "Windows Server 2022 RDS 50 User CALs",
+    slug: "windows-server-2022-rds-50-user",
+    image: "/images/windows-server-2022-rds.svg",
+    price: "399 000",
+    period: "",
+    description:
+      "Pack 50 licences d'accès client utilisateur (User CALs) pour les services Bureau à distance Windows Server 2022.",
+    badge: "RDS",
+    badgeColor: "bg-cyan-600",
+    category: "windows-server",
+    features: [
+      "50 licences d'accès utilisateur",
+      "Services Bureau à distance",
+      "Accès RemoteApp et Remote Desktop",
+      "Compatible Windows Server 2022",
+      "Licence par utilisateur",
+      "Support multi-session",
+    ],
+    metaTitle:
+      "Windows Server 2022 RDS 50 User CALs - 399 000 F CFA | Abidjan",
+    metaDescription:
+      "Pack 50 User CALs RDS Windows Server 2022 à 399 000 F CFA à Abidjan. Services Bureau à distance, RemoteApp. Licence officielle.",
+  },
+  {
+    name: "Windows Server 2022 RDS 50 Device CALs",
+    slug: "windows-server-2022-rds-50-device",
+    image: "/images/windows-server-2022-rds.svg",
+    price: "399 000",
+    period: "",
+    description:
+      "Pack 50 licences d'accès client par appareil (Device CALs) pour les services Bureau à distance Windows Server 2022.",
+    badge: "RDS",
+    badgeColor: "bg-cyan-600",
+    category: "windows-server",
+    features: [
+      "50 licences d'accès par appareil",
+      "Services Bureau à distance",
+      "Accès RemoteApp et Remote Desktop",
+      "Compatible Windows Server 2022",
+      "Licence par appareil",
+      "Idéal postes partagés",
+    ],
+    metaTitle:
+      "Windows Server 2022 RDS 50 Device CALs - 399 000 F CFA | Abidjan",
+    metaDescription:
+      "Pack 50 Device CALs RDS Windows Server 2022 à 399 000 F CFA à Abidjan. Services Bureau à distance par appareil. Licence officielle.",
+  },
+  {
+    name: "Windows Server 2022 DataCenter 24 Cores",
+    slug: "windows-server-2022-datacenter",
+    image: "/images/windows-server-2022-datacenter.svg",
+    price: "1 699 000",
+    period: "",
+    description:
+      "Licence Windows Server 2022 Datacenter pour 24 cœurs. Virtualisation illimitée, Azure Arc, Secured-core. 1 serveur.",
+    badge: "DataCenter",
+    badgeColor: "bg-indigo-600",
+    category: "windows-server",
+    features: [
+      "Virtualisation illimitée",
+      "24 cœurs physiques couverts",
+      "Azure Arc et cloud hybride",
+      "Secured-core server",
+      "Storage Spaces Direct",
+      "Conteneurs Hyper-V et Windows",
+    ],
+    metaTitle:
+      "Windows Server 2022 Datacenter 24 Cores - 1 699 000 F CFA | Abidjan",
+    metaDescription:
+      "Windows Server 2022 Datacenter 24 cœurs à 1 699 000 F CFA à Abidjan. Virtualisation illimitée, Azure Arc. Licence officielle Microsoft.",
+  },
+  {
+    name: "Lotus Pecas Alacarte (Restauration)",
+    slug: "lotus-pecas-alacarte",
+    image: "/images/lotus-pecas-alacarte.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Alacarte pour restaurants, cafés et établissements de restauration. Licence 3 ans, installation et formation incluses.",
+    badge: "Restauration",
+    badgeColor: "bg-orange-600",
+    category: "logiciel-de-caisse",
+    features: [
+      "Prise de commande tactile",
+      "Gestion des tables et couverts",
+      "Inventaire des consommations",
+      "Multi-paiements (espèces, carte, mobile)",
+      "Rapports de vente détaillés",
+      "Licence 3 ans installation incluse",
+    ],
+    metaTitle:
+      "Logiciel de Caisse Lotus Pecas Alacarte - 499 000 F CFA | Abidjan",
+    metaDescription:
+      "Logiciel de caisse Lotus Pecas Alacarte à 499 000 F CFA à Abidjan. Restaurant, café, restauration. Licence 3 ans, installation et formation.",
+  },
+  {
+    name: "Lotus Pecas Onset (Restauration rapide)",
+    slug: "lotus-pecas-onset",
+    image: "/images/lotus-pecas-onset.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Onset pour restauration rapide, boulangeries, glaciers et cafés. Licence 3 ans, installation et formation incluses.",
+    badge: "Resto rapide",
+    badgeColor: "bg-amber-600",
+    category: "logiciel-de-caisse",
+    features: [
+      "Vente rapide au comptoir",
+      "Gestion des queues et commandes",
+      "Suivi des stocks en temps réel",
+      "Multi-paiements intégrés",
+      "Rapports et statistiques",
+      "Licence 3 ans installation incluse",
+    ],
+    metaTitle:
+      "Logiciel de Caisse Lotus Pecas Onset - 499 000 F CFA | Abidjan",
+    metaDescription:
+      "Logiciel de caisse Lotus Pecas Onset à 499 000 F CFA à Abidjan. Restauration rapide, boulangerie. Licence 3 ans, installation et formation.",
+  },
+  {
+    name: "Lotus Pecas Retail (Commerce de détail)",
+    slug: "lotus-pecas-retail",
+    image: "/images/lotus-pecas-retail.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Retail pour supermarchés, distributeurs, fleuristes et commerces de détail. Licence 3 ans, installation incluse.",
+    badge: "Commerce",
+    badgeColor: "bg-green-600",
+    category: "logiciel-de-caisse",
+    features: [
+      "Gestion de stock avancée",
+      "Lecture code-barres intégrée",
+      "Fidélisation des clients",
+      "Multi-paiements (espèces, carte, mobile)",
+      "Rapports et inventaires",
+      "Licence 3 ans installation incluse",
+    ],
+    metaTitle:
+      "Logiciel de Caisse Lotus Pecas Retail - 499 000 F CFA | Abidjan",
+    metaDescription:
+      "Logiciel de caisse Lotus Pecas Retail à 499 000 F CFA à Abidjan. Supermarché, commerce de détail. Licence 3 ans, installation incluse.",
+  },
+  {
+    name: "Lotus Pecas Beauty (Coiffure & bien-être)",
+    slug: "lotus-pecas-beauty",
+    image: "/images/lotus-pecas-beauty.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Beauty pour salons de coiffure, instituts de beauté, spas et bien-être. Licence 3 ans, installation incluse.",
+    badge: "Beauté",
+    badgeColor: "bg-pink-600",
+    category: "logiciel-de-caisse",
+    features: [
+      "Planning et prise de rendez-vous",
+      "Gestion des prestations beauté",
+      "Fidélisation des clients",
+      "Suivi des stocks produits",
+      "Rapports et statistiques",
+      "Licence 3 ans installation incluse",
+    ],
+    metaTitle:
+      "Logiciel de Caisse Lotus Pecas Beauty - 499 000 F CFA | Abidjan",
+    metaDescription:
+      "Logiciel de caisse Lotus Pecas Beauty à 499 000 F CFA à Abidjan. Salon de coiffure, institut beauté. Licence 3 ans, installation incluse.",
+  },
+  {
+    name: "Microsoft System Center 2025 Datacenter 2 Core",
+    slug: "system-center-2025-datacenter",
+    image: "/images/system-center-2025.svg",
+    price: "2 259 000",
+    period: "",
+    description:
+      "Licence Microsoft System Center 2025 Datacenter pour 2 cœurs. Gestion unifiée des serveurs, cloud hybride, monitoring avancé.",
+    badge: "Datacenter",
+    badgeColor: "bg-purple-600",
+    category: "microsoft-system-center",
+    features: [
+      "Gestion unifiée serveurs et VM",
+      "Monitoring avancé avec SCOM",
+      "Automatisation avec Orchestrator",
+      "Sauvegarde avec DPM intégré",
+      "Cloud hybride Azure Arc",
+      "Licence perpétuelle 2 cœurs",
+    ],
+    metaTitle:
+      "Microsoft System Center 2025 Datacenter - 2 259 000 F CFA | Abidjan",
+    metaDescription:
+      "Microsoft System Center 2025 Datacenter 2 cœurs à 2 259 000 F CFA à Abidjan. Gestion serveurs, monitoring, cloud hybride. Licence officielle.",
   },
 ];
 
