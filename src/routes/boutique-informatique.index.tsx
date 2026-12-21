@@ -685,6 +685,22 @@ function BoutiqueInformatiquePage() {
         </div>
       </section>
 
+      {/* Barre catégories cliquable */}
+      <nav className="border-b border-border bg-background px-4 py-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-2 sm:gap-3">
+          {CATEGORIES.map((cat) => (
+            <Link
+              key={cat.slug}
+              to={`/boutique-informatique/${cat.slug}`}
+              className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-4 py-2 text-xs font-semibold text-foreground transition-all hover:border-primary hover:bg-primary/5 hover:text-primary sm:text-sm"
+            >
+              <cat.icon className="h-3.5 w-3.5" aria-hidden="true" />
+              {cat.name}
+            </Link>
+          ))}
+        </div>
+      </nav>
+
       {/* Produits vedettes — Windows 10 */}
       <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
