@@ -206,54 +206,6 @@ const PRODUCTS: Product[] = [
     category: "logiciels",
   },
   {
-    name: "Microsoft Office 2010 Professional",
-    image: "/images/microsoft-office-2010.svg",
-    price: "9 900",
-    period: "",
-    description:
-      "Licence perpétuelle Microsoft Office 2010 Professional. Word, Excel, PowerPoint, Outlook, Access, Publisher. Clé envoyée par e-mail.",
-    badge: "Petit prix",
-    badgeColor: "bg-green-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
-  },
-  {
-    name: "Microsoft Office 2016 Professional Plus",
-    image: "/images/microsoft-office-2016.svg",
-    price: "14 900",
-    period: "",
-    description:
-      "Licence perpétuelle Office 2016 Pro Plus. Word, Excel, PowerPoint, Outlook, Access, Publisher, Skype Entreprise. 1 PC.",
-    badge: null,
-    badgeColor: "",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
-  },
-  {
-    name: "Microsoft Office 2016 Famille & Petite Entreprise pour Mac",
-    image: "/images/microsoft-office-2016.svg",
-    price: "25 000",
-    period: "",
-    description:
-      "Licence perpétuelle Office 2016 pour Mac. Word, Excel, PowerPoint, OneNote, Outlook. Idéal pour les indépendants et petites structures.",
-    badge: "Mac",
-    badgeColor: "bg-gray-700",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
-  },
-  {
-    name: "Microsoft Office 2019 Professional Plus",
-    image: "/images/microsoft-office-2019.svg",
-    price: "19 000",
-    period: "",
-    description:
-      "Licence perpétuelle Office 2019 Pro Plus. Word, Excel, PowerPoint, Outlook, Access, Publisher. Fonctionnalités améliorées, 1 PC.",
-    badge: null,
-    badgeColor: "",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
-  },
-  {
     name: "Microsoft Office 2021 Professional Plus",
     image: "/images/microsoft-office-2021.svg",
     price: "29 000",
@@ -586,7 +538,7 @@ const CATEGORIES: Category[] = [
       "Achat Windows 10 Pro à Abidjan dès 29 000 F CFA, pack USB + licence à 49 000 F CFA. Microsoft 365 Business. Licences officielles, activation immédiate.",
     heroTitle: "Logiciels & licences Microsoft",
     heroDescription:
-      "Windows 10 Pro dès 29 000 F CFA, Microsoft Office 2016 dès 14 900 F CFA, Microsoft 365 Business. Licences perpétuelles et abonnements officiels Microsoft.",
+      "Windows 10 Pro dès 29 000 F CFA, Microsoft Office 2021 dès 29 000 F CFA, Office 2024 dès 59 000 F CFA, Microsoft 365 Business. Licences perpétuelles et abonnements officiels Microsoft.",
     description:
       "Windows 10 Pro, Microsoft 365, licences serveur et bureautique. Clés officielles.",
     examples: [
