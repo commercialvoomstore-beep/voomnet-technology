@@ -336,6 +336,71 @@ const PRODUCTS: Product[] = [
     link: "/logiciel-office-365",
     category: "microsoft-365",
   },
+  {
+    name: "Microsoft Project Professionnel 2019",
+    slug: "project-2019-pro",
+    image: "/images/microsoft-project-2019.svg",
+    price: "69 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Project 2019 Pro. Planification de projets, diagrammes de Gantt, gestion des ressources et suivi des tâches.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Project Professionnel 2024",
+    slug: "project-2024-pro",
+    image: "/images/microsoft-project-2024.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Project 2024 Pro. Dernière version : planification avancée, diagrammes de Gantt, rapports visuels, gestion multi-projets.",
+    badge: "Nouveau",
+    badgeColor: "bg-blue-600",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Visio 2016 Professionnel",
+    slug: "visio-2016-pro",
+    image: "/images/microsoft-visio-2016.svg",
+    price: "69 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2016 Pro. Création de diagrammes professionnels, organigrammes, plans réseau et schémas techniques.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Visio 2019 Professional",
+    slug: "visio-2019-pro",
+    image: "/images/microsoft-visio-2019.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2019 Pro. Diagrammes, organigrammes, plans de réseau, modèles BPMN et schémas techniques avancés.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Visio Professionnel 2024",
+    slug: "visio-2024-pro",
+    image: "/images/microsoft-visio-2024.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2024 Pro. Dernière version : diagrammes intelligents, collaboration en temps réel, modèles modernes.",
+    badge: "Nouveau",
+    badgeColor: "bg-blue-600",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
 ];
 
 const CATEGORIES: Category[] = [
@@ -692,6 +757,40 @@ const CATEGORIES: Category[] = [
       {
         q: "Microsoft 365 inclut-il Teams ?",
         a: "Oui, toutes les formules Microsoft 365 Business incluent Microsoft Teams pour la visioconférence, le chat et la collaboration. OneDrive 1 To et SharePoint sont aussi inclus.",
+      },
+    ],
+  },
+  {
+    icon: ShoppingBag,
+    slug: "gestion-de-projet",
+    name: "Gestion de projet",
+    metaTitle: "Microsoft Project & Visio Abidjan - Licence Pro | Prix F CFA",
+    metaDescription:
+      "Achat Microsoft Project et Visio à Abidjan : Project 2019 à 69 000 F CFA, Project 2024 et Visio 2024 à 99 000 F CFA. Licences perpétuelles officielles.",
+    heroTitle: "Microsoft Project & Visio",
+    heroDescription:
+      "Microsoft Project 2019 à 69 000 F CFA, Project 2024 à 99 000 F CFA, Visio 2024 à 99 000 F CFA. Licences perpétuelles pour la gestion de projets et la création de diagrammes.",
+    description:
+      "Microsoft Project et Visio : planification, diagrammes et gestion de projets.",
+    examples: [
+      "Project 2019 Pro à 69 000 F",
+      "Project 2024 Pro à 99 000 F",
+      "Visio 2024 Pro à 99 000 F",
+      "Diagrammes et planification",
+    ],
+    shopUrl: "https://licences.ci",
+    faq: [
+      {
+        q: "Quel est le prix de Microsoft Project à Abidjan ?",
+        a: "Microsoft Project Professionnel 2019 est à 69 000 F CFA et Project 2024 à 99 000 F CFA. Ce sont des licences perpétuelles (achat unique). Clé envoyée par e-mail, activation immédiate.",
+      },
+      {
+        q: "Quelle différence entre Microsoft Project et Visio ?",
+        a: "Microsoft Project est dédié à la planification de projets : diagrammes de Gantt, gestion des ressources, suivi des tâches. Visio est un outil de création de diagrammes : organigrammes, plans réseau, schémas techniques, flux de processus.",
+      },
+      {
+        q: "Microsoft Visio 2024 ou Visio 2019 ?",
+        a: "Visio 2024 est la dernière version avec des modèles modernisés et la collaboration en temps réel. Visio 2019 reste un excellent choix à moindre coût. Les deux sont des licences perpétuelles.",
       },
     ],
   },

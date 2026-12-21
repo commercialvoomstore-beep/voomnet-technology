@@ -35,6 +35,7 @@ const CATEGORIES: { slug: string; name: string }[] = [
   { slug: "windows-10", name: "Microsoft Windows 10" },
   { slug: "microsoft-office", name: "Microsoft Office" },
   { slug: "microsoft-365", name: "Microsoft 365 Business" },
+  { slug: "gestion-de-projet", name: "Gestion de projet" },
 ];
 
 const PRODUCTS: Product[] = [
@@ -568,6 +569,128 @@ const PRODUCTS: Product[] = [
       "Microsoft 365 Business Standard - 2 489 000 F CFA/an | Abidjan Côte d'Ivoire",
     metaDescription:
       "Microsoft 365 Business Standard à 2 489 000 F CFA/an à Abidjan. Suite Office complète + Teams, OneDrive, SharePoint. Activation immédiate.",
+  },
+  {
+    name: "Microsoft Project Professionnel 2019",
+    slug: "project-2019-pro",
+    image: "/images/microsoft-project-2019.svg",
+    price: "69 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Project 2019 Pro. Planification de projets, diagrammes de Gantt, gestion des ressources et suivi des tâches.",
+    badge: null,
+    badgeColor: "",
+    category: "gestion-de-projet",
+    features: [
+      "Planification de projets avancée",
+      "Diagrammes de Gantt interactifs",
+      "Gestion des ressources et affectations",
+      "Suivi des tâches et jalons",
+      "Rapports et tableaux de bord",
+      "Licence perpétuelle pour 1 PC",
+    ],
+    metaTitle:
+      "Microsoft Project 2019 Pro - 69 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Achetez Microsoft Project 2019 Pro à 69 000 F CFA à Abidjan. Planification, Gantt, gestion des ressources. Licence perpétuelle officielle, activation immédiate.",
+  },
+  {
+    name: "Microsoft Project Professionnel 2024",
+    slug: "project-2024-pro",
+    image: "/images/microsoft-project-2024.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Project 2024 Pro. Dernière version : planification avancée, diagrammes de Gantt, rapports visuels, gestion multi-projets.",
+    badge: "Nouveau",
+    badgeColor: "bg-blue-600",
+    category: "gestion-de-projet",
+    features: [
+      "Dernière version Microsoft Project",
+      "Planification de projets multi-équipes",
+      "Diagrammes de Gantt avancés",
+      "Gestion des ressources et coûts",
+      "Rapports visuels et tableaux de bord",
+      "Collaboration améliorée",
+      "Licence perpétuelle pour 1 PC",
+    ],
+    metaTitle:
+      "Microsoft Project 2024 Pro - 99 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Achetez Microsoft Project 2024 Pro à 99 000 F CFA à Abidjan. Dernière version, planification avancée. Licence perpétuelle officielle, activation immédiate.",
+  },
+  {
+    name: "Microsoft Visio 2016 Professionnel",
+    slug: "visio-2016-pro",
+    image: "/images/microsoft-visio-2016.svg",
+    price: "69 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2016 Pro. Création de diagrammes professionnels, organigrammes, plans réseau et schémas techniques.",
+    badge: null,
+    badgeColor: "",
+    category: "gestion-de-projet",
+    features: [
+      "Création de diagrammes professionnels",
+      "Organigrammes et flux de processus",
+      "Plans réseau et infrastructure",
+      "Schémas techniques et BPMN",
+      "Bibliothèque de formes étendue",
+      "Licence perpétuelle pour 1 PC",
+    ],
+    metaTitle:
+      "Microsoft Visio 2016 Pro - 69 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Achetez Microsoft Visio 2016 Pro à 69 000 F CFA à Abidjan. Diagrammes, organigrammes, plans réseau. Licence perpétuelle officielle, activation immédiate.",
+  },
+  {
+    name: "Microsoft Visio 2019 Professional",
+    slug: "visio-2019-pro",
+    image: "/images/microsoft-visio-2019.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2019 Pro. Diagrammes, organigrammes, plans de réseau, modèles BPMN et schémas techniques avancés.",
+    badge: null,
+    badgeColor: "",
+    category: "gestion-de-projet",
+    features: [
+      "Diagrammes professionnels avancés",
+      "Modèles BPMN et UML",
+      "Plans réseau et organigrammes",
+      "Schémas techniques détaillés",
+      "Collaboration et partage",
+      "Licence perpétuelle pour 1 PC",
+    ],
+    metaTitle:
+      "Microsoft Visio 2019 Pro - 99 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Achetez Microsoft Visio 2019 Pro à 99 000 F CFA à Abidjan. Diagrammes BPMN, organigrammes, plans réseau. Licence perpétuelle officielle, activation immédiate.",
+  },
+  {
+    name: "Microsoft Visio Professionnel 2024",
+    slug: "visio-2024-pro",
+    image: "/images/microsoft-visio-2024.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2024 Pro. Dernière version : diagrammes intelligents, collaboration en temps réel, modèles modernes.",
+    badge: "Nouveau",
+    badgeColor: "bg-blue-600",
+    category: "gestion-de-projet",
+    features: [
+      "Dernière version Microsoft Visio",
+      "Diagrammes intelligents et modernes",
+      "Collaboration en temps réel",
+      "Modèles BPMN, UML et organigrammes",
+      "Plans réseau et schémas techniques",
+      "Intégration Microsoft 365",
+      "Licence perpétuelle pour 1 PC",
+    ],
+    metaTitle:
+      "Microsoft Visio 2024 Pro - 99 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Achetez Microsoft Visio 2024 Pro à 99 000 F CFA à Abidjan. Dernière version, diagrammes intelligents. Licence perpétuelle officielle, activation immédiate.",
   },
 ];
 
