@@ -729,7 +729,7 @@ const PRODUCTS = [
   {
     name: "Microsoft System Center 2025 Datacenter 2 Core",
     slug: "system-center-2025-datacenter",
-    image: "/images/system-center-2025.svg",
+    image: "/images/system-center-2025-datacenter.webp",
     price: "2 259 000",
     period: "",
     description:
@@ -802,7 +802,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Enterprise Core CAL Suite Device 2019",
     slug: "enterprise-cal-suite-device-2019",
-    image: "/images/windows-server-2019.svg",
+    image: "/images/enterprise-cal-suite-2019.webp",
     price: "159 000",
     period: "",
     description: "Microsoft Enterprise Core CAL Suite Device 2019 pour 1 appareil. Accès complet : Windows Server, Exchange, SharePoint, Skype for Business, System Center.",
@@ -922,7 +922,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Enterprise Core CAL Suite Device 2022",
     slug: "enterprise-cal-suite-device-2022",
-    image: "/images/system-center-2025.svg",
+    image: "/images/enterprise-cal-suite-2022.webp",
     price: "189 000",
     period: "",
     description: "Microsoft Enterprise Core CAL Suite Device 2022 pour 1 appareil. Accès complet : Windows Server, Exchange, SharePoint, Skype for Business, System Center.",
@@ -934,7 +934,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Enterprise Core CAL Suite Device 2019",
     slug: "enterprise-cal-suite-device-2019-sc",
-    image: "/images/system-center-2025.svg",
+    image: "/images/enterprise-cal-suite-2019.webp",
     price: "159 000",
     period: "",
     description: "Microsoft Enterprise Core CAL Suite Device 2019 pour 1 appareil. Accès complet : Windows Server, Exchange, SharePoint, Skype for Business, System Center.",
@@ -946,7 +946,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Enterprise Core CAL Suite Device 2016",
     slug: "enterprise-cal-suite-device-2016",
-    image: "/images/system-center-2025.svg",
+    image: "/images/enterprise-cal-suite-2016.webp",
     price: "129 000",
     period: "",
     description: "Microsoft Enterprise Core CAL Suite Device 2016 pour 1 appareil. Accès unifié aux services serveurs Microsoft clés : Exchange, SharePoint, Skype for Business, System Center.",
