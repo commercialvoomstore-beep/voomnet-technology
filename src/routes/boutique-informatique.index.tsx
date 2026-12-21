@@ -135,6 +135,18 @@ const PRODUCTS = [
     category: "logiciels",
   },
   {
+    name: "Microsoft Windows 10 Enterprise LTSB 2015",
+    image: "/images/windows-10-enterprise-ltsb.png",
+    price: "159 000",
+    period: "HT",
+    description:
+      "Licence authentique Windows 10 Enterprise LTSB 2015 pour 1 poste. Branche de maintenance à long terme, stabilité maximale pour environnements critiques.",
+    badge: "Long terme",
+    badgeColor: "bg-indigo-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft Windows 10 Enterprise N LTSC 2019",
     image: "/images/windows-10-enterprise-ltsc.png",
     price: "279 000",
