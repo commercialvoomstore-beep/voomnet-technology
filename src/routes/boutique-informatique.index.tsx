@@ -248,7 +248,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Office 2021 Professional Plus",
     slug: "office-2021-pro-plus",
-    image: "/images/microsoft-office-2021.svg",
+    image: "/images/office-2021-pro-plus.webp",
     price: "29 000",
     period: "",
     description:
@@ -261,7 +261,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Office 2021 LTSC Standard pour Mac",
     slug: "office-2021-ltsc-mac",
-    image: "/images/microsoft-office-2021.svg",
+    image: "/images/office-2021-ltsc-mac.webp",
     price: "39 000",
     period: "",
     description:
@@ -274,7 +274,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Office 2021 Home and Student Mac",
     slug: "office-2021-home-student-mac",
-    image: "/images/microsoft-office-2021.svg",
+    image: "/images/office-2021-home-student-mac.webp",
     price: "129 000",
     period: "",
     description:
@@ -287,7 +287,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Office 2024 Professional Plus",
     slug: "office-2024-pro-plus",
-    image: "/images/microsoft-office-2024.svg",
+    image: "/images/office-2024-pro-plus.webp",
     price: "59 000",
     period: "",
     description:
@@ -300,7 +300,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Office 2024 LTSC Standard pour Mac",
     slug: "office-2024-ltsc-mac",
-    image: "/images/microsoft-office-2024.svg",
+    image: "/images/office-2024-ltsc-mac.webp",
     price: "59 000",
     period: "",
     description:
@@ -313,7 +313,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Office 2024 Home & Business Windows",
     slug: "office-2024-home-business",
-    image: "/images/microsoft-office-2024.svg",
+    image: "/images/office-2024-home-business.webp",
     price: "259 000",
     period: "",
     description:
@@ -378,7 +378,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Project Professionnel 2024 (Licence compte)",
     slug: "project-2024-pro",
-    image: "/images/microsoft-project-2024.svg",
+    image: "/images/microsoft-project-2024.png",
     price: "399 000",
     period: "",
     description:
@@ -417,7 +417,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Visio Professionnel 2024 (Licence compte)",
     slug: "visio-2024-pro",
-    image: "/images/microsoft-visio-2024.svg",
+    image: "/images/microsoft-visio-2024.png",
     price: "399 000",
     period: "",
     description:
@@ -430,7 +430,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Project 2021 Professional (Licence poste)",
     slug: "project-2021-pro-poste",
-    image: "/images/microsoft-project-2021.svg",
+    image: "/images/microsoft-project-2021.png",
     price: "99 000",
     period: "",
     description:
@@ -443,7 +443,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Project 2021 Professional (Licence compte)",
     slug: "project-2021-pro-compte",
-    image: "/images/microsoft-project-2021.svg",
+    image: "/images/microsoft-project-2021.png",
     price: "299 000",
     period: "",
     description:
@@ -456,7 +456,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Visio 2021 Professional (Licence poste)",
     slug: "visio-2021-pro-poste",
-    image: "/images/microsoft-visio-2021.svg",
+    image: "/images/microsoft-visio-2021.png",
     price: "99 000",
     period: "",
     description:
@@ -469,7 +469,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Visio 2021 Professional (Licence compte)",
     slug: "visio-2021-pro-compte",
-    image: "/images/microsoft-visio-2021.svg",
+    image: "/images/microsoft-visio-2021.png",
     price: "299 000",
     period: "",
     description:
@@ -482,7 +482,7 @@ const PRODUCTS = [
   {
     name: "Autodesk AEC Collection - Licence Authentique",
     slug: "autodesk-aec-collection",
-    image: "/images/autodesk-aec-collection.svg",
+    image: "/images/autodesk-aec-collection.png",
     price: "1 099 000",
     period: "",
     description:
@@ -495,7 +495,7 @@ const PRODUCTS = [
   {
     name: "Autodesk Maya - Licence Authentique",
     slug: "autodesk-maya",
-    image: "/images/autodesk-maya.svg",
+    image: "/images/autodesk-maya.png",
     price: "1 668 000",
     period: "",
     description:
@@ -508,7 +508,7 @@ const PRODUCTS = [
   {
     name: "Autodesk AutoCAD - Licence Authentique 1 an",
     slug: "autodesk-autocad-1an",
-    image: "/images/autodesk-autocad.svg",
+    image: "/images/autodesk-autocad.webp",
     price: "899 000",
     period: "/an",
     description:
@@ -521,7 +521,7 @@ const PRODUCTS = [
   {
     name: "Autodesk AutoCAD - Licence Authentique 3 ans",
     slug: "autodesk-autocad-3ans",
-    image: "/images/autodesk-autocad.svg",
+    image: "/images/autodesk-autocad.webp",
     price: "1 499 000",
     period: "/3 ans",
     description:
@@ -534,7 +534,7 @@ const PRODUCTS = [
   {
     name: "CorelDRAW Graphics Suite 365 Professional",
     slug: "coreldraw-graphics-suite-365",
-    image: "/images/coreldraw-graphics-suite.svg",
+    image: "/images/coreldraw-graphics-suite.png",
     price: "299 000",
     period: "",
     description:
@@ -547,7 +547,7 @@ const PRODUCTS = [
   {
     name: "SketchUp Pro 2025 / 2026",
     slug: "sketchup-pro-2025",
-    image: "/images/sketchup-pro.svg",
+    image: "/images/sketchup-pro.png",
     price: "299 000",
     period: "",
     description:
@@ -560,7 +560,7 @@ const PRODUCTS = [
   {
     name: "FortiGate-50G-SFP Service RMA sécurisé",
     slug: "fortigate-50g-sfp-rma",
-    image: "/images/fortigate-50g.svg",
+    image: "/images/fortigate-50g.webp",
     price: "59 000",
     period: "HT",
     description:
@@ -573,7 +573,7 @@ const PRODUCTS = [
   {
     name: "FortiGate-71F FortiConverter Service",
     slug: "fortigate-71f-forticonverter",
-    image: "/images/fortigate-71f.svg",
+    image: "/images/fortigate-71f-forticonverter.webp",
     price: "69 000",
     period: "HT",
     description:
@@ -586,7 +586,7 @@ const PRODUCTS = [
   {
     name: "FortiGate-71F Upgrade FortiCare Premium à Elite",
     slug: "fortigate-71f-upgrade-elite",
-    image: "/images/fortigate-71f.svg",
+    image: "/images/fortigate-71f-upgrade.webp",
     price: "69 000",
     period: "HT",
     description:
@@ -599,7 +599,7 @@ const PRODUCTS = [
   {
     name: "FortiGate-30G Support FortiCare Premium",
     slug: "fortigate-30g-forticare-premium",
-    image: "/images/fortigate-30g.svg",
+    image: "/images/fortigate-30g.webp",
     price: "109 000",
     period: "HT",
     description:

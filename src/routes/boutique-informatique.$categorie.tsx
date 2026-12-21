@@ -224,7 +224,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Office 2021 Professional Plus",
     slug: "office-2021-pro-plus",
-    image: "/images/microsoft-office-2021.svg",
+    image: "/images/office-2021-pro-plus.webp",
     price: "29 000",
     period: "",
     description:
@@ -237,7 +237,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Office 2021 LTSC Standard pour Mac",
     slug: "office-2021-ltsc-mac",
-    image: "/images/microsoft-office-2021.svg",
+    image: "/images/office-2021-ltsc-mac.webp",
     price: "39 000",
     period: "",
     description:
@@ -250,7 +250,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Office 2021 Home and Student Mac",
     slug: "office-2021-home-student-mac",
-    image: "/images/microsoft-office-2021.svg",
+    image: "/images/office-2021-home-student-mac.webp",
     price: "129 000",
     period: "",
     description:
@@ -263,7 +263,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Office 2024 Professional Plus",
     slug: "office-2024-pro-plus",
-    image: "/images/microsoft-office-2024.svg",
+    image: "/images/office-2024-pro-plus.webp",
     price: "59 000",
     period: "",
     description:
@@ -276,7 +276,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Office 2024 LTSC Standard pour Mac",
     slug: "office-2024-ltsc-mac",
-    image: "/images/microsoft-office-2024.svg",
+    image: "/images/office-2024-ltsc-mac.webp",
     price: "59 000",
     period: "",
     description:
@@ -289,7 +289,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Office 2024 Home & Business Windows",
     slug: "office-2024-home-business",
-    image: "/images/microsoft-office-2024.svg",
+    image: "/images/office-2024-home-business.webp",
     price: "259 000",
     period: "",
     description:
@@ -354,7 +354,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Project Professionnel 2024 (Licence compte)",
     slug: "project-2024-pro",
-    image: "/images/microsoft-project-2024.svg",
+    image: "/images/microsoft-project-2024.png",
     price: "399 000",
     period: "",
     description:
@@ -393,7 +393,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Visio Professionnel 2024 (Licence compte)",
     slug: "visio-2024-pro",
-    image: "/images/microsoft-visio-2024.svg",
+    image: "/images/microsoft-visio-2024.png",
     price: "399 000",
     period: "",
     description:
@@ -406,7 +406,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Project 2021 Professional (Licence poste)",
     slug: "project-2021-pro-poste",
-    image: "/images/microsoft-project-2021.svg",
+    image: "/images/microsoft-project-2021.png",
     price: "99 000",
     period: "",
     description: "Licence poste Microsoft Project 2021 Pro. Planification de projets, diagrammes de Gantt, gestion des ressources et suivi des tâches.",
@@ -418,7 +418,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Project 2021 Professional (Licence compte)",
     slug: "project-2021-pro-compte",
-    image: "/images/microsoft-project-2021.svg",
+    image: "/images/microsoft-project-2021.png",
     price: "299 000",
     period: "",
     description: "Licence compte Microsoft Project 2021 Pro. Planification avancée, diagrammes de Gantt, rapports et gestion multi-projets.",
@@ -430,7 +430,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Visio 2021 Professional (Licence poste)",
     slug: "visio-2021-pro-poste",
-    image: "/images/microsoft-visio-2021.svg",
+    image: "/images/microsoft-visio-2021.png",
     price: "99 000",
     period: "",
     description: "Licence poste Microsoft Visio 2021 Pro. Création de diagrammes, organigrammes, plans réseau et schémas techniques.",
@@ -442,7 +442,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Visio 2021 Professional (Licence compte)",
     slug: "visio-2021-pro-compte",
-    image: "/images/microsoft-visio-2021.svg",
+    image: "/images/microsoft-visio-2021.png",
     price: "299 000",
     period: "",
     description: "Licence compte Microsoft Visio 2021 Pro. Diagrammes professionnels, organigrammes et schémas techniques avancés.",
@@ -454,7 +454,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Autodesk AEC Collection — Licence Authentique",
     slug: "autodesk-aec-collection",
-    image: "/images/autodesk-aec-collection.svg",
+    image: "/images/autodesk-aec-collection.png",
     price: "1 099 000",
     period: "",
     description: "Collection Autodesk AEC : Revit, AutoCAD, Civil 3D, Navisworks et plus. Suite complète pour l'architecture, l'ingénierie et la construction.",
@@ -466,7 +466,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Autodesk Maya — Licence Authentique",
     slug: "autodesk-maya",
-    image: "/images/autodesk-maya.svg",
+    image: "/images/autodesk-maya.png",
     price: "1 668 000",
     period: "",
     description: "Autodesk Maya pour la modélisation 3D, l'animation, les effets visuels et le rendu. Standard de l'industrie cinéma et jeux vidéo.",
@@ -478,7 +478,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Autodesk AutoCAD — Licence Authentique (1 an)",
     slug: "autocad-1an",
-    image: "/images/autodesk-autocad.svg",
+    image: "/images/autodesk-autocad.webp",
     price: "899 000",
     period: "/an",
     description: "Licence annuelle Autodesk AutoCAD. Conception 2D et 3D, dessin technique, plans d'architecture et d'ingénierie.",
@@ -490,7 +490,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Autodesk AutoCAD — Licence Authentique (3 ans)",
     slug: "autocad-3ans",
-    image: "/images/autodesk-autocad.svg",
+    image: "/images/autodesk-autocad.webp",
     price: "1 499 000",
     period: "/3ans",
     description: "Licence 3 ans Autodesk AutoCAD. Conception 2D et 3D, dessin technique. Meilleur rapport qualité-prix pour les bureaux d'études.",
@@ -502,7 +502,7 @@ const PRODUCTS: Product[] = [
   {
     name: "CorelDRAW Graphics Suite 365 Professional",
     slug: "coreldraw-graphics-suite-365",
-    image: "/images/coreldraw-graphics-suite.svg",
+    image: "/images/coreldraw-graphics-suite.png",
     price: "299 000",
     period: "",
     description: "Suite graphique CorelDRAW 365 : illustration vectorielle, mise en page, retouche photo et typographie. Alternative professionnelle à Adobe Illustrator.",
@@ -514,7 +514,7 @@ const PRODUCTS: Product[] = [
   {
     name: "SketchUp Pro 2025",
     slug: "sketchup-pro-2025",
-    image: "/images/sketchup-pro.svg",
+    image: "/images/sketchup-pro.png",
     price: "299 000",
     period: "",
     description: "SketchUp Pro 2025 pour la modélisation 3D architecturale, le design d'intérieur et l'aménagement paysager. Rendu, plans 2D et visualisation.",
@@ -526,7 +526,7 @@ const PRODUCTS: Product[] = [
   {
     name: "FortiGate-50G-SFP — Service RMA sécurisé",
     slug: "fortigate-50g-sfp-rma",
-    image: "/images/fortigate-50g.svg",
+    image: "/images/fortigate-50g.webp",
     price: "59 000",
     period: "HT",
     description: "Service RMA sécurisé FortiGate-50G-SFP. Remplacement matériel garanti en cas de panne pour continuité de service réseau.",
@@ -538,7 +538,7 @@ const PRODUCTS: Product[] = [
   {
     name: "FortiGate-71F — FortiConverter Service",
     slug: "fortigate-71f-forticonverter",
-    image: "/images/fortigate-71f.svg",
+    image: "/images/fortigate-71f-forticonverter.webp",
     price: "69 000",
     period: "HT",
     description: "Service FortiConverter pour FortiGate-71F. Conversion de configuration ponctuelle depuis un pare-feu tiers vers FortiOS.",
@@ -550,7 +550,7 @@ const PRODUCTS: Product[] = [
   {
     name: "FortiGate-71F — Upgrade FortiCare Premium à Elite",
     slug: "fortigate-71f-upgrade-elite",
-    image: "/images/fortigate-71f.svg",
+    image: "/images/fortigate-71f-upgrade.webp",
     price: "69 000",
     period: "HT",
     description: "Mise à niveau du support FortiCare Premium vers Elite pour FortiGate-71F. SLA amélioré et support prioritaire Fortinet.",
@@ -562,7 +562,7 @@ const PRODUCTS: Product[] = [
   {
     name: "FortiGate-30G — Support FortiCare Premium",
     slug: "fortigate-30g-forticare-premium",
-    image: "/images/fortigate-30g.svg",
+    image: "/images/fortigate-30g.webp",
     price: "109 000",
     period: "HT",
     description: "Support FortiCare Premium pour FortiGate-30G. Mises à jour firmware, support technique 24/7 et remplacement matériel avancé.",
