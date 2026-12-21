@@ -40,7 +40,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/microsoft-365", changefreq: "weekly", priority: "0.9" },
           { path: "/logiciel-office-365", changefreq: "weekly", priority: "0.9" },
           { path: "/boutique-informatique", changefreq: "weekly", priority: "0.9" },
-          ...["ordinateurs", "serveurs", "reseau", "securite", "onduleurs", "imprimantes", "logiciels", "windows-10", "microsoft-office", "microsoft-365", "gestion-de-projet", "windows-server", "logiciel-de-caisse", "microsoft-system-center"].map((cat) => ({
+          ...["ordinateurs", "serveurs", "reseau", "securite", "onduleurs", "imprimantes", "logiciels", "windows-10", "microsoft-office", "microsoft-365", "gestion-de-projet", "windows-server", "logiciel-de-caisse", "microsoft-system-center", "autodesk", "multimedia", "fortinet"].map((cat) => ({
             path: `/boutique-informatique/${cat}`,
             changefreq: "weekly" as const,
             priority: "0.8",
@@ -49,10 +49,13 @@ export const Route = createFileRoute("/sitemap.xml")({
             { cat: "windows-10", slugs: ["windows-10-pro", "windows-10-pro-usb", "windows-10-education", "windows-10-pro-n-kn", "windows-10-enterprise", "windows-10-enterprise-n", "windows-10-enterprise-ltsb-2015", "windows-10-enterprise-n-ltsc-2019", "windows-10-enterprise-vda", "windows-10-enterprise-n-ltsb-2015", "windows-10-enterprise-ltsc-2021", "windows-10-iot-enterprise-ltsc-2019", "windows-10-pro-workstation"] },
             { cat: "microsoft-office", slugs: ["office-2021-pro-plus", "office-2021-ltsc-mac", "office-2021-home-student-mac", "office-2024-pro-plus", "office-2024-ltsc-mac", "office-2024-home-business"] },
             { cat: "microsoft-365", slugs: ["microsoft-365-business-basic", "microsoft-365-business-premium", "microsoft-365-business-standard"] },
-            { cat: "gestion-de-projet", slugs: ["project-2019-pro", "project-2024-pro", "visio-2016-pro", "visio-2019-pro", "visio-2024-pro"] },
+            { cat: "gestion-de-projet", slugs: ["project-2019-pro", "project-2024-pro", "visio-2016-pro", "visio-2019-pro", "visio-2024-pro", "project-2021-pro-poste", "project-2021-pro-compte", "visio-2021-pro-poste", "visio-2021-pro-compte"] },
             { cat: "windows-server", slugs: ["windows-server-standard-2019", "windows-server-standard-2022", "windows-server-2022-rds-50-user", "windows-server-2022-rds-50-device", "windows-server-2022-datacenter", "windows-server-2022-essentials", "windows-server-2022-datacenter-addon", "windows-server-2025-datacenter", "windows-server-2019-user-cal", "core-cal-suite-device-2019", "enterprise-cal-suite-device-2019"] },
             { cat: "logiciel-de-caisse", slugs: ["lotus-pecas-alacarte", "lotus-pecas-onset", "lotus-pecas-retail", "lotus-pecas-beauty", "lotus-pecas-alacarte-pizzeria", "lotus-pecas-onset-boulangerie", "lotus-pecas-onset-glacier", "lotus-pecas-retail-boucherie", "lotus-pecas-retail-supermarche", "lotus-pecas-retail-distributeur", "lotus-pecas-retail-fleuriste", "lotus-pecas-beauty-coiffure", "lotus-pecas-beauty-spa"] },
             { cat: "microsoft-system-center", slugs: ["system-center-2025-datacenter", "enterprise-cal-suite-device-2022", "enterprise-cal-suite-device-2019-sc", "enterprise-cal-suite-device-2016"] },
+            { cat: "autodesk", slugs: ["autodesk-aec-collection", "autodesk-maya", "autodesk-autocad-1an", "autodesk-autocad-3ans"] },
+            { cat: "multimedia", slugs: ["coreldraw-graphics-suite-365", "sketchup-pro-2025"] },
+            { cat: "fortinet", slugs: ["fortigate-50g-sfp-rma", "fortigate-71f-forticonverter", "fortigate-71f-upgrade-elite", "fortigate-30g-forticare-premium"] },
           ].flatMap(({ cat, slugs }) =>
             slugs.map((slug) => ({
               path: `/boutique-informatique/${cat}/${slug}`,

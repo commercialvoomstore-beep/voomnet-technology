@@ -18,6 +18,8 @@ import {
   ShoppingCart,
   Star,
   Truck,
+  Layers,
+  Palette,
   Wifi,
 } from "lucide-react";
 import { InternalLinks } from "@/components/InternalLinks";
@@ -374,13 +376,13 @@ const PRODUCTS = [
     category: "gestion-de-projet",
   },
   {
-    name: "Microsoft Project Professionnel 2024",
+    name: "Microsoft Project Professionnel 2024 (Licence compte)",
     slug: "project-2024-pro",
     image: "/images/microsoft-project-2024.svg",
-    price: "99 000",
+    price: "399 000",
     period: "",
     description:
-      "Licence perpétuelle Microsoft Project 2024 Pro. Dernière version : planification avancée, diagrammes de Gantt, rapports visuels, gestion multi-projets.",
+      "Licence compte Microsoft Project 2024 Pro. Dernière version : planification avancée, diagrammes de Gantt, rapports visuels, gestion multi-projets.",
     badge: "Nouveau",
     badgeColor: "bg-blue-600",
     link: "/boutique-informatique/gestion-de-projet",
@@ -413,17 +415,199 @@ const PRODUCTS = [
     category: "gestion-de-projet",
   },
   {
-    name: "Microsoft Visio Professionnel 2024",
+    name: "Microsoft Visio Professionnel 2024 (Licence compte)",
     slug: "visio-2024-pro",
     image: "/images/microsoft-visio-2024.svg",
-    price: "99 000",
+    price: "399 000",
     period: "",
     description:
-      "Licence perpétuelle Microsoft Visio 2024 Pro. Dernière version : diagrammes intelligents, collaboration en temps réel, modèles modernes.",
+      "Licence compte Microsoft Visio 2024 Pro. Dernière version : diagrammes intelligents, collaboration en temps réel, modèles modernes.",
     badge: "Nouveau",
     badgeColor: "bg-blue-600",
     link: "/boutique-informatique/gestion-de-projet",
     category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Project 2021 Professional (Licence poste)",
+    slug: "project-2021-pro-poste",
+    image: "/images/microsoft-project-2021.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence poste Microsoft Project 2021 Pro. Planification de projets, diagrammes de Gantt, gestion des ressources. Activation sur 1 PC.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Project 2021 Professional (Licence compte)",
+    slug: "project-2021-pro-compte",
+    image: "/images/microsoft-project-2021.svg",
+    price: "299 000",
+    period: "",
+    description:
+      "Licence compte Microsoft Project 2021 Pro. Planification avancée, diagrammes de Gantt, gestion multi-projets. Liée au compte Microsoft.",
+    badge: "Licence compte",
+    badgeColor: "bg-teal-600",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Visio 2021 Professional (Licence poste)",
+    slug: "visio-2021-pro-poste",
+    image: "/images/microsoft-visio-2021.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence poste Microsoft Visio 2021 Pro. Création de diagrammes professionnels, organigrammes, plans réseau. Activation sur 1 PC.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Visio 2021 Professional (Licence compte)",
+    slug: "visio-2021-pro-compte",
+    image: "/images/microsoft-visio-2021.svg",
+    price: "299 000",
+    period: "",
+    description:
+      "Licence compte Microsoft Visio 2021 Pro. Diagrammes professionnels, organigrammes, collaboration. Liée au compte Microsoft.",
+    badge: "Licence compte",
+    badgeColor: "bg-teal-600",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Autodesk AEC Collection - Licence Authentique",
+    slug: "autodesk-aec-collection",
+    image: "/images/autodesk-aec-collection.svg",
+    price: "1 099 000",
+    period: "",
+    description:
+      "Collection Autodesk AEC : Revit, AutoCAD, Civil 3D, Navisworks. Suite complète pour architecture, ingénierie et construction.",
+    badge: "Collection",
+    badgeColor: "bg-sky-600",
+    link: "/boutique-informatique/autodesk",
+    category: "autodesk",
+  },
+  {
+    name: "Autodesk Maya - Licence Authentique",
+    slug: "autodesk-maya",
+    image: "/images/autodesk-maya.svg",
+    price: "1 668 000",
+    period: "",
+    description:
+      "Licence authentique Autodesk Maya. Animation 3D, modélisation, simulation et rendu professionnel pour le cinéma et les jeux vidéo.",
+    badge: "3D Pro",
+    badgeColor: "bg-cyan-600",
+    link: "/boutique-informatique/autodesk",
+    category: "autodesk",
+  },
+  {
+    name: "Autodesk AutoCAD - Licence Authentique 1 an",
+    slug: "autodesk-autocad-1an",
+    image: "/images/autodesk-autocad.svg",
+    price: "899 000",
+    period: "/an",
+    description:
+      "Abonnement 1 an Autodesk AutoCAD. Conception 2D/3D, plans architecturaux, dessins techniques. Licence officielle Autodesk.",
+    badge: "1 an",
+    badgeColor: "bg-red-600",
+    link: "/boutique-informatique/autodesk",
+    category: "autodesk",
+  },
+  {
+    name: "Autodesk AutoCAD - Licence Authentique 3 ans",
+    slug: "autodesk-autocad-3ans",
+    image: "/images/autodesk-autocad.svg",
+    price: "1 499 000",
+    period: "/3 ans",
+    description:
+      "Abonnement 3 ans Autodesk AutoCAD. Conception 2D/3D, plans architecturaux, dessins techniques. Meilleur tarif sur 3 ans.",
+    badge: "3 ans",
+    badgeColor: "bg-red-700",
+    link: "/boutique-informatique/autodesk",
+    category: "autodesk",
+  },
+  {
+    name: "CorelDRAW Graphics Suite 365 Professional",
+    slug: "coreldraw-graphics-suite-365",
+    image: "/images/coreldraw-graphics-suite.svg",
+    price: "299 000",
+    period: "",
+    description:
+      "Suite graphique CorelDRAW Graphics Suite 365 Pro. Illustration vectorielle, mise en page, retouche photo et design web professionnel.",
+    badge: "Design",
+    badgeColor: "bg-green-600",
+    link: "/boutique-informatique/multimedia",
+    category: "multimedia",
+  },
+  {
+    name: "SketchUp Pro 2025 / 2026",
+    slug: "sketchup-pro-2025",
+    image: "/images/sketchup-pro.svg",
+    price: "299 000",
+    period: "",
+    description:
+      "Licence SketchUp Pro 2025/2026. Modélisation 3D intuitive pour architecture, design d'intérieur, urbanisme et ingénierie.",
+    badge: "3D",
+    badgeColor: "bg-blue-600",
+    link: "/boutique-informatique/multimedia",
+    category: "multimedia",
+  },
+  {
+    name: "FortiGate-50G-SFP Service RMA sécurisé",
+    slug: "fortigate-50g-sfp-rma",
+    image: "/images/fortigate-50g.svg",
+    price: "59 000",
+    period: "HT",
+    description:
+      "Service RMA sécurisé pour FortiGate-50G-SFP. Remplacement matériel garanti en cas de panne, continuité de service assurée.",
+    badge: "RMA",
+    badgeColor: "bg-red-600",
+    link: "/boutique-informatique/fortinet",
+    category: "fortinet",
+  },
+  {
+    name: "FortiGate-71F FortiConverter Service",
+    slug: "fortigate-71f-forticonverter",
+    image: "/images/fortigate-71f.svg",
+    price: "69 000",
+    period: "HT",
+    description:
+      "Service FortiConverter pour FortiGate-71F. Conversion de configuration ponctuelle depuis un pare-feu tiers vers FortiGate.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/fortinet",
+    category: "fortinet",
+  },
+  {
+    name: "FortiGate-71F Upgrade FortiCare Premium à Elite",
+    slug: "fortigate-71f-upgrade-elite",
+    image: "/images/fortigate-71f.svg",
+    price: "69 000",
+    period: "HT",
+    description:
+      "Upgrade FortiGate-71F de FortiCare Premium vers Elite. Support prioritaire, SLA amélioré, remplacement matériel accéléré.",
+    badge: "Upgrade",
+    badgeColor: "bg-purple-600",
+    link: "/boutique-informatique/fortinet",
+    category: "fortinet",
+  },
+  {
+    name: "FortiGate-30G Support FortiCare Premium",
+    slug: "fortigate-30g-forticare-premium",
+    image: "/images/fortigate-30g.svg",
+    price: "109 000",
+    period: "HT",
+    description:
+      "Support FortiCare Premium pour FortiGate-30G. Assistance technique 24/7, mises à jour firmware, remplacement matériel.",
+    badge: "Premium",
+    badgeColor: "bg-amber-600",
+    link: "/boutique-informatique/fortinet",
+    category: "fortinet",
   },
   {
     name: "Windows Server Standard 2019",
@@ -865,6 +1049,45 @@ const CATEGORIES = [
     ],
     shopUrl: "https://licences.ci",
   },
+  {
+    icon: Layers,
+    slug: "autodesk",
+    name: "Autodesk & Architecture",
+    description: "AutoCAD, Maya, AEC Collection : licences Autodesk pour architecture et 3D.",
+    examples: [
+      "AutoCAD 1 an à 899 000 F",
+      "Maya à 1 668 000 F",
+      "AEC Collection à 1 099 000 F",
+      "Architecture et ingénierie",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: Palette,
+    slug: "multimedia",
+    name: "Multimédia & Design",
+    description: "CorelDRAW, SketchUp Pro : logiciels de design graphique et modélisation 3D.",
+    examples: [
+      "CorelDRAW Graphics Suite 365",
+      "SketchUp Pro 2025/2026",
+      "Design graphique professionnel",
+      "Modélisation 3D",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: Shield,
+    slug: "fortinet",
+    name: "Fortinet Sécurité Réseau",
+    description: "FortiGate : services de sécurité réseau, support FortiCare et licences Fortinet.",
+    examples: [
+      "FortiGate-50G Service RMA",
+      "FortiGate-71F FortiConverter",
+      "FortiCare Premium",
+      "Sécurité réseau entreprise",
+    ],
+    shopUrl: "https://licences.ci",
+  },
 ];
 
 const BOUTIQUES = [
@@ -1286,8 +1509,92 @@ function BoutiqueInformatiquePage() {
         </div>
       </section>
 
-      {/* Rayons / Catégories */}
+      {/* Produits vedettes — Autodesk */}
       <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Architecture & 3D
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Autodesk & Architecture
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/autodesk"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir tous les produits Autodesk ({PRODUCTS.filter((p) => p.category === "autodesk").length})
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {PRODUCTS.filter((p) => p.category === "autodesk").map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Produits vedettes — Multimédia */}
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Design & Multimédia
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Multimédia & Design
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/multimedia"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir les logiciels multimédia ({PRODUCTS.filter((p) => p.category === "multimedia").length})
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {PRODUCTS.filter((p) => p.category === "multimedia").map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Produits vedettes — Fortinet */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Sécurité réseau
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Fortinet Sécurité Réseau
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/fortinet"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir les produits Fortinet ({PRODUCTS.filter((p) => p.category === "fortinet").length})
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {PRODUCTS.filter((p) => p.category === "fortinet").map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Rayons / Catégories */}
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
