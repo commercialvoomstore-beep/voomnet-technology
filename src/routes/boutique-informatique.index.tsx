@@ -450,6 +450,59 @@ const FAQ = [
   },
 ];
 
+function ProductCard({ product }: { product: (typeof PRODUCTS)[number] }) {
+  return (
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
+      <div className="relative aspect-square overflow-hidden bg-white p-6">
+        {product.badge && (
+          <span
+            className={`absolute top-3 left-3 z-10 rounded-lg px-3 py-1 text-xs font-bold text-white ${product.badgeColor}`}
+          >
+            {product.badge}
+          </span>
+        )}
+        <img
+          src={product.image}
+          alt={product.name}
+          loading="lazy"
+          decoding="async"
+          className="h-full w-full object-contain transition-transform group-hover:scale-105"
+        />
+      </div>
+      <div className="flex flex-1 flex-col p-5">
+        <h3 className="font-display text-sm font-bold text-foreground leading-snug">
+          {product.name}
+        </h3>
+        <p className="mt-1.5 flex-1 text-xs leading-relaxed text-muted-foreground">
+          {product.description}
+        </p>
+        <div className="mt-4 flex items-baseline gap-1">
+          <span className="font-display text-2xl font-extrabold text-foreground">
+            {product.price}
+          </span>
+          <span className="text-sm font-medium text-muted-foreground">
+            F CFA
+          </span>
+          {product.period && (
+            <span className="text-xs text-muted-foreground">
+              {product.period}
+            </span>
+          )}
+        </div>
+        <div className="mt-4 flex gap-2">
+          <Link
+            to="/contact"
+            className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
+          >
+            <ShoppingCart className="h-4 w-4" aria-hidden="true" />
+            Commander
+          </Link>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 function BoutiqueInformatiquePage() {
   return (
     <main>
@@ -521,16 +574,44 @@ function BoutiqueInformatiquePage() {
         </div>
       </section>
 
-      {/* Produits vedettes — Microsoft 365 */}
+      {/* Produits vedettes — Windows 10 */}
       <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-primary">
-                Produits vedettes
+                Licences Windows
               </span>
               <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Microsoft Windows 10
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/logiciels"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir tous les logiciels ({PRODUCTS.filter((p) => p.category === "logiciels").length})
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {PRODUCTS.filter((p) => !p.name.includes("365")).map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Produits vedettes — Microsoft 365 */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
                 Licences Microsoft 365
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Microsoft 365 Business
               </h2>
             </div>
             <Link
@@ -542,69 +623,15 @@ function BoutiqueInformatiquePage() {
             </Link>
           </div>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {PRODUCTS.map((product) => (
-              <article
-                key={product.name}
-                className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
-              >
-                <div className="relative aspect-square overflow-hidden bg-white p-8">
-                  {product.badge && (
-                    <span
-                      className={`absolute top-3 left-3 z-10 rounded-lg px-3 py-1 text-xs font-bold text-white ${product.badgeColor}`}
-                    >
-                      {product.badge}
-                    </span>
-                  )}
-                  <img
-                    src={product.image}
-                    alt={product.name}
-                    loading="lazy"
-                    decoding="async"
-                    className="h-full w-full object-contain transition-transform group-hover:scale-105"
-                  />
-                </div>
-                <div className="flex flex-1 flex-col p-5">
-                  <h3 className="font-display text-base font-bold text-foreground">
-                    {product.name}
-                  </h3>
-                  <p className="mt-1.5 flex-1 text-xs leading-relaxed text-muted-foreground">
-                    {product.description}
-                  </p>
-                  <div className="mt-4 flex items-baseline gap-1">
-                    <span className="font-display text-2xl font-extrabold text-foreground">
-                      {product.price}
-                    </span>
-                    <span className="text-sm font-medium text-muted-foreground">
-                      F CFA
-                    </span>
-                    <span className="text-xs text-muted-foreground">
-                      {product.period}
-                    </span>
-                  </div>
-                  <div className="mt-4 flex gap-2">
-                    <Link
-                      to="/contact"
-                      className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
-                    >
-                      <ShoppingCart className="h-4 w-4" aria-hidden="true" />
-                      Commander
-                    </Link>
-                    <Link
-                      to={product.link}
-                      className="flex items-center justify-center rounded-xl border border-border px-3 py-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:border-primary hover:text-primary"
-                    >
-                      Détails
-                    </Link>
-                  </div>
-                </div>
-              </article>
+            {PRODUCTS.filter((p) => p.name.includes("365")).map((product) => (
+              <ProductCard key={product.name} product={product} />
             ))}
           </div>
         </div>
       </section>
 
       {/* Rayons / Catégories */}
-      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
