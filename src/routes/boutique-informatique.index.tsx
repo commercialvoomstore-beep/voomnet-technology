@@ -231,6 +231,126 @@ const PRODUCTS = [
     category: "logiciels",
   },
   {
+    name: "Microsoft Office 2010 Professional",
+    image: "/images/microsoft-office-2010.svg",
+    price: "9 900",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Office 2010 Professional. Word, Excel, PowerPoint, Outlook, Access, Publisher. Clé envoyée par e-mail.",
+    badge: "Petit prix",
+    badgeColor: "bg-green-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2016 Professional Plus",
+    image: "/images/microsoft-office-2016.svg",
+    price: "14 900",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2016 Pro Plus. Word, Excel, PowerPoint, Outlook, Access, Publisher, Skype Entreprise. 1 PC.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2016 Famille & Petite Entreprise pour Mac",
+    image: "/images/microsoft-office-2016.svg",
+    price: "25 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2016 pour Mac. Word, Excel, PowerPoint, OneNote, Outlook. Idéal pour les indépendants et petites structures.",
+    badge: "Mac",
+    badgeColor: "bg-gray-700",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2019 Professional Plus",
+    image: "/images/microsoft-office-2019.svg",
+    price: "19 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2019 Pro Plus. Word, Excel, PowerPoint, Outlook, Access, Publisher. Fonctionnalités améliorées, 1 PC.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2021 Professional Plus",
+    image: "/images/microsoft-office-2021.svg",
+    price: "29 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2021 Pro Plus. Word, Excel, PowerPoint, Outlook, Access, Publisher, Teams. Co-création en temps réel, 1 PC.",
+    badge: "Populaire",
+    badgeColor: "bg-primary",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2021 LTSC Standard pour Mac",
+    image: "/images/microsoft-office-2021.svg",
+    price: "39 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2021 LTSC Standard pour Mac. Word, Excel, PowerPoint, Outlook. Support longue durée pour environnements stables.",
+    badge: "Mac",
+    badgeColor: "bg-gray-700",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2021 Home and Student Mac",
+    image: "/images/microsoft-office-2021.svg",
+    price: "129 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2021 Home & Student pour Mac. Word, Excel, PowerPoint. Idéal pour les étudiants et usage personnel.",
+    badge: "Étudiant",
+    badgeColor: "bg-violet-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2024 Professional Plus",
+    image: "/images/microsoft-office-2024.svg",
+    price: "59 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2024 Pro Plus. Dernière version : Word, Excel, PowerPoint, Outlook, Access, Publisher. Fonctionnalités IA Copilot-ready, 1 PC.",
+    badge: "Nouveau",
+    badgeColor: "bg-blue-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2024 LTSC Standard pour Mac",
+    image: "/images/microsoft-office-2024.svg",
+    price: "59 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2024 LTSC Standard pour Mac. Word, Excel, PowerPoint, Outlook. Support longue durée, dernière version.",
+    badge: "Mac",
+    badgeColor: "bg-gray-700",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Office 2024 Home & Business Windows",
+    image: "/images/microsoft-office-2024.svg",
+    price: "259 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2024 Home & Business pour Windows. Word, Excel, PowerPoint, Outlook, OneNote. Usage professionnel et personnel.",
+    badge: "Home & Business",
+    badgeColor: "bg-amber-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft 365 Business Basic",
     image: "/images/microsoft-365-business-basic.webp",
     price: "639 000",
@@ -595,7 +715,35 @@ function BoutiqueInformatiquePage() {
             </Link>
           </div>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {PRODUCTS.filter((p) => !p.name.includes("365")).map((product) => (
+            {PRODUCTS.filter((p) => p.name.includes("Windows 10")).map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Produits vedettes — Microsoft Office */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Licences Office perpétuelles
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Microsoft Office
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/logiciels"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir tous les logiciels
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {PRODUCTS.filter((p) => p.name.includes("Office") && !p.name.includes("365")).map((product) => (
               <ProductCard key={product.name} product={product} />
             ))}
           </div>
@@ -603,7 +751,7 @@ function BoutiqueInformatiquePage() {
       </section>
 
       {/* Produits vedettes — Microsoft 365 */}
-      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
@@ -631,7 +779,7 @@ function BoutiqueInformatiquePage() {
       </section>
 
       {/* Rayons / Catégories */}
-      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
