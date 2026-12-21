@@ -111,6 +111,18 @@ const PRODUCTS = [
     category: "logiciels",
   },
   {
+    name: "Microsoft Windows 10 Enterprise",
+    image: "/images/windows-10-enterprise.webp",
+    price: "79 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise pour 1 poste. Sécurité renforcée, gestion avancée des appareils, Windows Defender ATP, AppLocker.",
+    badge: "Entreprise",
+    badgeColor: "bg-sky-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft Windows 10 Enterprise N LTSC 2019",
     image: "/images/windows-10-enterprise-ltsc.png",
     price: "279 000",
