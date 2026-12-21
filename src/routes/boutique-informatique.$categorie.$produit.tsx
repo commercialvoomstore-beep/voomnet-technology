@@ -1,0 +1,991 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import {
+  ArrowLeft,
+  ArrowRight,
+  BadgeCheck,
+  CheckCircle2,
+  CreditCard,
+  Headset,
+  MessageCircle,
+  PhoneCall,
+  Shield,
+  ShoppingBag,
+  ShoppingCart,
+  Truck,
+} from "lucide-react";
+
+const BASE_URL = "https://voomnettechnology.ci";
+
+interface Product {
+  name: string;
+  slug: string;
+  image: string;
+  price: string;
+  period: string;
+  description: string;
+  badge: string | null;
+  badgeColor: string;
+  category: string;
+  features: string[];
+  metaTitle: string;
+  metaDescription: string;
+}
+
+const CATEGORIES: { slug: string; name: string }[] = [
+  { slug: "windows-10", name: "Microsoft Windows 10" },
+  { slug: "microsoft-office", name: "Microsoft Office" },
+  { slug: "microsoft-365", name: "Microsoft 365 Business" },
+];
+
+const PRODUCTS: Product[] = [
+  {
+    name: "Microsoft Windows 10 Professionnel (Pro) 32/64 bits",
+    slug: "windows-10-pro",
+    image: "/images/windows-10-pro.png",
+    price: "29 000",
+    period: "",
+    description:
+      "Licence officielle Windows 10 Pro 32/64 bits. Idéal pour les entreprises : BitLocker, Bureau à distance, Hyper-V, jonction domaine.",
+    badge: "Meilleur prix",
+    badgeColor: "bg-green-600",
+    category: "windows-10",
+    features: [
+      "Licence officielle 32/64 bits",
+      "BitLocker chiffrement des données",
+      "Bureau à distance (Remote Desktop)",
+      "Hyper-V virtualisation intégrée",
+      "Jonction domaine Active Directory",
+      "Mises à jour de sécurité Microsoft",
+      "Licence pour 1 PC",
+    ],
+    metaTitle:
+      "Windows 10 Pro 32/64 bits - 29 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Achetez Windows 10 Pro à 29 000 F CFA à Abidjan. Licence officielle Microsoft, BitLocker, Bureau à distance, Hyper-V. Activation immédiate.",
+  },
+  {
+    name: "Clé USB Bootable + Licence Windows 10 Professionnel",
+    slug: "windows-10-pro-usb",
+    image: "/images/windows-10-pro-usb.png",
+    price: "49 000",
+    period: "",
+    description:
+      "Pack complet : clé USB bootable d'installation + clé de licence officielle Windows 10 Pro. Installation facile, prêt à l'emploi.",
+    badge: "Pack complet",
+    badgeColor: "bg-purple-600",
+    category: "windows-10",
+    features: [
+      "Clé USB bootable d'installation incluse",
+      "Licence officielle Windows 10 Pro",
+      "Installation sans connexion internet",
+      "Prêt à l'emploi immédiatement",
+      "Compatible tout PC 64 bits",
+      "Boot UEFI et Legacy supporté",
+    ],
+    metaTitle:
+      "Pack USB + Licence Windows 10 Pro - 49 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Pack complet USB + licence Windows 10 Pro à 49 000 F CFA à Abidjan. Clé bootable + activation. Installation facile, prêt à l'emploi.",
+  },
+  {
+    name: "Microsoft Windows 10 Education",
+    slug: "windows-10-education",
+    image: "/images/windows-10-education.png",
+    price: "39 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Education pour 1 poste. Fonctionnalités Enterprise pour les établissements scolaires et universités.",
+    badge: "Éducation",
+    badgeColor: "bg-violet-600",
+    category: "windows-10",
+    features: [
+      "Fonctionnalités niveau Enterprise",
+      "Licence pour établissement scolaire",
+      "BitLocker et Windows Defender",
+      "Bureau à distance inclus",
+      "AppLocker gestion des applications",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Education - 39 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Education à 39 000 F CFA à Abidjan. Licence pour écoles et universités avec fonctionnalités Enterprise. Activation immédiate.",
+  },
+  {
+    name: "Microsoft Windows 10 Pro N & KN",
+    slug: "windows-10-pro-n-kn",
+    image: "/images/windows-10-pro-n-kn.png",
+    price: "49 000",
+    period: "HT",
+    description:
+      "Licence authentique Windows 10 Pro N & KN pour 1 poste. Version allégée sans Windows Media Player ni apps multimédia intégrées.",
+    badge: null,
+    badgeColor: "",
+    category: "windows-10",
+    features: [
+      "Version allégée sans multimédia",
+      "Windows Media Player non inclus",
+      "BitLocker et Bureau à distance",
+      "Hyper-V virtualisation",
+      "Jonction domaine Active Directory",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Pro N & KN - 49 000 F CFA HT | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Pro N & KN à 49 000 F CFA HT à Abidjan. Version allégée sans multimédia, BitLocker, Bureau à distance. Licence officielle.",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise",
+    slug: "windows-10-enterprise",
+    image: "/images/windows-10-enterprise.webp",
+    price: "79 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise pour 1 poste. Sécurité renforcée, gestion avancée des appareils, Windows Defender ATP, AppLocker.",
+    badge: "Entreprise",
+    badgeColor: "bg-sky-600",
+    category: "windows-10",
+    features: [
+      "Sécurité renforcée entreprise",
+      "Windows Defender ATP intégré",
+      "AppLocker contrôle des applications",
+      "Credential Guard protection",
+      "Gestion avancée des appareils",
+      "DirectAccess VPN intégré",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Enterprise - 79 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Enterprise à 79 000 F CFA à Abidjan. Sécurité renforcée, Defender ATP, AppLocker, Credential Guard. Licence officielle Microsoft.",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise N",
+    slug: "windows-10-enterprise-n",
+    image: "/images/windows-10-enterprise-n.png",
+    price: "79 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N pour 1 poste. Version Enterprise sans Windows Media Player ni apps multimédia intégrées.",
+    badge: "Entreprise N",
+    badgeColor: "bg-sky-600",
+    category: "windows-10",
+    features: [
+      "Version Enterprise sans multimédia",
+      "Windows Defender ATP intégré",
+      "AppLocker contrôle des apps",
+      "Credential Guard protection",
+      "DirectAccess VPN intégré",
+      "Gestion avancée des appareils",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Enterprise N - 79 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Enterprise N à 79 000 F CFA à Abidjan. Version sans multimédia avec Defender ATP, AppLocker. Licence officielle Microsoft.",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise LTSB 2015",
+    slug: "windows-10-enterprise-ltsb-2015",
+    image: "/images/windows-10-enterprise-ltsb.png",
+    price: "159 000",
+    period: "HT",
+    description:
+      "Licence authentique Windows 10 Enterprise LTSB 2015 pour 1 poste. Branche de maintenance à long terme, stabilité maximale pour environnements critiques.",
+    badge: "Long terme",
+    badgeColor: "bg-indigo-600",
+    category: "windows-10",
+    features: [
+      "Branche maintenance longue durée",
+      "Pas de mises à jour de fonctionnalités",
+      "Stabilité maximale garantie",
+      "10 ans de support sécurité",
+      "Idéal environnements critiques",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Enterprise LTSB 2015 - 159 000 F CFA HT | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Enterprise LTSB 2015 à 159 000 F CFA HT à Abidjan. Stabilité maximale, 10 ans de support. Licence officielle pour postes critiques.",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise N LTSC 2019",
+    slug: "windows-10-enterprise-n-ltsc-2019",
+    image: "/images/windows-10-enterprise-ltsc.png",
+    price: "279 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N LTSC 2019 pour 1 poste. Stabilité maximale, support étendu 10 ans, sans mises à jour de fonctionnalités.",
+    badge: "Entreprise",
+    badgeColor: "bg-orange-600",
+    category: "windows-10",
+    features: [
+      "Support étendu 10 ans",
+      "Pas de mises à jour de fonctionnalités",
+      "Sécurité renforcée entreprise",
+      "Sans applications multimédia",
+      "Idéal postes critiques et bornes",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Enterprise N LTSC 2019 - 279 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Enterprise N LTSC 2019 à 279 000 F CFA à Abidjan. Support 10 ans, stabilité maximale. Licence officielle pour environnements critiques.",
+  },
+  {
+    name: "Windows 10 Enterprise VDA",
+    slug: "windows-10-enterprise-vda",
+    image: "/images/windows-10-enterprise-vda.png",
+    price: "239 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise VDA pour 1 poste. Accès bureau virtuel (VDI), idéal pour les postes de travail virtualisés en entreprise.",
+    badge: "VDA",
+    badgeColor: "bg-fuchsia-600",
+    category: "windows-10",
+    features: [
+      "Accès bureau virtuel (VDI)",
+      "Virtualisation des postes de travail",
+      "Windows Virtual Desktop compatible",
+      "Licence par appareil",
+      "Support multi-session",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Enterprise VDA - 239 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Enterprise VDA à 239 000 F CFA à Abidjan. Accès bureau virtuel VDI, virtualisation. Licence officielle Microsoft.",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise N LTSB 2015",
+    slug: "windows-10-enterprise-n-ltsb-2015",
+    image: "/images/windows-10-enterprise-n-ltsb.png",
+    price: "159 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N LTSB 2015 pour 1 poste. Version N sans multimédia + branche de maintenance longue durée.",
+    badge: "LTSB N",
+    badgeColor: "bg-indigo-600",
+    category: "windows-10",
+    features: [
+      "Version N sans multimédia",
+      "Maintenance longue durée LTSB",
+      "10 ans de support sécurité",
+      "Stabilité maximale garantie",
+      "Pour environnements critiques",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Enterprise N LTSB 2015 - 159 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Enterprise N LTSB 2015 à 159 000 F CFA à Abidjan. Version N sans multimédia, support longue durée. Licence officielle.",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise LTSC 2021",
+    slug: "windows-10-enterprise-ltsc-2021",
+    image: "/images/windows-10-enterprise-ltsc-2021.png",
+    price: "349 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise LTSC 2021 pour 1 poste. Dernière version Long-Term Servicing Channel, 5 ans de support, stabilité maximale.",
+    badge: "LTSC 2021",
+    badgeColor: "bg-blue-800",
+    category: "windows-10",
+    features: [
+      "Dernière version LTSC disponible",
+      "5 ans de support mainstream",
+      "Sécurité renforcée entreprise",
+      "Pas de Store ni Edge Chromium",
+      "Pour postes fixes critiques",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Enterprise LTSC 2021 - 349 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Enterprise LTSC 2021 à 349 000 F CFA à Abidjan. Dernière version LTSC, 5 ans de support. Licence officielle Microsoft.",
+  },
+  {
+    name: "Microsoft Windows 10 IoT Enterprise 2019 LTSC",
+    slug: "windows-10-iot-enterprise-ltsc-2019",
+    image: "/images/windows-10-iot-enterprise-ltsc-2019.png",
+    price: "119 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 IoT Enterprise 2019 LTSC pour 1 poste. Conçu pour les appareils IoT, bornes, kiosques et systèmes embarqués. Support longue durée.",
+    badge: "IoT",
+    badgeColor: "bg-teal-600",
+    category: "windows-10",
+    features: [
+      "Conçu pour appareils IoT",
+      "Bornes interactives et kiosques",
+      "Systèmes embarqués industriels",
+      "Support longue durée LTSC",
+      "Verrouillage de l'interface",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 IoT Enterprise LTSC 2019 - 119 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 IoT Enterprise LTSC 2019 à 119 000 F CFA à Abidjan. Pour bornes, kiosques et IoT. Licence officielle, support longue durée.",
+  },
+  {
+    name: "Microsoft Windows 10 Pro for Workstation",
+    slug: "windows-10-pro-workstation",
+    image: "/images/windows-10-pro-workstation.png",
+    price: "219 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Pro for Workstation pour 1 poste. Conçu pour les charges de travail avancées : ReFS, mémoire persistante, 4 CPU max.",
+    badge: "Workstation",
+    badgeColor: "bg-violet-600",
+    category: "windows-10",
+    features: [
+      "Charges de travail avancées",
+      "Système de fichiers ReFS",
+      "Mémoire persistante NVDIMM",
+      "Support jusqu'à 4 processeurs",
+      "Jusqu'à 6 To de RAM",
+      "Licence pour 1 poste",
+    ],
+    metaTitle:
+      "Windows 10 Pro for Workstation - 219 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Windows 10 Pro Workstation à 219 000 F CFA à Abidjan. ReFS, 4 CPU, 6 To RAM. Licence officielle pour stations de travail avancées.",
+  },
+  {
+    name: "Microsoft Office 2021 Professional Plus",
+    slug: "office-2021-pro-plus",
+    image: "/images/microsoft-office-2021.svg",
+    price: "29 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2021 Pro Plus. Word, Excel, PowerPoint, Outlook, Access, Publisher, Teams. Co-création en temps réel, 1 PC.",
+    badge: "Populaire",
+    badgeColor: "bg-primary",
+    category: "microsoft-office",
+    features: [
+      "Licence perpétuelle (achat unique)",
+      "Word, Excel, PowerPoint, Outlook",
+      "Access, Publisher et Teams inclus",
+      "Co-création en temps réel",
+      "Compatible Windows 10 et 11",
+      "Licence pour 1 PC",
+    ],
+    metaTitle:
+      "Office 2021 Professional Plus - 29 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Microsoft Office 2021 Pro Plus à 29 000 F CFA à Abidjan. Word, Excel, PowerPoint, Outlook, Teams. Licence perpétuelle, activation immédiate.",
+  },
+  {
+    name: "Microsoft Office 2021 LTSC Standard pour Mac",
+    slug: "office-2021-ltsc-mac",
+    image: "/images/microsoft-office-2021.svg",
+    price: "39 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2021 LTSC Standard pour Mac. Word, Excel, PowerPoint, Outlook. Support longue durée pour environnements stables.",
+    badge: "Mac",
+    badgeColor: "bg-gray-700",
+    category: "microsoft-office",
+    features: [
+      "Licence perpétuelle pour Mac",
+      "Word, Excel, PowerPoint, Outlook",
+      "Support longue durée LTSC",
+      "Interface optimisée macOS",
+      "Pas d'abonnement requis",
+      "Licence pour 1 Mac",
+    ],
+    metaTitle:
+      "Office 2021 LTSC Standard Mac - 39 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Office 2021 LTSC Standard pour Mac à 39 000 F CFA à Abidjan. Word, Excel, PowerPoint, Outlook. Licence perpétuelle, support longue durée.",
+  },
+  {
+    name: "Microsoft Office 2021 Home and Student Mac",
+    slug: "office-2021-home-student-mac",
+    image: "/images/microsoft-office-2021.svg",
+    price: "129 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2021 Home & Student pour Mac. Word, Excel, PowerPoint. Idéal pour les étudiants et usage personnel.",
+    badge: "Étudiant",
+    badgeColor: "bg-violet-600",
+    category: "microsoft-office",
+    features: [
+      "Licence perpétuelle pour Mac",
+      "Word, Excel, PowerPoint inclus",
+      "Usage personnel et étudiant",
+      "Pas d'Outlook ni Access",
+      "Interface macOS native",
+      "Licence pour 1 Mac",
+    ],
+    metaTitle:
+      "Office 2021 Home & Student Mac - 129 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Office 2021 Home & Student Mac à 129 000 F CFA à Abidjan. Word, Excel, PowerPoint pour étudiants. Licence perpétuelle officielle.",
+  },
+  {
+    name: "Microsoft Office 2024 Professional Plus",
+    slug: "office-2024-pro-plus",
+    image: "/images/microsoft-office-2024.svg",
+    price: "59 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2024 Pro Plus. Dernière version : Word, Excel, PowerPoint, Outlook, Access, Publisher. Fonctionnalités IA Copilot-ready, 1 PC.",
+    badge: "Nouveau",
+    badgeColor: "bg-blue-600",
+    category: "microsoft-office",
+    features: [
+      "Dernière version Office 2024",
+      "Word, Excel, PowerPoint, Outlook",
+      "Access et Publisher inclus",
+      "Fonctionnalités IA Copilot-ready",
+      "Licence perpétuelle (achat unique)",
+      "Licence pour 1 PC",
+    ],
+    metaTitle:
+      "Office 2024 Professional Plus - 59 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Microsoft Office 2024 Pro Plus à 59 000 F CFA à Abidjan. Dernière version avec IA Copilot-ready. Licence perpétuelle, activation immédiate.",
+  },
+  {
+    name: "Microsoft Office 2024 LTSC Standard pour Mac",
+    slug: "office-2024-ltsc-mac",
+    image: "/images/microsoft-office-2024.svg",
+    price: "59 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2024 LTSC Standard pour Mac. Word, Excel, PowerPoint, Outlook. Support longue durée, dernière version.",
+    badge: "Mac",
+    badgeColor: "bg-gray-700",
+    category: "microsoft-office",
+    features: [
+      "Dernière version 2024 pour Mac",
+      "Word, Excel, PowerPoint, Outlook",
+      "Licence perpétuelle (achat unique)",
+      "Support longue durée LTSC",
+      "Interface macOS optimisée",
+      "Licence pour 1 Mac",
+    ],
+    metaTitle:
+      "Office 2024 LTSC Standard Mac - 59 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Office 2024 LTSC Standard pour Mac à 59 000 F CFA à Abidjan. Dernière version, support longue durée. Licence perpétuelle officielle.",
+  },
+  {
+    name: "Microsoft Office 2024 Home & Business Windows",
+    slug: "office-2024-home-business",
+    image: "/images/microsoft-office-2024.svg",
+    price: "259 000",
+    period: "",
+    description:
+      "Licence perpétuelle Office 2024 Home & Business pour Windows. Word, Excel, PowerPoint, Outlook, OneNote. Usage professionnel et personnel.",
+    badge: "Home & Business",
+    badgeColor: "bg-amber-600",
+    category: "microsoft-office",
+    features: [
+      "Licence perpétuelle Windows",
+      "Word, Excel, PowerPoint, Outlook, OneNote",
+      "Usage professionnel et personnel",
+      "Dernière version 2024",
+      "Pas d'abonnement requis",
+      "Licence pour 1 PC",
+    ],
+    metaTitle:
+      "Office 2024 Home & Business - 259 000 F CFA | Licence officielle Abidjan",
+    metaDescription:
+      "Office 2024 Home & Business à 259 000 F CFA à Abidjan. Word, Excel, PowerPoint, Outlook, OneNote. Licence perpétuelle officielle.",
+  },
+  {
+    name: "Microsoft 365 Business Basic",
+    slug: "microsoft-365-business-basic",
+    image: "/images/microsoft-365-business-basic.webp",
+    price: "639 000",
+    period: "/utilisateur/an",
+    description:
+      "Outlook, Teams, Word, Excel, PowerPoint en ligne, OneDrive 1 To, SharePoint.",
+    badge: null,
+    badgeColor: "",
+    category: "microsoft-365",
+    features: [
+      "Teams visioconférence et chat",
+      "Word, Excel, PowerPoint en ligne",
+      "OneDrive 1 To stockage cloud",
+      "SharePoint collaboration d'équipe",
+      "Outlook messagerie professionnelle",
+      "Par utilisateur par an",
+    ],
+    metaTitle:
+      "Microsoft 365 Business Basic - 639 000 F CFA/an | Abidjan Côte d'Ivoire",
+    metaDescription:
+      "Microsoft 365 Business Basic à 639 000 F CFA/an à Abidjan. Teams, Outlook, OneDrive 1 To, SharePoint. Activation immédiate.",
+  },
+  {
+    name: "Microsoft 365 Business Premium",
+    slug: "microsoft-365-business-premium",
+    image: "/images/microsoft-365-business-premium.webp",
+    price: "329 000",
+    period: "/utilisateur/an",
+    description:
+      "Toutes les apps Office + sécurité avancée, gestion des appareils et protection contre les menaces.",
+    badge: "Sécurité avancée",
+    badgeColor: "bg-blue-600",
+    category: "microsoft-365",
+    features: [
+      "Toutes les apps Office bureau et en ligne",
+      "Sécurité avancée Microsoft Defender",
+      "Gestion des appareils Microsoft Intune",
+      "Protection contre les menaces avancées",
+      "OneDrive 1 To par utilisateur",
+      "Par utilisateur par an",
+    ],
+    metaTitle:
+      "Microsoft 365 Business Premium - 329 000 F CFA/an | Abidjan Côte d'Ivoire",
+    metaDescription:
+      "Microsoft 365 Business Premium à 329 000 F CFA/an à Abidjan. Apps Office + sécurité avancée Defender et Intune. Activation immédiate.",
+  },
+  {
+    name: "Microsoft 365 Business Standard",
+    slug: "microsoft-365-business-standard",
+    image: "/images/microsoft-365-business-standard.webp",
+    price: "2 489 000",
+    period: "/utilisateur/an",
+    description:
+      "Suite complète Office bureau + Teams, OneDrive 1 To, SharePoint, Exchange. La formule pro.",
+    badge: "Populaire",
+    badgeColor: "bg-primary",
+    category: "microsoft-365",
+    features: [
+      "Suite complète Office bureau installée",
+      "Teams, Outlook, Exchange inclus",
+      "OneDrive 1 To et SharePoint",
+      "Apps de productivité avancées",
+      "Webinaires et événements en ligne",
+      "Par utilisateur par an",
+    ],
+    metaTitle:
+      "Microsoft 365 Business Standard - 2 489 000 F CFA/an | Abidjan Côte d'Ivoire",
+    metaDescription:
+      "Microsoft 365 Business Standard à 2 489 000 F CFA/an à Abidjan. Suite Office complète + Teams, OneDrive, SharePoint. Activation immédiate.",
+  },
+];
+
+function findProduct(
+  categorySlug: string,
+  productSlug: string,
+): Product | undefined {
+  return PRODUCTS.find(
+    (p) => p.category === categorySlug && p.slug === productSlug,
+  );
+}
+
+function findCategoryName(slug: string): string {
+  return CATEGORIES.find((c) => c.slug === slug)?.name ?? slug;
+}
+
+function getRelatedProducts(product: Product): Product[] {
+  return PRODUCTS.filter(
+    (p) => p.category === product.category && p.slug !== product.slug,
+  ).slice(0, 4);
+}
+
+function priceToNumber(price: string): number {
+  return parseInt(price.replace(/\s/g, ""), 10);
+}
+
+export const Route = createFileRoute(
+  "/boutique-informatique/$categorie/$produit",
+)({
+  head: ({ params }) => {
+    const product = findProduct(params.categorie, params.produit);
+    if (!product)
+      return {
+        meta: [{ title: "Produit introuvable" }],
+      };
+    return {
+      meta: [
+        { title: product.metaTitle },
+        { name: "description", content: product.metaDescription },
+        {
+          name: "keywords",
+          content: `${product.name}, licence ${product.name}, ${product.name} abidjan, ${product.name} prix, acheter ${product.name} côte d'ivoire`,
+        },
+        { property: "og:title", content: product.metaTitle },
+        { property: "og:description", content: product.metaDescription },
+        { property: "og:type", content: "product" },
+        {
+          property: "og:url",
+          content: `${BASE_URL}/boutique-informatique/${product.category}/${product.slug}`,
+        },
+        {
+          property: "og:image",
+          content: `${BASE_URL}${product.image}`,
+        },
+        { name: "twitter:card", content: "summary_large_image" },
+        {
+          name: "twitter:image",
+          content: `${BASE_URL}${product.image}`,
+        },
+      ],
+      links: [
+        {
+          rel: "canonical",
+          href: `${BASE_URL}/boutique-informatique/${product.category}/${product.slug}`,
+        },
+      ],
+      scripts: [
+        {
+          type: "application/ld+json",
+          children: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Product",
+            name: product.name,
+            description: product.description,
+            image: `${BASE_URL}${product.image}`,
+            brand: {
+              "@type": "Brand",
+              name: "Microsoft",
+            },
+            offers: {
+              "@type": "Offer",
+              price: priceToNumber(product.price),
+              priceCurrency: "XOF",
+              availability: "https://schema.org/InStock",
+              seller: {
+                "@type": "Organization",
+                name: "Voomnet Technology",
+                url: BASE_URL,
+              },
+            },
+          }),
+        },
+      ],
+    };
+  },
+  component: ProduitPage,
+});
+
+function ProduitPage() {
+  const { categorie, produit } = Route.useParams();
+  const product = findProduct(categorie, produit);
+
+  if (!product) {
+    throw notFound();
+  }
+
+  const categoryName = findCategoryName(categorie);
+  const related = getRelatedProducts(product);
+  const whatsappText = encodeURIComponent(
+    `Bonjour Voomnet, je souhaite commander : ${product.name} à ${product.price} F CFA`,
+  );
+
+  return (
+    <main>
+      {/* Hero breadcrumb */}
+      <section className="relative overflow-hidden bg-brand-navy pt-32 pb-8 text-secondary-foreground sm:pt-36 sm:pb-10">
+        <div
+          className="pointer-events-none absolute inset-0 opacity-40"
+          style={{
+            backgroundImage:
+              "radial-gradient(circle at 20% 20%, oklch(0.53 0.21 262 / 0.35), transparent 45%), radial-gradient(circle at 80% 0%, oklch(0.53 0.21 262 / 0.25), transparent 40%)",
+          }}
+          aria-hidden="true"
+        />
+        <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+          <nav
+            aria-label="Fil d'Ariane"
+            className="mb-4 flex flex-wrap items-center gap-1.5 text-sm text-white/60"
+          >
+            <Link
+              to="/boutique-informatique"
+              className="transition-colors hover:text-white"
+            >
+              Boutique
+            </Link>
+            <ArrowRight className="h-3 w-3" aria-hidden="true" />
+            <Link
+              to={`/boutique-informatique/${categorie}`}
+              className="transition-colors hover:text-white"
+            >
+              {categoryName}
+            </Link>
+            <ArrowRight className="h-3 w-3" aria-hidden="true" />
+            <span className="text-white/90">{product.name}</span>
+          </nav>
+          <Link
+            to={`/boutique-informatique/${categorie}`}
+            className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-white/80 transition-colors hover:bg-white/20"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+            Retour à {categoryName}
+          </Link>
+        </div>
+      </section>
+
+      {/* Trust bar */}
+      <section className="border-b border-border bg-card px-4 py-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-6 text-xs font-medium text-muted-foreground sm:gap-10 sm:text-sm">
+          <span className="flex items-center gap-2">
+            <Truck className="h-4 w-4 text-primary" aria-hidden="true" />
+            Livraison Abidjan &amp; CI
+          </span>
+          <span className="flex items-center gap-2">
+            <BadgeCheck className="h-4 w-4 text-primary" aria-hidden="true" />
+            Licence officielle
+          </span>
+          <span className="flex items-center gap-2">
+            <CreditCard className="h-4 w-4 text-primary" aria-hidden="true" />
+            Mobile Money &amp; Virement
+          </span>
+          <span className="flex items-center gap-2">
+            <Headset className="h-4 w-4 text-primary" aria-hidden="true" />
+            Support technique inclus
+          </span>
+        </div>
+      </section>
+
+      {/* Product detail */}
+      <section className="bg-background px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
+            {/* Image */}
+            <div className="relative overflow-hidden rounded-2xl border border-border bg-white p-8">
+              {product.badge && (
+                <span
+                  className={`absolute top-4 left-4 z-10 rounded-lg px-4 py-1.5 text-sm font-bold text-white ${product.badgeColor}`}
+                >
+                  {product.badge}
+                </span>
+              )}
+              <img
+                src={product.image}
+                alt={product.name}
+                className="h-full w-full object-contain"
+              />
+            </div>
+
+            {/* Info */}
+            <div className="flex flex-col">
+              <h1 className="font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                {product.name}
+              </h1>
+
+              <div className="mt-4 flex items-baseline gap-2">
+                <span className="font-display text-4xl font-extrabold text-primary">
+                  {product.price}
+                </span>
+                <span className="text-lg font-medium text-muted-foreground">
+                  F CFA
+                </span>
+                {product.period && (
+                  <span className="text-sm text-muted-foreground">
+                    {product.period}
+                  </span>
+                )}
+              </div>
+
+              <p className="mt-6 text-base leading-relaxed text-muted-foreground">
+                {product.description}
+              </p>
+
+              {/* Features */}
+              <div className="mt-6">
+                <h2 className="text-sm font-bold uppercase tracking-wider text-foreground">
+                  Caractéristiques
+                </h2>
+                <ul className="mt-3 space-y-2">
+                  {product.features.map((feature) => (
+                    <li
+                      key={feature}
+                      className="flex items-start gap-2.5 text-sm text-muted-foreground"
+                    >
+                      <CheckCircle2
+                        className="mt-0.5 h-4 w-4 flex-shrink-0 text-primary"
+                        aria-hidden="true"
+                      />
+                      {feature}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              {/* CTA buttons */}
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href={`https://wa.me/2250100949494?text=${whatsappText}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-green-600 px-6 py-3.5 font-semibold text-white shadow-lg shadow-green-600/30 transition-transform hover:-translate-y-0.5"
+                >
+                  <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                  Commander via WhatsApp
+                </a>
+                <Link
+                  to="/contact"
+                  className="flex flex-1 items-center justify-center gap-2 rounded-xl border border-border bg-card px-6 py-3.5 font-semibold text-foreground transition-all hover:-translate-y-0.5 hover:border-primary hover:text-primary"
+                >
+                  <PhoneCall className="h-5 w-5" aria-hidden="true" />
+                  Demander un devis
+                </Link>
+              </div>
+
+              {/* Guarantees */}
+              <div className="mt-6 grid grid-cols-2 gap-3">
+                <div className="flex items-center gap-2 rounded-xl bg-muted p-3 text-xs font-medium text-muted-foreground">
+                  <Shield
+                    className="h-4 w-4 text-primary"
+                    aria-hidden="true"
+                  />
+                  Licence officielle Microsoft
+                </div>
+                <div className="flex items-center gap-2 rounded-xl bg-muted p-3 text-xs font-medium text-muted-foreground">
+                  <BadgeCheck
+                    className="h-4 w-4 text-primary"
+                    aria-hidden="true"
+                  />
+                  Activation immédiate
+                </div>
+                <div className="flex items-center gap-2 rounded-xl bg-muted p-3 text-xs font-medium text-muted-foreground">
+                  <Truck
+                    className="h-4 w-4 text-primary"
+                    aria-hidden="true"
+                  />
+                  Livraison Côte d'Ivoire
+                </div>
+                <div className="flex items-center gap-2 rounded-xl bg-muted p-3 text-xs font-medium text-muted-foreground">
+                  <Headset
+                    className="h-4 w-4 text-primary"
+                    aria-hidden="true"
+                  />
+                  Support technique inclus
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Related products */}
+      {related.length > 0 && (
+        <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+              <div>
+                <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                  Produits similaires
+                </span>
+                <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                  Autres {categoryName}
+                </h2>
+              </div>
+              <Link
+                to={`/boutique-informatique/${categorie}`}
+                className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+              >
+                Voir tout
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+              {related.map((p) => (
+                <Link
+                  key={p.slug}
+                  to={`/boutique-informatique/${p.category}/${p.slug}`}
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+                >
+                  <div className="relative aspect-square overflow-hidden bg-white p-6">
+                    {p.badge && (
+                      <span
+                        className={`absolute top-3 left-3 z-10 rounded-lg px-3 py-1 text-xs font-bold text-white ${p.badgeColor}`}
+                      >
+                        {p.badge}
+                      </span>
+                    )}
+                    <img
+                      src={p.image}
+                      alt={p.name}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-contain transition-transform group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col p-5">
+                    <h3 className="font-display text-sm font-bold text-foreground leading-snug">
+                      {p.name}
+                    </h3>
+                    <div className="mt-3 flex items-baseline gap-1">
+                      <span className="font-display text-xl font-extrabold text-foreground">
+                        {p.price}
+                      </span>
+                      <span className="text-sm font-medium text-muted-foreground">
+                        F CFA
+                      </span>
+                      {p.period && (
+                        <span className="text-xs text-muted-foreground">
+                          {p.period}
+                        </span>
+                      )}
+                    </div>
+                    <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
+                      <ShoppingBag
+                        className="h-3.5 w-3.5"
+                        aria-hidden="true"
+                      />
+                      Voir le produit
+                      <ArrowRight
+                        className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1"
+                        aria-hidden="true"
+                      />
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* CTA */}
+      <section className="bg-background px-4 pb-16 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-primary px-6 py-14 text-center text-primary-foreground shadow-xl sm:px-12">
+          <div
+            className="pointer-events-none absolute inset-0 opacity-30"
+            style={{
+              backgroundImage:
+                "radial-gradient(circle at 85% 15%, oklch(1 0 0 / 0.25), transparent 45%)",
+            }}
+            aria-hidden="true"
+          />
+          <div className="relative">
+            <h2 className="mx-auto max-w-2xl text-balance font-display text-3xl font-bold sm:text-4xl">
+              Besoin d&#x27;un devis personnalisé ?
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-pretty text-primary-foreground/85">
+              Devis gratuit sous 48h. Licences officielles Microsoft, livrées et
+              activées par nos techniciens certifiés à Abidjan.
+            </p>
+            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-7 py-3.5 font-semibold text-primary shadow-lg transition-transform hover:-translate-y-0.5"
+              >
+                <PhoneCall className="h-4 w-4" aria-hidden="true" />
+                Contactez-nous
+              </Link>
+              <a
+                href={`https://wa.me/2250100949494?text=${whatsappText}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-7 py-3.5 font-semibold transition-colors hover:bg-white/20"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}

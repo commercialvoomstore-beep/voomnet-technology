@@ -44,6 +44,7 @@ import { Route as VideosurveillanceIndexRouteImport } from './routes/videosurvei
 import { Route as VideosurveillanceServiceRouteImport } from './routes/videosurveillance.$service'
 import { Route as FormationPoleIndexRouteImport } from './routes/Formation.$pole.index'
 import { Route as FormationPoleModuleRouteImport } from './routes/Formation.$pole.$module'
+import { Route as BoutiqueInformatiqueCategorieProduitRouteImport } from './routes/boutique-informatique.$categorie.$produit'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -233,6 +234,12 @@ const FormationPoleModuleRoute = FormationPoleModuleRouteImport.update({
   path: '/Formation/$pole/$module',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BoutiqueInformatiqueCategorieProduitRoute =
+  BoutiqueInformatiqueCategorieProduitRouteImport.update({
+    id: '/$produit',
+    path: '/$produit',
+    getParentRoute: () => BoutiqueInformatiqueCategorieRoute,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -250,7 +257,7 @@ export interface FileRoutesByFullPath {
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
   '/alarme-anti-intrusion/$service': typeof AlarmeAntiIntrusionServiceRoute
-  '/boutique-informatique/$categorie': typeof BoutiqueInformatiqueCategorieRoute
+  '/boutique-informatique/$categorie': typeof BoutiqueInformatiqueCategorieRouteWithChildren
   '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
@@ -269,6 +276,7 @@ export interface FileRoutesByFullPath {
   '/telephonie-entreprise/': typeof TelephonieEntrepriseIndexRoute
   '/videosurveillance/': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
+  '/boutique-informatique/$categorie/$produit': typeof BoutiqueInformatiqueCategorieProduitRoute
   '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
 export interface FileRoutesByTo {
@@ -287,7 +295,7 @@ export interface FileRoutesByTo {
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
   '/alarme-anti-intrusion/$service': typeof AlarmeAntiIntrusionServiceRoute
-  '/boutique-informatique/$categorie': typeof BoutiqueInformatiqueCategorieRoute
+  '/boutique-informatique/$categorie': typeof BoutiqueInformatiqueCategorieRouteWithChildren
   '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
@@ -306,6 +314,7 @@ export interface FileRoutesByTo {
   '/telephonie-entreprise': typeof TelephonieEntrepriseIndexRoute
   '/videosurveillance': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
+  '/boutique-informatique/$categorie/$produit': typeof BoutiqueInformatiqueCategorieProduitRoute
   '/Formation/$pole': typeof FormationPoleIndexRoute
 }
 export interface FileRoutesById {
@@ -325,7 +334,7 @@ export interface FileRoutesById {
   '/Infogerance/$domaine': typeof InfogeranceDomaineRoute
   '/Web-SEO/$service': typeof WebSEOServiceRoute
   '/alarme-anti-intrusion/$service': typeof AlarmeAntiIntrusionServiceRoute
-  '/boutique-informatique/$categorie': typeof BoutiqueInformatiqueCategorieRoute
+  '/boutique-informatique/$categorie': typeof BoutiqueInformatiqueCategorieRouteWithChildren
   '/controle-acces/$service': typeof ControleAccesServiceRoute
   '/infrastructure-reseaux/$service': typeof InfrastructureReseauxServiceRoute
   '/interconnexion-sites/$service': typeof InterconnexionSitesServiceRoute
@@ -344,6 +353,7 @@ export interface FileRoutesById {
   '/telephonie-entreprise/': typeof TelephonieEntrepriseIndexRoute
   '/videosurveillance/': typeof VideosurveillanceIndexRoute
   '/Formation/$pole/$module': typeof FormationPoleModuleRoute
+  '/boutique-informatique/$categorie/$produit': typeof BoutiqueInformatiqueCategorieProduitRoute
   '/Formation/$pole/': typeof FormationPoleIndexRoute
 }
 export interface FileRouteTypes {
@@ -383,6 +393,7 @@ export interface FileRouteTypes {
     | '/telephonie-entreprise/'
     | '/videosurveillance/'
     | '/Formation/$pole/$module'
+    | '/boutique-informatique/$categorie/$produit'
     | '/Formation/$pole/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -420,6 +431,7 @@ export interface FileRouteTypes {
     | '/telephonie-entreprise'
     | '/videosurveillance'
     | '/Formation/$pole/$module'
+    | '/boutique-informatique/$categorie/$produit'
     | '/Formation/$pole'
   id:
     | '__root__'
@@ -457,6 +469,7 @@ export interface FileRouteTypes {
     | '/telephonie-entreprise/'
     | '/videosurveillance/'
     | '/Formation/$pole/$module'
+    | '/boutique-informatique/$categorie/$produit'
     | '/Formation/$pole/'
   fileRoutesById: FileRoutesById
 }
@@ -476,7 +489,7 @@ export interface RootRouteChildren {
   InfogeranceDomaineRoute: typeof InfogeranceDomaineRoute
   WebSEOServiceRoute: typeof WebSEOServiceRoute
   AlarmeAntiIntrusionServiceRoute: typeof AlarmeAntiIntrusionServiceRoute
-  BoutiqueInformatiqueCategorieRoute: typeof BoutiqueInformatiqueCategorieRoute
+  BoutiqueInformatiqueCategorieRoute: typeof BoutiqueInformatiqueCategorieRouteWithChildren
   ControleAccesServiceRoute: typeof ControleAccesServiceRoute
   InfrastructureReseauxServiceRoute: typeof InfrastructureReseauxServiceRoute
   InterconnexionSitesServiceRoute: typeof InterconnexionSitesServiceRoute
@@ -745,8 +758,30 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FormationPoleModuleRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/boutique-informatique/$categorie/$produit': {
+      id: '/boutique-informatique/$categorie/$produit'
+      path: '/$produit'
+      fullPath: '/boutique-informatique/$categorie/$produit'
+      preLoaderRoute: typeof BoutiqueInformatiqueCategorieProduitRouteImport
+      parentRoute: typeof BoutiqueInformatiqueCategorieRoute
+    }
   }
 }
+
+interface BoutiqueInformatiqueCategorieRouteChildren {
+  BoutiqueInformatiqueCategorieProduitRoute: typeof BoutiqueInformatiqueCategorieProduitRoute
+}
+
+const BoutiqueInformatiqueCategorieRouteChildren: BoutiqueInformatiqueCategorieRouteChildren =
+  {
+    BoutiqueInformatiqueCategorieProduitRoute:
+      BoutiqueInformatiqueCategorieProduitRoute,
+  }
+
+const BoutiqueInformatiqueCategorieRouteWithChildren =
+  BoutiqueInformatiqueCategorieRoute._addFileChildren(
+    BoutiqueInformatiqueCategorieRouteChildren,
+  )
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
@@ -764,7 +799,8 @@ const rootRouteChildren: RootRouteChildren = {
   InfogeranceDomaineRoute: InfogeranceDomaineRoute,
   WebSEOServiceRoute: WebSEOServiceRoute,
   AlarmeAntiIntrusionServiceRoute: AlarmeAntiIntrusionServiceRoute,
-  BoutiqueInformatiqueCategorieRoute: BoutiqueInformatiqueCategorieRoute,
+  BoutiqueInformatiqueCategorieRoute:
+    BoutiqueInformatiqueCategorieRouteWithChildren,
   ControleAccesServiceRoute: ControleAccesServiceRoute,
   InfrastructureReseauxServiceRoute: InfrastructureReseauxServiceRoute,
   InterconnexionSitesServiceRoute: InterconnexionSitesServiceRoute,

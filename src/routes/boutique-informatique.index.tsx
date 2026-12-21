@@ -76,6 +76,7 @@ export const Route = createFileRoute("/boutique-informatique/")({
 const PRODUCTS = [
   {
     name: "Microsoft Windows 10 Professionnel (Pro) 32/64 bits",
+    slug: "windows-10-pro",
     image: "/images/windows-10-pro.png",
     price: "29 000",
     period: "",
@@ -88,6 +89,7 @@ const PRODUCTS = [
   },
   {
     name: "Clé USB Bootable + Licence Windows 10 Professionnel",
+    slug: "windows-10-pro-usb",
     image: "/images/windows-10-pro-usb.png",
     price: "49 000",
     period: "",
@@ -100,6 +102,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Education",
+    slug: "windows-10-education",
     image: "/images/windows-10-education.png",
     price: "39 000",
     period: "",
@@ -112,6 +115,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Pro N & KN",
+    slug: "windows-10-pro-n-kn",
     image: "/images/windows-10-pro-n-kn.png",
     price: "49 000",
     period: "HT",
@@ -124,6 +128,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Enterprise",
+    slug: "windows-10-enterprise",
     image: "/images/windows-10-enterprise.webp",
     price: "79 000",
     period: "",
@@ -136,6 +141,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Enterprise N",
+    slug: "windows-10-enterprise-n",
     image: "/images/windows-10-enterprise-n.png",
     price: "79 000",
     period: "",
@@ -148,6 +154,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Enterprise LTSB 2015",
+    slug: "windows-10-enterprise-ltsb-2015",
     image: "/images/windows-10-enterprise-ltsb.png",
     price: "159 000",
     period: "HT",
@@ -160,6 +167,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Enterprise N LTSC 2019",
+    slug: "windows-10-enterprise-n-ltsc-2019",
     image: "/images/windows-10-enterprise-ltsc.png",
     price: "279 000",
     period: "",
@@ -172,6 +180,7 @@ const PRODUCTS = [
   },
   {
     name: "Windows 10 Enterprise VDA",
+    slug: "windows-10-enterprise-vda",
     image: "/images/windows-10-enterprise-vda.png",
     price: "239 000",
     period: "",
@@ -184,6 +193,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Enterprise N LTSB 2015",
+    slug: "windows-10-enterprise-n-ltsb-2015",
     image: "/images/windows-10-enterprise-n-ltsb.png",
     price: "159 000",
     period: "",
@@ -196,6 +206,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Enterprise LTSC 2021",
+    slug: "windows-10-enterprise-ltsc-2021",
     image: "/images/windows-10-enterprise-ltsc-2021.png",
     price: "349 000",
     period: "",
@@ -208,6 +219,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 IoT Enterprise 2019 LTSC",
+    slug: "windows-10-iot-enterprise-ltsc-2019",
     image: "/images/windows-10-iot-enterprise-ltsc-2019.png",
     price: "119 000",
     period: "",
@@ -220,6 +232,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Windows 10 Pro for Workstation",
+    slug: "windows-10-pro-workstation",
     image: "/images/windows-10-pro-workstation.png",
     price: "219 000",
     period: "",
@@ -232,6 +245,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Office 2021 Professional Plus",
+    slug: "office-2021-pro-plus",
     image: "/images/microsoft-office-2021.svg",
     price: "29 000",
     period: "",
@@ -244,6 +258,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Office 2021 LTSC Standard pour Mac",
+    slug: "office-2021-ltsc-mac",
     image: "/images/microsoft-office-2021.svg",
     price: "39 000",
     period: "",
@@ -256,6 +271,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Office 2021 Home and Student Mac",
+    slug: "office-2021-home-student-mac",
     image: "/images/microsoft-office-2021.svg",
     price: "129 000",
     period: "",
@@ -268,6 +284,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Office 2024 Professional Plus",
+    slug: "office-2024-pro-plus",
     image: "/images/microsoft-office-2024.svg",
     price: "59 000",
     period: "",
@@ -280,6 +297,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Office 2024 LTSC Standard pour Mac",
+    slug: "office-2024-ltsc-mac",
     image: "/images/microsoft-office-2024.svg",
     price: "59 000",
     period: "",
@@ -292,6 +310,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft Office 2024 Home & Business Windows",
+    slug: "office-2024-home-business",
     image: "/images/microsoft-office-2024.svg",
     price: "259 000",
     period: "",
@@ -304,6 +323,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft 365 Business Basic",
+    slug: "microsoft-365-business-basic",
     image: "/images/microsoft-365-business-basic.webp",
     price: "639 000",
     period: "/utilisateur/an",
@@ -316,6 +336,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft 365 Business Premium",
+    slug: "microsoft-365-business-premium",
     image: "/images/microsoft-365-business-premium.webp",
     price: "329 000",
     period: "/utilisateur/an",
@@ -328,6 +349,7 @@ const PRODUCTS = [
   },
   {
     name: "Microsoft 365 Business Standard",
+    slug: "microsoft-365-business-standard",
     image: "/images/microsoft-365-business-standard.webp",
     price: "2 489 000",
     period: "/utilisateur/an",
@@ -506,11 +528,11 @@ function ProductCard({ product }: { product: (typeof PRODUCTS)[number] }) {
         </div>
         <div className="mt-4 flex gap-2">
           <Link
-            to="/contact"
+            to={`/boutique-informatique/${product.category}/${product.slug}`}
             className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
           >
             <ShoppingCart className="h-4 w-4" aria-hidden="true" />
-            Commander
+            Voir le produit
           </Link>
         </div>
       </div>
