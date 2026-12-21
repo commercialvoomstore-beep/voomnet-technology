@@ -567,7 +567,10 @@ const FAQ = [
 
 function ProductCard({ product }: { product: (typeof PRODUCTS)[number] }) {
   return (
-    <article className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
+    <Link
+      to={`/boutique-informatique/${product.category}/${product.slug}`}
+      className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+    >
       <div className="relative aspect-square overflow-hidden bg-white p-6">
         {product.badge && (
           <span
@@ -605,16 +608,13 @@ function ProductCard({ product }: { product: (typeof PRODUCTS)[number] }) {
           )}
         </div>
         <div className="mt-4 flex gap-2">
-          <Link
-            to={`/boutique-informatique/${product.category}/${product.slug}`}
-            className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
-          >
+          <span className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-transform group-hover:-translate-y-0.5">
             <ShoppingCart className="h-4 w-4" aria-hidden="true" />
             Voir le produit
-          </Link>
+          </span>
         </div>
       </div>
-    </article>
+    </Link>
   );
 }
 
