@@ -1,0 +1,759 @@
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import {
+  ArrowLeft,
+  ArrowRight,
+  BadgeCheck,
+  CheckCircle2,
+  Cpu,
+  CreditCard,
+  HardDrive,
+  Headset,
+  Laptop,
+  Network,
+  PhoneCall,
+  Printer,
+  Server,
+  Shield,
+  ShoppingBag,
+  ShoppingCart,
+  Truck,
+} from "lucide-react";
+import { InternalLinks } from "@/components/InternalLinks";
+
+const BASE_URL = "https://voomnettechnology.ci";
+
+interface Product {
+  name: string;
+  image: string;
+  price: string;
+  period: string;
+  description: string;
+  badge: string | null;
+  badgeColor: string;
+  link: string;
+  category: string;
+}
+
+interface Category {
+  icon: React.ComponentType<{ className?: string; "aria-hidden"?: string }>;
+  slug: string;
+  name: string;
+  metaTitle: string;
+  metaDescription: string;
+  heroTitle: string;
+  heroDescription: string;
+  description: string;
+  examples: string[];
+  shopUrl: string;
+  faq: { q: string; a: string }[];
+}
+
+const PRODUCTS: Product[] = [
+  {
+    name: "Microsoft Windows 10 Professionnel (Pro) 32/64 bits",
+    image: "/images/windows-10-pro.png",
+    price: "29 000",
+    period: "",
+    description:
+      "Licence officielle Windows 10 Pro 32/64 bits. Idéal pour les entreprises : BitLocker, Bureau à distance, Hyper-V, jonction domaine.",
+    badge: "Meilleur prix",
+    badgeColor: "bg-green-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Clé USB Bootable + Licence Windows 10 Professionnel",
+    image: "/images/windows-10-pro-usb.png",
+    price: "49 000",
+    period: "",
+    description:
+      "Pack complet : clé USB bootable d'installation + clé de licence officielle Windows 10 Pro. Installation facile, prêt à l'emploi.",
+    badge: "Pack complet",
+    badgeColor: "bg-purple-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Education",
+    image: "/images/windows-10-education.png",
+    price: "39 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Education pour 1 poste. Fonctionnalités Enterprise pour les établissements scolaires et universités.",
+    badge: "Éducation",
+    badgeColor: "bg-violet-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise N LTSC 2019",
+    image: "/images/windows-10-enterprise-ltsc.png",
+    price: "279 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N LTSC 2019 pour 1 poste. Stabilité maximale, support étendu 10 ans, sans mises à jour de fonctionnalités.",
+    badge: "Entreprise",
+    badgeColor: "bg-orange-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Pro for Workstation",
+    image: "/images/windows-10-pro-workstation.png",
+    price: "219 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Pro for Workstation pour 1 poste. Conçu pour les charges de travail avancées : ReFS, mémoire persistante, 4 CPU max.",
+    badge: "Workstation",
+    badgeColor: "bg-violet-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft 365 Business Basic",
+    image: "/images/microsoft-365-business-basic.webp",
+    price: "639 000",
+    period: "/utilisateur/an",
+    description:
+      "Outlook, Teams, Word, Excel, PowerPoint en ligne, OneDrive 1 To, SharePoint.",
+    badge: null,
+    badgeColor: "",
+    link: "/logiciel-office-365",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft 365 Business Premium",
+    image: "/images/microsoft-365-business-premium.webp",
+    price: "329 000",
+    period: "/utilisateur/an",
+    description:
+      "Toutes les apps Office + sécurité avancée, gestion des appareils et protection contre les menaces.",
+    badge: "Sécurité avancée",
+    badgeColor: "bg-blue-600",
+    link: "/logiciel-office-365",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft 365 Business Standard",
+    image: "/images/microsoft-365-business-standard.webp",
+    price: "2 489 000",
+    period: "/utilisateur/an",
+    description:
+      "Suite complète Office bureau + Teams, OneDrive 1 To, SharePoint, Exchange. La formule pro.",
+    badge: "Populaire",
+    badgeColor: "bg-primary",
+    link: "/logiciel-office-365",
+    category: "logiciels",
+  },
+];
+
+const CATEGORIES: Category[] = [
+  {
+    icon: Laptop,
+    slug: "ordinateurs",
+    name: "Ordinateurs & PC portables",
+    metaTitle: "Ordinateurs & PC Portables Abidjan - HP, Dell, Lenovo",
+    metaDescription:
+      "Achat PC portable et ordinateur de bureau à Abidjan : HP ProBook, Dell Latitude, Lenovo ThinkPad, stations de travail. Prix en F CFA, livraison Côte d'Ivoire.",
+    heroTitle: "Ordinateurs & PC portables professionnels",
+    heroDescription:
+      "PC portables HP, Dell, Lenovo, Asus. Stations de travail, tout-en-un et mini PC pour les entreprises à Abidjan et en Côte d'Ivoire.",
+    description:
+      "PC portables HP, Dell, Lenovo, Asus. Stations de travail et tout-en-un.",
+    examples: [
+      "PC portable HP ProBook & EliteBook",
+      "Dell Latitude & OptiPlex",
+      "Lenovo ThinkPad & ThinkCentre",
+      "Stations de travail CAO/DAO",
+      "Mini PC et Thin Client",
+    ],
+    shopUrl: "https://magasininformatique.ci",
+    faq: [
+      {
+        q: "Quel est le meilleur PC portable professionnel à Abidjan ?",
+        a: "Les HP ProBook, Dell Latitude et Lenovo ThinkPad sont les références pour les entreprises. Nous proposons ces modèles neufs avec garantie constructeur, livrés et configurés à Abidjan.",
+      },
+      {
+        q: "Quel prix pour un PC portable professionnel en Côte d'Ivoire ?",
+        a: "Les prix varient selon les configurations : à partir de 350 000 F CFA pour un PC bureautique, et jusqu'à 2 500 000 F CFA pour une station de travail haut de gamme. Devis gratuit sur demande.",
+      },
+      {
+        q: "Proposez-vous l'installation et la configuration des PC ?",
+        a: "Oui, nos techniciens installent Windows, les logiciels métier, configurent le domaine Active Directory, la messagerie et les imprimantes réseau. Service inclus ou forfaitaire.",
+      },
+    ],
+  },
+  {
+    icon: Server,
+    slug: "serveurs",
+    name: "Serveurs & stockage",
+    metaTitle: "Serveurs Informatiques Abidjan - Dell, HPE, NAS Synology",
+    metaDescription:
+      "Vente serveurs Dell PowerEdge, HPE ProLiant, NAS Synology et QNAP à Abidjan. Installation, configuration et maintenance. Prix en F CFA.",
+    heroTitle: "Serveurs & solutions de stockage",
+    heroDescription:
+      "Serveurs rack et tour Dell PowerEdge, HPE ProLiant. NAS Synology et QNAP. SSD et HDD entreprise pour vos infrastructures.",
+    description:
+      "Serveurs rack & tour, NAS Synology & QNAP, SSD & HDD entreprise.",
+    examples: [
+      "Serveurs Dell PowerEdge",
+      "HPE ProLiant",
+      "NAS Synology & QNAP",
+      "Disques SSD et HDD entreprise",
+      "Baies de stockage",
+    ],
+    shopUrl: "https://voomstore.ci",
+    faq: [
+      {
+        q: "Quel serveur choisir pour une PME à Abidjan ?",
+        a: "Pour une PME de 10 à 50 utilisateurs, un serveur Dell PowerEdge T150 ou HPE ProLiant ML30 convient parfaitement. Nous dimensionnons la configuration selon vos besoins : CPU, RAM, stockage RAID.",
+      },
+      {
+        q: "Installez-vous les serveurs que vous vendez ?",
+        a: "Oui, nous assurons l'installation complète : montage en baie, câblage, configuration Windows Server ou Linux, Active Directory, sauvegarde et monitoring. Contrat de maintenance disponible.",
+      },
+      {
+        q: "Quel est le prix d'un NAS Synology à Abidjan ?",
+        a: "Les NAS Synology commencent à partir de 250 000 F CFA (DS220+) jusqu'à plus de 3 000 000 F CFA pour les modèles rack entreprise. Disques vendus séparément. Devis sur demande.",
+      },
+    ],
+  },
+  {
+    icon: Network,
+    slug: "reseau",
+    name: "Réseau & câblage",
+    metaTitle: "Matériel Réseau Abidjan - Switches, Routeurs, Wi-Fi, Câblage",
+    metaDescription:
+      "Vente matériel réseau à Abidjan : switches Cisco, routeurs, Wi-Fi Ubiquiti, câbles Cat6, baies de brassage. Installation réseau entreprise Côte d'Ivoire.",
+    heroTitle: "Réseau & câblage structuré",
+    heroDescription:
+      "Switches Cisco, HP Aruba, TP-Link. Routeurs, firewalls, points d'accès Wi-Fi Ubiquiti et Ruckus. Câbles Cat6/Cat6A et baies de brassage.",
+    description:
+      "Switches, routeurs, Wi-Fi, câbles Cat6/Cat6A, baies de brassage.",
+    examples: [
+      "Switches Cisco, HP Aruba, TP-Link",
+      "Routeurs et firewalls",
+      "Points d'accès Wi-Fi Ubiquiti, Ruckus",
+      "Câbles réseau Cat6 et Cat6A",
+      "Baies et panneaux de brassage",
+    ],
+    shopUrl: "https://voomstore.ci",
+    faq: [
+      {
+        q: "Quel switch réseau pour une entreprise à Abidjan ?",
+        a: "Cisco, HP Aruba et TP-Link sont les marques que nous recommandons. Pour une PME, un switch manageable 24 ou 48 ports PoE+ suffit. Nous assurons la configuration VLAN et QoS.",
+      },
+      {
+        q: "Faites-vous le câblage réseau à Abidjan ?",
+        a: "Oui, nous réalisons le câblage structuré Cat6 et Cat6A, l'installation de baies de brassage, le tirage de câbles et la certification des liens. Devis gratuit après visite technique.",
+      },
+      {
+        q: "Quel est le prix d'un point d'accès Wi-Fi professionnel ?",
+        a: "Les points d'accès Ubiquiti UniFi commencent à 90 000 F CFA. Les modèles Ruckus et Cisco Meraki, plus haut de gamme, vont de 250 000 à 800 000 F CFA selon les performances.",
+      },
+    ],
+  },
+  {
+    icon: Shield,
+    slug: "securite",
+    name: "Sécurité & vidéosurveillance",
+    metaTitle:
+      "Vidéosurveillance & Sécurité Abidjan - Caméras Hikvision, NVR",
+    metaDescription:
+      "Vente caméras IP Hikvision, Dahua, NVR, contrôle d'accès et alarmes à Abidjan. Installation vidéosurveillance entreprise Côte d'Ivoire. Prix F CFA.",
+    heroTitle: "Sécurité & vidéosurveillance",
+    heroDescription:
+      "Caméras IP Hikvision et Dahua, enregistreurs NVR, lecteurs biométriques, alarmes et détection incendie pour entreprises et résidences.",
+    description:
+      "Caméras IP Hikvision, NVR, contrôle d'accès, alarmes, détection incendie.",
+    examples: [
+      "Caméras IP Hikvision, Dahua",
+      "Enregistreurs NVR 4 à 32 voies",
+      "Lecteurs biométriques",
+      "Alarmes et détecteurs",
+      "Centrales incendie",
+    ],
+    shopUrl: "https://voomstore.ci",
+    faq: [
+      {
+        q: "Quel est le prix d'un kit vidéosurveillance à Abidjan ?",
+        a: "Un kit 4 caméras Hikvision avec NVR et disque dur démarre à 350 000 F CFA installation comprise. Les configurations 8 et 16 caméras sont disponibles sur devis.",
+      },
+      {
+        q: "Installez-vous la vidéosurveillance en entreprise ?",
+        a: "Oui, nous assurons l'étude, l'installation, la configuration et la maintenance des systèmes de vidéosurveillance. Accès à distance sur smartphone inclus.",
+      },
+      {
+        q: "Proposez-vous le contrôle d'accès biométrique ?",
+        a: "Oui, nous installons des lecteurs d'empreintes, de badges et de reconnaissance faciale pour le contrôle d'accès. Intégration avec votre système de gestion des accès.",
+      },
+    ],
+  },
+  {
+    icon: HardDrive,
+    slug: "onduleurs",
+    name: "Onduleurs & énergie",
+    metaTitle: "Onduleurs Abidjan - APC, Eaton, CyberPower | Prix F CFA",
+    metaDescription:
+      "Vente onduleurs APC, Eaton, CyberPower à Abidjan. UPS rack et tour, batteries de remplacement, régulateurs de tension. Livraison Côte d'Ivoire.",
+    heroTitle: "Onduleurs & protection électrique",
+    heroDescription:
+      "Onduleurs APC, Eaton et CyberPower. UPS rack et tour, batteries de remplacement, régulateurs de tension et prises parafoudre.",
+    description:
+      "Onduleurs APC, Eaton, CyberPower. Batteries et régulateurs de tension.",
+    examples: [
+      "Onduleurs APC, Eaton, CyberPower",
+      "UPS rack et tour",
+      "Batteries de remplacement",
+      "Régulateurs de tension",
+      "Prises parafoudre",
+    ],
+    shopUrl: "https://onduleurs.ci",
+    faq: [
+      {
+        q: "Quel onduleur choisir pour un serveur à Abidjan ?",
+        a: "Pour un serveur, nous recommandons un onduleur en ligne (double conversion) APC Smart-UPS ou Eaton 5PX à partir de 1 kVA. Autonomie de 10 à 30 minutes selon la charge.",
+      },
+      {
+        q: "Quel est le prix d'un onduleur à Abidjan ?",
+        a: "Les onduleurs bureautiques démarrent à 45 000 F CFA (APC BX600). Les modèles serveur commencent à 350 000 F CFA. Les onduleurs rack datacenter vont de 800 000 à plus de 5 000 000 F CFA.",
+      },
+      {
+        q: "Remplacez-vous les batteries d'onduleur ?",
+        a: "Oui, nous vendons et installons les batteries de remplacement pour toutes les marques d'onduleurs. Diagnostic gratuit pour vérifier l'état de votre onduleur.",
+      },
+    ],
+  },
+  {
+    icon: Printer,
+    slug: "imprimantes",
+    name: "Imprimantes & périphériques",
+    metaTitle:
+      "Imprimantes Professionnelles Abidjan - HP, Brother, Canon",
+    metaDescription:
+      "Vente imprimantes laser HP, multifonctions Brother et Canon à Abidjan. Scanners, vidéoprojecteurs, écrans. Livraison et installation Côte d'Ivoire.",
+    heroTitle: "Imprimantes & périphériques",
+    heroDescription:
+      "Imprimantes laser HP LaserJet et OfficeJet, multifonctions Brother et Canon, scanners professionnels, vidéoprojecteurs et écrans.",
+    description:
+      "Imprimantes laser, multifonctions, scanners, vidéoprojecteurs, écrans.",
+    examples: [
+      "Imprimantes HP LaserJet & OfficeJet",
+      "Multifonctions Brother, Canon",
+      "Scanners professionnels",
+      "Vidéoprojecteurs Epson, BenQ",
+      "Écrans et claviers",
+    ],
+    shopUrl: "https://magasininformatique.ci",
+    faq: [
+      {
+        q: "Quelle imprimante professionnelle choisir à Abidjan ?",
+        a: "Pour un bureau, nous recommandons une imprimante laser HP LaserJet ou une multifonction Brother. Pour un volume élevé, les modèles A3 et les copieurs sont disponibles sur devis.",
+      },
+      {
+        q: "Proposez-vous des contrats de maintenance pour imprimantes ?",
+        a: "Oui, nous proposons des contrats coût/page incluant toners, maintenance et dépannage. Idéal pour maîtriser vos coûts d'impression.",
+      },
+      {
+        q: "Vendez-vous des vidéoprojecteurs à Abidjan ?",
+        a: "Oui, nous vendons des vidéoprojecteurs Epson, BenQ et Optoma pour salles de réunion et de formation. Installation plafond et câblage HDMI inclus sur demande.",
+      },
+    ],
+  },
+  {
+    icon: Cpu,
+    slug: "logiciels",
+    name: "Logiciels & licences",
+    metaTitle:
+      "Windows 10 Pro Abidjan dès 29 000 F CFA - Microsoft 365 & Licences",
+    metaDescription:
+      "Achat Windows 10 Pro à Abidjan dès 29 000 F CFA, pack USB + licence à 49 000 F CFA. Microsoft 365 Business. Licences officielles, activation immédiate.",
+    heroTitle: "Logiciels & licences Microsoft",
+    heroDescription:
+      "Windows 10 Pro dès 29 000 F CFA, pack clé USB + licence à 49 000 F CFA, Microsoft 365 Business Basic, Premium et Standard. Licences officielles Microsoft.",
+    description:
+      "Windows 10 Pro, Microsoft 365, licences serveur et bureautique. Clés officielles.",
+    examples: [
+      "Windows 10 Pro 32/64 bits dès 29 000 F",
+      "Microsoft 365 Business",
+      "Pack USB + licence Windows",
+    ],
+    shopUrl: "https://licences.ci",
+    faq: [
+      {
+        q: "Quel est le prix de Windows 10 Pro à Abidjan ?",
+        a: "Chez Voomnet Technology, la licence Windows 10 Professionnel (Pro) 32/64 bits est à 29 000 F CFA. Le pack complet avec clé USB bootable d'installation est à 49 000 F CFA. Licences officielles Microsoft, activation immédiate.",
+      },
+      {
+        q: "Quelle différence entre la licence seule et le pack USB Windows 10 ?",
+        a: "La licence seule (29 000 F CFA) est une clé d'activation que vous installez sur un PC déjà équipé de Windows. Le pack USB (49 000 F CFA) inclut une clé USB bootable prête à installer Windows 10 Pro + la clé de licence. Idéal pour une installation fraîche.",
+      },
+      {
+        q: "Quel est le prix de Microsoft 365 à Abidjan ?",
+        a: "Microsoft 365 Business Premium à 329 000 F CFA, Business Basic à 639 000 F CFA et Business Standard à 2 489 000 F CFA par utilisateur et par an. Activation immédiate et support technique inclus.",
+      },
+      {
+        q: "Les licences sont-elles officielles et garanties ?",
+        a: "Oui, toutes nos licences sont officielles Microsoft, neuves et authentiques. Activation immédiate via le compte Microsoft de votre entreprise. Support technique inclus pour l'installation.",
+      },
+    ],
+  },
+];
+
+function findCategory(slug: string): Category | undefined {
+  return CATEGORIES.find((c) => c.slug === slug);
+}
+
+function getProductsForCategory(slug: string): Product[] {
+  return PRODUCTS.filter((p) => p.category === slug);
+}
+
+export const Route = createFileRoute("/boutique-informatique/$categorie")({
+  head: ({ params }) => {
+    const cat = findCategory(params.categorie);
+    if (!cat)
+      return {
+        meta: [{ title: "Catégorie introuvable" }],
+      };
+    return {
+      meta: [
+        { title: cat.metaTitle },
+        { name: "description", content: cat.metaDescription },
+        { property: "og:title", content: cat.metaTitle },
+        { property: "og:description", content: cat.metaDescription },
+        { property: "og:type", content: "website" },
+        {
+          property: "og:url",
+          content: `${BASE_URL}/boutique-informatique/${cat.slug}`,
+        },
+        {
+          property: "og:image",
+          content: `${BASE_URL}/images/hero-datacenter.jpg`,
+        },
+        { name: "twitter:card", content: "summary_large_image" },
+      ],
+      links: [
+        {
+          rel: "canonical",
+          href: `${BASE_URL}/boutique-informatique/${cat.slug}`,
+        },
+      ],
+      scripts:
+        cat.faq.length > 0
+          ? [
+              {
+                type: "application/ld+json",
+                children: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: cat.faq.map((f) => ({
+                    "@type": "Question",
+                    name: f.q,
+                    acceptedAnswer: { "@type": "Answer", text: f.a },
+                  })),
+                }),
+              },
+            ]
+          : [],
+    };
+  },
+  component: CategoriePage,
+});
+
+function CategoriePage() {
+  const { categorie } = Route.useParams();
+  const cat = findCategory(categorie);
+
+  if (!cat) {
+    throw notFound();
+  }
+
+  const products = getProductsForCategory(categorie);
+  const otherCategories = CATEGORIES.filter((c) => c.slug !== categorie);
+
+  return (
+    <main>
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-brand-navy pt-32 pb-10 text-secondary-foreground sm:pt-36 sm:pb-14">
+        <div
+          className="pointer-events-none absolute inset-0 opacity-40"
+          style={{
+            backgroundImage:
+              "radial-gradient(circle at 20% 20%, oklch(0.53 0.21 262 / 0.35), transparent 45%), radial-gradient(circle at 80% 0%, oklch(0.53 0.21 262 / 0.25), transparent 40%)",
+          }}
+          aria-hidden="true"
+        />
+        <div className="relative mx-auto max-w-4xl px-4 text-center sm:px-6 lg:px-8">
+          <Link
+            to="/boutique-informatique"
+            className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-medium text-white/80 transition-colors hover:bg-white/20"
+          >
+            <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+            Retour à la boutique
+          </Link>
+          <h1 className="text-balance font-display text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+            {cat.heroTitle}
+          </h1>
+          <p className="mx-auto mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-secondary-foreground/75">
+            {cat.heroDescription}
+          </p>
+          <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <a
+              href={cat.shopUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/30 transition-transform hover:-translate-y-0.5"
+            >
+              <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+              Voir le catalogue complet
+            </a>
+            <a
+              href="https://wa.me/2250100949494?text=Bonjour%20Voomnet%2C%20je%20souhaite%20commander%20du%20mat%C3%A9riel%20informatique."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-7 py-3.5 font-semibold transition-colors hover:bg-white/20"
+            >
+              <PhoneCall className="h-4 w-4" aria-hidden="true" />
+              Commander par WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust bar */}
+      <section className="border-b border-border bg-card px-4 py-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-6 text-xs font-medium text-muted-foreground sm:gap-10 sm:text-sm">
+          <span className="flex items-center gap-2">
+            <Truck className="h-4 w-4 text-primary" aria-hidden="true" />
+            Livraison Abidjan &amp; CI
+          </span>
+          <span className="flex items-center gap-2">
+            <BadgeCheck className="h-4 w-4 text-primary" aria-hidden="true" />
+            Produits garantis
+          </span>
+          <span className="flex items-center gap-2">
+            <CreditCard className="h-4 w-4 text-primary" aria-hidden="true" />
+            Mobile Money &amp; Virement
+          </span>
+          <span className="flex items-center gap-2">
+            <Headset className="h-4 w-4 text-primary" aria-hidden="true" />
+            Support technique inclus
+          </span>
+        </div>
+      </section>
+
+      {/* Products grid */}
+      {products.length > 0 && (
+        <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-10">
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Nos produits
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                {cat.name}
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {products.map((product) => (
+                <article
+                  key={product.name}
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+                >
+                  <div className="relative aspect-square overflow-hidden bg-white p-8">
+                    {product.badge && (
+                      <span
+                        className={`absolute top-3 left-3 z-10 rounded-lg px-3 py-1 text-xs font-bold text-white ${product.badgeColor}`}
+                      >
+                        {product.badge}
+                      </span>
+                    )}
+                    <img
+                      src={product.image}
+                      alt={product.name}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-contain transition-transform group-hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col p-5">
+                    <h3 className="font-display text-base font-bold text-foreground">
+                      {product.name}
+                    </h3>
+                    <p className="mt-1.5 flex-1 text-xs leading-relaxed text-muted-foreground">
+                      {product.description}
+                    </p>
+                    <div className="mt-4 flex items-baseline gap-1">
+                      <span className="font-display text-2xl font-extrabold text-foreground">
+                        {product.price}
+                      </span>
+                      <span className="text-sm font-medium text-muted-foreground">
+                        F CFA
+                      </span>
+                      {product.period && (
+                        <span className="text-xs text-muted-foreground">
+                          {product.period}
+                        </span>
+                      )}
+                    </div>
+                    <div className="mt-4 flex gap-2">
+                      <Link
+                        to="/contact"
+                        className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
+                      >
+                        <ShoppingCart className="h-4 w-4" aria-hidden="true" />
+                        Commander
+                      </Link>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* What we offer (examples) */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-4xl">
+          <h2 className="mb-8 text-center font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+            Ce que nous proposons
+          </h2>
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {cat.examples.map((ex) => (
+              <div
+                key={ex}
+                className="flex items-center gap-3 rounded-xl border border-border bg-card p-4 shadow-sm"
+              >
+                <CheckCircle2
+                  className="h-5 w-5 flex-shrink-0 text-primary"
+                  aria-hidden="true"
+                />
+                <span className="text-sm font-medium text-foreground">
+                  {ex}
+                </span>
+              </div>
+            ))}
+          </div>
+          <div className="mt-8 text-center">
+            <a
+              href={cat.shopUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg transition-transform hover:-translate-y-0.5"
+            >
+              <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+              Voir tout le catalogue
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      {cat.faq.length > 0 && (
+        <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="mb-10 text-center font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+              Questions fréquentes
+            </h2>
+            <div className="space-y-3">
+              {cat.faq.map((item) => (
+                <details
+                  key={item.q}
+                  className="group rounded-2xl border border-border bg-card p-5 shadow-sm open:border-primary"
+                >
+                  <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-sm font-bold text-foreground">
+                    {item.q}
+                    <Cpu
+                      className="h-4 w-4 flex-shrink-0 text-primary transition-transform group-open:rotate-180"
+                      aria-hidden="true"
+                    />
+                  </summary>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                    {item.a}
+                  </p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Other categories */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="mb-8 text-center font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+            Autres rayons
+          </h2>
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+            {otherCategories.map((c) => (
+              <Link
+                key={c.slug}
+                to={`/boutique-informatique/${c.slug}`}
+                className="group flex flex-col items-center rounded-2xl border border-border bg-card p-4 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
+              >
+                <div className="mb-2 flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <c.icon className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <span className="text-center text-xs font-semibold text-foreground group-hover:text-primary">
+                  {c.name}
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="bg-background px-4 pb-16 sm:px-6 lg:px-8">
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-primary px-6 py-14 text-center text-primary-foreground shadow-xl sm:px-12">
+          <div
+            className="pointer-events-none absolute inset-0 opacity-30"
+            style={{
+              backgroundImage:
+                "radial-gradient(circle at 85% 15%, oklch(1 0 0 / 0.25), transparent 45%)",
+            }}
+            aria-hidden="true"
+          />
+          <div className="relative">
+            <h2 className="mx-auto max-w-2xl text-balance font-display text-3xl font-bold sm:text-4xl">
+              Besoin d&#x27;un devis personnalisé ?
+            </h2>
+            <p className="mx-auto mt-4 max-w-2xl text-pretty text-primary-foreground/85">
+              Devis gratuit sous 48h. Matériel garanti, livré et installé par
+              nos techniciens à Abidjan et en Côte d&#x27;Ivoire.
+            </p>
+            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
+              <Link
+                to="/contact"
+                className="inline-flex items-center justify-center gap-2 rounded-xl bg-secondary px-7 py-3.5 font-semibold text-secondary-foreground shadow-lg transition-transform hover:-translate-y-0.5"
+              >
+                <ShoppingCart className="h-4 w-4" aria-hidden="true" />
+                Demander un devis
+              </Link>
+              <a
+                href="https://wa.me/2250100949494?text=Bonjour%20Voomnet%20Technology%2C%20je%20souhaite%20commander%20du%20mat%C3%A9riel%20informatique."
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/30 bg-white/10 px-7 py-3.5 font-semibold text-primary-foreground transition-colors hover:bg-white/20"
+              >
+                <PhoneCall className="h-4 w-4" aria-hidden="true" />
+                WhatsApp : +225 01 00 94 94 94
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <InternalLinks
+        currentPath={`/boutique-informatique/${categorie}`}
+        relatedPaths={[
+          "/boutique-informatique",
+          "/boutiques",
+          "/logiciel-office-365",
+          "/infrastructure-reseaux",
+        ]}
+      />
+    </main>
+  );
+}

@@ -26,9 +26,9 @@ const BASE_URL = "https://voomnettechnology.ci";
 const TITLE =
   "Boutique Informatique Abidjan - PC, Serveurs, Microsoft 365 & Réseau";
 const DESCRIPTION =
-  "Boutique informatique à Abidjan : PC, serveurs, onduleurs, Microsoft 365 dès 329 000 F CFA (Business Premium, Basic, Standard), réseau et sécurité. Livraison et installation en Côte d'Ivoire.";
+  "Boutique informatique à Abidjan : Windows 10 Pro dès 29 000 F CFA, Microsoft 365, PC, serveurs, onduleurs, réseau et sécurité. Livraison et installation en Côte d'Ivoire.";
 
-export const Route = createFileRoute("/boutique-informatique")({
+export const Route = createFileRoute("/boutique-informatique/")({
   head: () => ({
     meta: [
       { title: TITLE },
@@ -75,6 +75,66 @@ export const Route = createFileRoute("/boutique-informatique")({
 
 const PRODUCTS = [
   {
+    name: "Microsoft Windows 10 Professionnel (Pro) 32/64 bits",
+    image: "/images/windows-10-pro.png",
+    price: "29 000",
+    period: "",
+    description:
+      "Licence officielle Windows 10 Pro 32/64 bits. Idéal pour les entreprises : BitLocker, Bureau à distance, Hyper-V, jonction domaine.",
+    badge: "Meilleur prix",
+    badgeColor: "bg-green-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Clé USB Bootable + Licence Windows 10 Professionnel",
+    image: "/images/windows-10-pro-usb.png",
+    price: "49 000",
+    period: "",
+    description:
+      "Pack complet : clé USB bootable d'installation + clé de licence officielle Windows 10 Pro. Installation facile, prêt à l'emploi.",
+    badge: "Pack complet",
+    badgeColor: "bg-purple-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Education",
+    image: "/images/windows-10-education.png",
+    price: "39 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Education pour 1 poste. Fonctionnalités Enterprise pour les établissements scolaires et universités.",
+    badge: "Éducation",
+    badgeColor: "bg-violet-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise N LTSC 2019",
+    image: "/images/windows-10-enterprise-ltsc.png",
+    price: "279 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N LTSC 2019 pour 1 poste. Stabilité maximale, support étendu 10 ans, sans mises à jour de fonctionnalités.",
+    badge: "Entreprise",
+    badgeColor: "bg-orange-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Pro for Workstation",
+    image: "/images/windows-10-pro-workstation.png",
+    price: "219 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Pro for Workstation pour 1 poste. Conçu pour les charges de travail avancées : ReFS, mémoire persistante, 4 CPU max.",
+    badge: "Workstation",
+    badgeColor: "bg-violet-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft 365 Business Basic",
     image: "/images/microsoft-365-business-basic.webp",
     price: "639 000",
@@ -82,7 +142,9 @@ const PRODUCTS = [
     description:
       "Outlook, Teams, Word, Excel, PowerPoint en ligne, OneDrive 1 To, SharePoint.",
     badge: null,
+    badgeColor: "",
     link: "/logiciel-office-365",
+    category: "logiciels",
   },
   {
     name: "Microsoft 365 Business Premium",
@@ -94,6 +156,7 @@ const PRODUCTS = [
     badge: "Sécurité avancée",
     badgeColor: "bg-blue-600",
     link: "/logiciel-office-365",
+    category: "logiciels",
   },
   {
     name: "Microsoft 365 Business Standard",
@@ -105,12 +168,14 @@ const PRODUCTS = [
     badge: "Populaire",
     badgeColor: "bg-primary",
     link: "/logiciel-office-365",
+    category: "logiciels",
   },
 ];
 
 const CATEGORIES = [
   {
     icon: Laptop,
+    slug: "ordinateurs",
     name: "Ordinateurs & PC portables",
     description: "PC portables HP, Dell, Lenovo, Asus. Stations de travail et tout-en-un.",
     examples: [
@@ -121,10 +186,10 @@ const CATEGORIES = [
       "Mini PC et Thin Client",
     ],
     shopUrl: "https://magasininformatique.ci",
-    shopLabel: "Voir sur magasininformatique.ci",
   },
   {
     icon: Server,
+    slug: "serveurs",
     name: "Serveurs & stockage",
     description: "Serveurs rack & tour, NAS Synology & QNAP, SSD & HDD entreprise.",
     examples: [
@@ -135,10 +200,10 @@ const CATEGORIES = [
       "Baies de stockage",
     ],
     shopUrl: "https://voomstore.ci",
-    shopLabel: "Voir sur voomstore.ci",
   },
   {
     icon: Network,
+    slug: "reseau",
     name: "Réseau & câblage",
     description: "Switches, routeurs, Wi-Fi, câbles Cat6/Cat6A, baies de brassage.",
     examples: [
@@ -149,10 +214,10 @@ const CATEGORIES = [
       "Baies et panneaux de brassage",
     ],
     shopUrl: "https://voomstore.ci",
-    shopLabel: "Voir sur voomstore.ci",
   },
   {
     icon: Shield,
+    slug: "securite",
     name: "Sécurité & vidéosurveillance",
     description: "Caméras IP Hikvision, NVR, contrôle d'accès, alarmes, détection incendie.",
     examples: [
@@ -163,10 +228,10 @@ const CATEGORIES = [
       "Centrales incendie",
     ],
     shopUrl: "https://voomstore.ci",
-    shopLabel: "Voir sur voomstore.ci",
   },
   {
     icon: HardDrive,
+    slug: "onduleurs",
     name: "Onduleurs & énergie",
     description: "Onduleurs APC, Eaton, CyberPower. Batteries et régulateurs de tension.",
     examples: [
@@ -177,10 +242,10 @@ const CATEGORIES = [
       "Prises parafoudre",
     ],
     shopUrl: "https://onduleurs.ci",
-    shopLabel: "Voir sur onduleurs.ci",
   },
   {
     icon: Printer,
+    slug: "imprimantes",
     name: "Imprimantes & périphériques",
     description: "Imprimantes laser, multifonctions, scanners, vidéoprojecteurs, écrans.",
     examples: [
@@ -191,7 +256,18 @@ const CATEGORIES = [
       "Écrans et claviers",
     ],
     shopUrl: "https://magasininformatique.ci",
-    shopLabel: "Voir sur magasininformatique.ci",
+  },
+  {
+    icon: Cpu,
+    slug: "logiciels",
+    name: "Logiciels & licences",
+    description: "Windows 10 Pro, Microsoft 365, licences serveur et bureautique. Clés officielles.",
+    examples: [
+      "Windows 10 Pro 32/64 bits dès 29 000 F",
+      "Microsoft 365 Business",
+      "Pack USB + licence Windows",
+    ],
+    shopUrl: "https://licences.ci",
   },
 ];
 
@@ -453,11 +529,9 @@ function BoutiqueInformatiquePage() {
           </div>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {CATEGORIES.map((cat) => (
-              <a
+              <Link
                 key={cat.name}
-                href={cat.shopUrl}
-                target="_blank"
-                rel="noopener noreferrer"
+                to={`/boutique-informatique/${cat.slug}`}
                 className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
               >
                 <div className="mb-4 flex items-center gap-3">
@@ -487,13 +561,13 @@ function BoutiqueInformatiquePage() {
                 </ul>
                 <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary">
                   <ShoppingBag className="h-3.5 w-3.5" aria-hidden="true" />
-                  {cat.shopLabel}
+                  Voir les produits
                   <ArrowRight
                     className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1"
                     aria-hidden="true"
                   />
                 </span>
-              </a>
+              </Link>
             ))}
           </div>
         </div>

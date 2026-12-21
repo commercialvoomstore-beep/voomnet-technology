@@ -40,6 +40,11 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/microsoft-365", changefreq: "weekly", priority: "0.9" },
           { path: "/logiciel-office-365", changefreq: "weekly", priority: "0.9" },
           { path: "/boutique-informatique", changefreq: "weekly", priority: "0.9" },
+          ...["ordinateurs", "serveurs", "reseau", "securite", "onduleurs", "imprimantes", "logiciels"].map((cat) => ({
+            path: `/boutique-informatique/${cat}`,
+            changefreq: "weekly" as const,
+            priority: "0.8",
+          })),
           { path: "/infrastructure-reseaux", changefreq: "weekly", priority: "0.9" },
           ...NETWORK_SERVICES.map((service) => ({
             path: `/infrastructure-reseaux/${service.slug}`,
