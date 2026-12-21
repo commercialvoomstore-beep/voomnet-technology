@@ -135,6 +135,18 @@ const PRODUCTS = [
     category: "logiciels",
   },
   {
+    name: "Microsoft Windows 10 Enterprise N",
+    image: "/images/windows-10-enterprise-n.png",
+    price: "79 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N pour 1 poste. Version Enterprise sans Windows Media Player ni apps multimédia intégrées.",
+    badge: "Entreprise N",
+    badgeColor: "bg-sky-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft Windows 10 Enterprise LTSB 2015",
     image: "/images/windows-10-enterprise-ltsb.png",
     price: "159 000",
@@ -167,6 +179,18 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Enterprise VDA pour 1 poste. Accès bureau virtuel (VDI), idéal pour les postes de travail virtualisés en entreprise.",
     badge: "VDA",
     badgeColor: "bg-fuchsia-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise N LTSB 2015",
+    image: "/images/windows-10-enterprise-n-ltsb.png",
+    price: "159 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N LTSB 2015 pour 1 poste. Version N sans multimédia + branche de maintenance longue durée.",
+    badge: "LTSB N",
+    badgeColor: "bg-indigo-600",
     link: "/boutique-informatique/logiciels",
     category: "logiciels",
   },
