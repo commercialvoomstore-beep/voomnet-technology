@@ -425,6 +425,136 @@ const PRODUCTS = [
     link: "/boutique-informatique/gestion-de-projet",
     category: "gestion-de-projet",
   },
+  {
+    name: "Windows Server Standard 2019",
+    slug: "windows-server-standard-2019",
+    image: "/images/windows-server-2019.svg",
+    price: "199 000",
+    period: "",
+    description:
+      "Licence authentique Windows Server Standard 2019. Clé d'activation à vie pour 1 serveur. Idéal pour PME, virtualisation limitée.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Windows Server Standard 2022",
+    slug: "windows-server-standard-2022",
+    image: "/images/windows-server-2022.svg",
+    price: "199 000",
+    period: "",
+    description:
+      "Licence authentique Windows Server Standard 2022. Dernière version, Secured-core, conteneurs, stockage avancé. 1 serveur.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Windows Server 2022 RDS 50 User CALs",
+    slug: "windows-server-2022-rds-50-user",
+    image: "/images/windows-server-2022-rds.svg",
+    price: "399 000",
+    period: "",
+    description:
+      "Pack 50 licences d'accès client utilisateur (User CALs) pour les services Bureau à distance Windows Server 2022.",
+    badge: "RDS",
+    badgeColor: "bg-cyan-600",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Windows Server 2022 RDS 50 Device CALs",
+    slug: "windows-server-2022-rds-50-device",
+    image: "/images/windows-server-2022-rds.svg",
+    price: "399 000",
+    period: "",
+    description:
+      "Pack 50 licences d'accès client par appareil (Device CALs) pour les services Bureau à distance Windows Server 2022.",
+    badge: "RDS",
+    badgeColor: "bg-cyan-600",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Windows Server 2022 DataCenter 24 Cores",
+    slug: "windows-server-2022-datacenter",
+    image: "/images/windows-server-2022-datacenter.svg",
+    price: "1 699 000",
+    period: "",
+    description:
+      "Licence Windows Server 2022 Datacenter pour 24 cœurs. Virtualisation illimitée, Azure Arc, Secured-core. 1 serveur.",
+    badge: "DataCenter",
+    badgeColor: "bg-indigo-600",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Lotus Pecas Alacarte (Restauration)",
+    slug: "lotus-pecas-alacarte",
+    image: "/images/lotus-pecas-alacarte.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Alacarte pour restaurants, cafés et établissements de restauration. Licence 3 ans, installation et formation incluses.",
+    badge: "Restauration",
+    badgeColor: "bg-orange-600",
+    link: "/boutique-informatique/logiciel-de-caisse",
+    category: "logiciel-de-caisse",
+  },
+  {
+    name: "Lotus Pecas Onset (Restauration rapide)",
+    slug: "lotus-pecas-onset",
+    image: "/images/lotus-pecas-onset.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Onset pour restauration rapide, boulangeries, glaciers et cafés. Licence 3 ans, installation et formation incluses.",
+    badge: "Resto rapide",
+    badgeColor: "bg-amber-600",
+    link: "/boutique-informatique/logiciel-de-caisse",
+    category: "logiciel-de-caisse",
+  },
+  {
+    name: "Lotus Pecas Retail (Commerce de détail)",
+    slug: "lotus-pecas-retail",
+    image: "/images/lotus-pecas-retail.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Retail pour supermarchés, distributeurs, fleuristes et commerces de détail. Licence 3 ans, installation incluse.",
+    badge: "Commerce",
+    badgeColor: "bg-green-600",
+    link: "/boutique-informatique/logiciel-de-caisse",
+    category: "logiciel-de-caisse",
+  },
+  {
+    name: "Lotus Pecas Beauty (Coiffure & bien-être)",
+    slug: "lotus-pecas-beauty",
+    image: "/images/lotus-pecas-beauty.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Beauty pour salons de coiffure, instituts de beauté, spas et bien-être. Licence 3 ans, installation incluse.",
+    badge: "Beauté",
+    badgeColor: "bg-pink-600",
+    link: "/boutique-informatique/logiciel-de-caisse",
+    category: "logiciel-de-caisse",
+  },
+  {
+    name: "Microsoft System Center 2025 Datacenter 2 Core",
+    slug: "system-center-2025-datacenter",
+    image: "/images/system-center-2025.svg",
+    price: "2 259 000",
+    period: "",
+    description:
+      "Licence Microsoft System Center 2025 Datacenter pour 2 cœurs. Gestion unifiée des serveurs, cloud hybride, monitoring avancé.",
+    badge: "Datacenter",
+    badgeColor: "bg-purple-600",
+    link: "/boutique-informatique/microsoft-system-center",
+    category: "microsoft-system-center",
+  },
 ];
 
 const CATEGORIES = [
@@ -477,6 +607,45 @@ const CATEGORIES = [
       "Project 2024 Pro à 99 000 F",
       "Visio 2024 Pro à 99 000 F",
       "Diagrammes et planification",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: Server,
+    slug: "windows-server",
+    name: "Windows Server",
+    description: "Windows Server 2019 & 2022 : Standard, Datacenter, RDS CALs pour entreprises.",
+    examples: [
+      "Windows Server Standard à 199 000 F",
+      "RDS 50 CALs à 399 000 F",
+      "Datacenter 24 cœurs à 1 699 000 F",
+      "Virtualisation et cloud",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: ShoppingBag,
+    slug: "logiciel-de-caisse",
+    name: "Logiciel de caisse",
+    description: "Lotus Pecas : logiciel de caisse pour restauration, commerce et beauté.",
+    examples: [
+      "Alacarte pour restaurants",
+      "Onset pour restauration rapide",
+      "Retail pour commerces",
+      "Beauty pour salons",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: Shield,
+    slug: "microsoft-system-center",
+    name: "Microsoft System Center",
+    description: "System Center 2025 : gestion des serveurs, monitoring et cloud hybride.",
+    examples: [
+      "System Center 2025 Datacenter",
+      "Gestion unifiée des serveurs",
+      "Monitoring avancé",
+      "Cloud hybride Azure",
     ],
     shopUrl: "https://licences.ci",
   },
@@ -817,8 +986,92 @@ function BoutiqueInformatiquePage() {
         </div>
       </section>
 
-      {/* Rayons / Catégories */}
+      {/* Produits vedettes — Windows Server */}
       <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Licences Windows Server
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Windows Server
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/windows-server"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir toutes les licences Server ({PRODUCTS.filter((p) => p.category === "windows-server").length})
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {PRODUCTS.filter((p) => p.category === "windows-server").map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Produits vedettes — Logiciel de caisse */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Logiciel de caisse
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Lotus Pecas
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/logiciel-de-caisse"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir tous les logiciels de caisse ({PRODUCTS.filter((p) => p.category === "logiciel-de-caisse").length})
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {PRODUCTS.filter((p) => p.category === "logiciel-de-caisse").map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Produits vedettes — Microsoft System Center */}
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Administration serveur
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Microsoft System Center
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/microsoft-system-center"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir System Center ({PRODUCTS.filter((p) => p.category === "microsoft-system-center").length})
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {PRODUCTS.filter((p) => p.category === "microsoft-system-center").map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Rayons / Catégories */}
+      <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>

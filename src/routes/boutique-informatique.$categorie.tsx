@@ -401,6 +401,136 @@ const PRODUCTS: Product[] = [
     link: "/boutique-informatique/gestion-de-projet",
     category: "gestion-de-projet",
   },
+  {
+    name: "Windows Server Standard 2019",
+    slug: "windows-server-standard-2019",
+    image: "/images/windows-server-2019.svg",
+    price: "199 000",
+    period: "",
+    description:
+      "Licence authentique Windows Server Standard 2019. Clé d'activation à vie pour 1 serveur. Idéal pour PME, virtualisation limitée.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Windows Server Standard 2022",
+    slug: "windows-server-standard-2022",
+    image: "/images/windows-server-2022.svg",
+    price: "199 000",
+    period: "",
+    description:
+      "Licence authentique Windows Server Standard 2022. Dernière version, Secured-core, conteneurs, stockage avancé. 1 serveur.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Windows Server 2022 RDS 50 User CALs",
+    slug: "windows-server-2022-rds-50-user",
+    image: "/images/windows-server-2022-rds.svg",
+    price: "399 000",
+    period: "",
+    description:
+      "Pack 50 licences d'accès client utilisateur (User CALs) pour les services Bureau à distance Windows Server 2022.",
+    badge: "RDS",
+    badgeColor: "bg-cyan-600",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Windows Server 2022 RDS 50 Device CALs",
+    slug: "windows-server-2022-rds-50-device",
+    image: "/images/windows-server-2022-rds.svg",
+    price: "399 000",
+    period: "",
+    description:
+      "Pack 50 licences d'accès client par appareil (Device CALs) pour les services Bureau à distance Windows Server 2022.",
+    badge: "RDS",
+    badgeColor: "bg-cyan-600",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Windows Server 2022 DataCenter 24 Cores",
+    slug: "windows-server-2022-datacenter",
+    image: "/images/windows-server-2022-datacenter.svg",
+    price: "1 699 000",
+    period: "",
+    description:
+      "Licence Windows Server 2022 Datacenter pour 24 cœurs. Virtualisation illimitée, Azure Arc, Secured-core. 1 serveur.",
+    badge: "DataCenter",
+    badgeColor: "bg-indigo-600",
+    link: "/boutique-informatique/windows-server",
+    category: "windows-server",
+  },
+  {
+    name: "Lotus Pecas Alacarte (Restauration)",
+    slug: "lotus-pecas-alacarte",
+    image: "/images/lotus-pecas-alacarte.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Alacarte pour restaurants, cafés et établissements de restauration. Licence 3 ans, installation et formation incluses.",
+    badge: "Restauration",
+    badgeColor: "bg-orange-600",
+    link: "/boutique-informatique/logiciel-de-caisse",
+    category: "logiciel-de-caisse",
+  },
+  {
+    name: "Lotus Pecas Onset (Restauration rapide)",
+    slug: "lotus-pecas-onset",
+    image: "/images/lotus-pecas-onset.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Onset pour restauration rapide, boulangeries, glaciers et cafés. Licence 3 ans, installation et formation incluses.",
+    badge: "Resto rapide",
+    badgeColor: "bg-amber-600",
+    link: "/boutique-informatique/logiciel-de-caisse",
+    category: "logiciel-de-caisse",
+  },
+  {
+    name: "Lotus Pecas Retail (Commerce de détail)",
+    slug: "lotus-pecas-retail",
+    image: "/images/lotus-pecas-retail.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Retail pour supermarchés, distributeurs, fleuristes et commerces de détail. Licence 3 ans, installation incluse.",
+    badge: "Commerce",
+    badgeColor: "bg-green-600",
+    link: "/boutique-informatique/logiciel-de-caisse",
+    category: "logiciel-de-caisse",
+  },
+  {
+    name: "Lotus Pecas Beauty (Coiffure & bien-être)",
+    slug: "lotus-pecas-beauty",
+    image: "/images/lotus-pecas-beauty.svg",
+    price: "499 000",
+    period: "",
+    description:
+      "Logiciel de caisse Lotus Pecas Beauty pour salons de coiffure, instituts de beauté, spas et bien-être. Licence 3 ans, installation incluse.",
+    badge: "Beauté",
+    badgeColor: "bg-pink-600",
+    link: "/boutique-informatique/logiciel-de-caisse",
+    category: "logiciel-de-caisse",
+  },
+  {
+    name: "Microsoft System Center 2025 Datacenter 2 Core",
+    slug: "system-center-2025-datacenter",
+    image: "/images/system-center-2025.svg",
+    price: "2 259 000",
+    period: "",
+    description:
+      "Licence Microsoft System Center 2025 Datacenter pour 2 cœurs. Gestion unifiée des serveurs, cloud hybride, monitoring avancé.",
+    badge: "Datacenter",
+    badgeColor: "bg-purple-600",
+    link: "/boutique-informatique/microsoft-system-center",
+    category: "microsoft-system-center",
+  },
 ];
 
 const CATEGORIES: Category[] = [
@@ -791,6 +921,108 @@ const CATEGORIES: Category[] = [
       {
         q: "Microsoft Visio 2024 ou Visio 2019 ?",
         a: "Visio 2024 est la dernière version avec des modèles modernisés et la collaboration en temps réel. Visio 2019 reste un excellent choix à moindre coût. Les deux sont des licences perpétuelles.",
+      },
+    ],
+  },
+  {
+    icon: Server,
+    slug: "windows-server",
+    name: "Windows Server",
+    metaTitle: "Windows Server Abidjan - Standard 2019 & 2022, Datacenter, RDS CALs",
+    metaDescription:
+      "Achat licence Windows Server à Abidjan : Standard 2019 & 2022 à 199 000 F CFA, RDS 50 CALs à 399 000 F CFA, Datacenter à 1 699 000 F CFA. Clés officielles Microsoft.",
+    heroTitle: "Licences Windows Server",
+    heroDescription:
+      "Windows Server Standard 2019 & 2022 à 199 000 F CFA, RDS 50 CALs à 399 000 F CFA, Datacenter 24 cores à 1 699 000 F CFA. Clés officielles Microsoft, activation immédiate.",
+    description:
+      "Windows Server 2019 & 2022 : Standard, Datacenter, RDS CALs pour entreprises.",
+    examples: [
+      "Windows Server Standard à 199 000 F",
+      "RDS 50 CALs à 399 000 F",
+      "Datacenter 24 cœurs à 1 699 000 F",
+      "Virtualisation et cloud",
+    ],
+    shopUrl: "https://licences.ci",
+    faq: [
+      {
+        q: "Quel est le prix de Windows Server à Abidjan ?",
+        a: "Windows Server Standard 2019 et 2022 sont à 199 000 F CFA. Les packs RDS 50 CALs (User ou Device) sont à 399 000 F CFA. Windows Server 2022 Datacenter 24 cores est à 1 699 000 F CFA. Clés officielles Microsoft, activation immédiate.",
+      },
+      {
+        q: "Quelle différence entre Windows Server Standard et Datacenter ?",
+        a: "Windows Server Standard permet la virtualisation de 2 machines virtuelles. Datacenter offre une virtualisation illimitée, Azure Arc, Storage Spaces Direct et Secured-core. Datacenter est recommandé pour les environnements fortement virtualisés.",
+      },
+      {
+        q: "À quoi servent les RDS CALs Windows Server ?",
+        a: "Les Remote Desktop Services CALs permettent aux utilisateurs ou appareils d'accéder aux bureaux à distance et applications RemoteApp hébergées sur Windows Server. User CALs pour les utilisateurs nomades, Device CALs pour les postes partagés.",
+      },
+    ],
+  },
+  {
+    icon: ShoppingBag,
+    slug: "logiciel-de-caisse",
+    name: "Logiciel de caisse",
+    metaTitle: "Logiciel de Caisse Abidjan - Lotus Pecas | Restauration, Commerce, Beauté",
+    metaDescription:
+      "Logiciel de caisse Lotus Pecas à Abidjan : Alacarte, Onset, Retail, Beauty à 499 000 F CFA. Licence 3 ans, installation et formation incluses.",
+    heroTitle: "Logiciel de caisse Lotus Pecas",
+    heroDescription:
+      "Lotus Pecas Alacarte, Onset, Retail et Beauty à 499 000 F CFA. Licence 3 ans avec installation, activation, configuration et formation incluses.",
+    description:
+      "Lotus Pecas : logiciel de caisse pour restauration, commerce et beauté.",
+    examples: [
+      "Alacarte pour restaurants",
+      "Onset pour restauration rapide",
+      "Retail pour commerces",
+      "Beauty pour salons",
+    ],
+    shopUrl: "https://licences.ci",
+    faq: [
+      {
+        q: "Quelles sont les gammes du logiciel Lotus Pecas ?",
+        a: "Lotus Pecas propose 4 gammes : Alacarte pour la restauration classique, Onset pour la restauration rapide et boulangeries, Retail pour les commerces de détail et supermarchés, Beauty pour les salons de coiffure et instituts de beauté.",
+      },
+      {
+        q: "Que comprend la licence Lotus Pecas à 499 000 F CFA ?",
+        a: "La licence Lotus Pecas à 499 000 F CFA inclut : le logiciel pour 3 ans, l'installation complète, l'activation, la configuration du système (articles, prix, taxes) et une formation pour votre équipe. Support technique inclus.",
+      },
+      {
+        q: "Le logiciel de caisse Lotus Pecas est-il adapté à mon commerce ?",
+        a: "Lotus Pecas couvre la majorité des commerces : restaurants, cafés, boulangeries, glaciers, supermarchés, boutiques de vêtements, fleuristes, salons de coiffure, instituts de beauté et spas. Contactez-nous pour un conseil personnalisé.",
+      },
+    ],
+  },
+  {
+    icon: Shield,
+    slug: "microsoft-system-center",
+    name: "Microsoft System Center",
+    metaTitle: "Microsoft System Center 2025 Abidjan - Datacenter | Licence officielle",
+    metaDescription:
+      "Achat Microsoft System Center 2025 Datacenter à Abidjan à 2 259 000 F CFA. Gestion unifiée des serveurs, monitoring, cloud hybride Azure. Licence officielle 2 cœurs.",
+    heroTitle: "Microsoft System Center 2025",
+    heroDescription:
+      "System Center 2025 Datacenter 2 Core à 2 259 000 F CFA. Gestion unifiée des serveurs physiques et virtuels, monitoring avancé, cloud hybride Azure Arc.",
+    description:
+      "System Center 2025 : gestion des serveurs, monitoring et cloud hybride.",
+    examples: [
+      "System Center 2025 Datacenter",
+      "Gestion unifiée des serveurs",
+      "Monitoring avancé",
+      "Cloud hybride Azure",
+    ],
+    shopUrl: "https://licences.ci",
+    faq: [
+      {
+        q: "À quoi sert Microsoft System Center ?",
+        a: "Microsoft System Center est une suite de gestion d'infrastructure IT : monitoring des serveurs (SCOM), déploiement et mises à jour (SCCM), sauvegarde (DPM), automatisation (Orchestrator) et gestion des machines virtuelles (VMM). Idéal pour les datacenters.",
+      },
+      {
+        q: "Quel est le prix de System Center 2025 à Abidjan ?",
+        a: "Microsoft System Center 2025 Datacenter est à 2 259 000 F CFA pour une licence 2 cœurs. C'est une licence perpétuelle officielle Microsoft. Contactez-nous pour le dimensionnement selon le nombre de cœurs de vos serveurs.",
+      },
+      {
+        q: "System Center 2025 est-il compatible avec Azure ?",
+        a: "Oui, System Center 2025 s'intègre nativement avec Azure Arc pour la gestion hybride cloud. Vous pouvez gérer vos serveurs on-premise et cloud depuis une console unifiée.",
       },
     ],
   },
