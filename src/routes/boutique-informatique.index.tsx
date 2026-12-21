@@ -83,8 +83,8 @@ const PRODUCTS = [
       "Licence officielle Windows 10 Pro 32/64 bits. Idéal pour les entreprises : BitLocker, Bureau à distance, Hyper-V, jonction domaine.",
     badge: "Meilleur prix",
     badgeColor: "bg-green-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Clé USB Bootable + Licence Windows 10 Professionnel",
@@ -95,8 +95,8 @@ const PRODUCTS = [
       "Pack complet : clé USB bootable d'installation + clé de licence officielle Windows 10 Pro. Installation facile, prêt à l'emploi.",
     badge: "Pack complet",
     badgeColor: "bg-purple-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Education",
@@ -107,8 +107,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Education pour 1 poste. Fonctionnalités Enterprise pour les établissements scolaires et universités.",
     badge: "Éducation",
     badgeColor: "bg-violet-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Pro N & KN",
@@ -119,8 +119,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Pro N & KN pour 1 poste. Version allégée sans Windows Media Player ni apps multimédia intégrées.",
     badge: null,
     badgeColor: "",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise",
@@ -131,8 +131,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Enterprise pour 1 poste. Sécurité renforcée, gestion avancée des appareils, Windows Defender ATP, AppLocker.",
     badge: "Entreprise",
     badgeColor: "bg-sky-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise N",
@@ -143,8 +143,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Enterprise N pour 1 poste. Version Enterprise sans Windows Media Player ni apps multimédia intégrées.",
     badge: "Entreprise N",
     badgeColor: "bg-sky-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise LTSB 2015",
@@ -155,8 +155,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Enterprise LTSB 2015 pour 1 poste. Branche de maintenance à long terme, stabilité maximale pour environnements critiques.",
     badge: "Long terme",
     badgeColor: "bg-indigo-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise N LTSC 2019",
@@ -167,8 +167,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Enterprise N LTSC 2019 pour 1 poste. Stabilité maximale, support étendu 10 ans, sans mises à jour de fonctionnalités.",
     badge: "Entreprise",
     badgeColor: "bg-orange-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Windows 10 Enterprise VDA",
@@ -179,8 +179,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Enterprise VDA pour 1 poste. Accès bureau virtuel (VDI), idéal pour les postes de travail virtualisés en entreprise.",
     badge: "VDA",
     badgeColor: "bg-fuchsia-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise N LTSB 2015",
@@ -191,8 +191,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Enterprise N LTSB 2015 pour 1 poste. Version N sans multimédia + branche de maintenance longue durée.",
     badge: "LTSB N",
     badgeColor: "bg-indigo-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise LTSC 2021",
@@ -203,8 +203,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Enterprise LTSC 2021 pour 1 poste. Dernière version Long-Term Servicing Channel, 5 ans de support, stabilité maximale.",
     badge: "LTSC 2021",
     badgeColor: "bg-blue-800",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 IoT Enterprise 2019 LTSC",
@@ -215,8 +215,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 IoT Enterprise 2019 LTSC pour 1 poste. Conçu pour les appareils IoT, bornes, kiosques et systèmes embarqués. Support longue durée.",
     badge: "IoT",
     badgeColor: "bg-teal-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Pro for Workstation",
@@ -227,8 +227,8 @@ const PRODUCTS = [
       "Licence authentique Windows 10 Pro for Workstation pour 1 poste. Conçu pour les charges de travail avancées : ReFS, mémoire persistante, 4 CPU max.",
     badge: "Workstation",
     badgeColor: "bg-violet-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Office 2021 Professional Plus",
@@ -239,8 +239,8 @@ const PRODUCTS = [
       "Licence perpétuelle Office 2021 Pro Plus. Word, Excel, PowerPoint, Outlook, Access, Publisher, Teams. Co-création en temps réel, 1 PC.",
     badge: "Populaire",
     badgeColor: "bg-primary",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2021 LTSC Standard pour Mac",
@@ -251,8 +251,8 @@ const PRODUCTS = [
       "Licence perpétuelle Office 2021 LTSC Standard pour Mac. Word, Excel, PowerPoint, Outlook. Support longue durée pour environnements stables.",
     badge: "Mac",
     badgeColor: "bg-gray-700",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2021 Home and Student Mac",
@@ -263,8 +263,8 @@ const PRODUCTS = [
       "Licence perpétuelle Office 2021 Home & Student pour Mac. Word, Excel, PowerPoint. Idéal pour les étudiants et usage personnel.",
     badge: "Étudiant",
     badgeColor: "bg-violet-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2024 Professional Plus",
@@ -275,8 +275,8 @@ const PRODUCTS = [
       "Licence perpétuelle Office 2024 Pro Plus. Dernière version : Word, Excel, PowerPoint, Outlook, Access, Publisher. Fonctionnalités IA Copilot-ready, 1 PC.",
     badge: "Nouveau",
     badgeColor: "bg-blue-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2024 LTSC Standard pour Mac",
@@ -287,8 +287,8 @@ const PRODUCTS = [
       "Licence perpétuelle Office 2024 LTSC Standard pour Mac. Word, Excel, PowerPoint, Outlook. Support longue durée, dernière version.",
     badge: "Mac",
     badgeColor: "bg-gray-700",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2024 Home & Business Windows",
@@ -299,8 +299,8 @@ const PRODUCTS = [
       "Licence perpétuelle Office 2024 Home & Business pour Windows. Word, Excel, PowerPoint, Outlook, OneNote. Usage professionnel et personnel.",
     badge: "Home & Business",
     badgeColor: "bg-amber-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft 365 Business Basic",
@@ -312,7 +312,7 @@ const PRODUCTS = [
     badge: null,
     badgeColor: "",
     link: "/logiciel-office-365",
-    category: "logiciels",
+    category: "microsoft-365",
   },
   {
     name: "Microsoft 365 Business Premium",
@@ -324,7 +324,7 @@ const PRODUCTS = [
     badge: "Sécurité avancée",
     badgeColor: "bg-blue-600",
     link: "/logiciel-office-365",
-    category: "logiciels",
+    category: "microsoft-365",
   },
   {
     name: "Microsoft 365 Business Standard",
@@ -336,7 +336,7 @@ const PRODUCTS = [
     badge: "Populaire",
     badgeColor: "bg-primary",
     link: "/logiciel-office-365",
-    category: "logiciels",
+    category: "microsoft-365",
   },
 ];
 
@@ -434,6 +434,45 @@ const CATEGORIES = [
       "Windows 10 Pro 32/64 bits dès 29 000 F",
       "Microsoft 365 Business",
       "Pack USB + licence Windows",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: ShoppingBag,
+    slug: "windows-10",
+    name: "Microsoft Windows 10",
+    description: "Toutes les éditions Windows 10 : Pro dès 29 000 F, Enterprise, LTSC, Education, IoT.",
+    examples: [
+      "Windows 10 Pro dès 29 000 F",
+      "Windows 10 Enterprise dès 79 000 F",
+      "Windows 10 LTSC 2021 à 349 000 F",
+      "Windows 10 IoT Enterprise",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: ShoppingBag,
+    slug: "microsoft-office",
+    name: "Microsoft Office",
+    description: "Office 2021 et 2024 : licences perpétuelles Pro Plus, Mac et Home & Business.",
+    examples: [
+      "Office 2021 Pro Plus à 29 000 F",
+      "Office 2024 Pro Plus à 59 000 F",
+      "Office 2021 & 2024 pour Mac",
+      "Office 2024 Home & Business",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: ShoppingBag,
+    slug: "microsoft-365",
+    name: "Microsoft 365 Business",
+    description: "Abonnements Microsoft 365 : Basic, Standard et Premium avec Teams et OneDrive.",
+    examples: [
+      "Microsoft 365 Business Premium",
+      "Microsoft 365 Business Basic",
+      "Microsoft 365 Business Standard",
+      "Teams, Outlook, OneDrive inclus",
     ],
     shopUrl: "https://licences.ci",
   },
@@ -659,15 +698,15 @@ function BoutiqueInformatiquePage() {
               </h2>
             </div>
             <Link
-              to="/boutique-informatique/logiciels"
+              to="/boutique-informatique/windows-10"
               className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
             >
-              Voir tous les logiciels ({PRODUCTS.filter((p) => p.category === "logiciels").length})
+              Voir toutes les licences Windows ({PRODUCTS.filter((p) => p.category === "windows-10").length})
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
           </div>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {PRODUCTS.filter((p) => p.name.includes("Windows 10")).map((product) => (
+            {PRODUCTS.filter((p) => p.category === "windows-10").map((product) => (
               <ProductCard key={product.name} product={product} />
             ))}
           </div>
@@ -687,15 +726,15 @@ function BoutiqueInformatiquePage() {
               </h2>
             </div>
             <Link
-              to="/boutique-informatique/logiciels"
+              to="/boutique-informatique/microsoft-office"
               className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
             >
-              Voir tous les logiciels
+              Voir toutes les licences Office ({PRODUCTS.filter((p) => p.category === "microsoft-office").length})
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
           </div>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-            {PRODUCTS.filter((p) => p.name.includes("Office") && !p.name.includes("365")).map((product) => (
+            {PRODUCTS.filter((p) => p.category === "microsoft-office").map((product) => (
               <ProductCard key={product.name} product={product} />
             ))}
           </div>
@@ -715,15 +754,15 @@ function BoutiqueInformatiquePage() {
               </h2>
             </div>
             <Link
-              to="/logiciel-office-365"
+              to="/boutique-informatique/microsoft-365"
               className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
             >
-              Voir toutes les formules
+              Voir toutes les formules ({PRODUCTS.filter((p) => p.category === "microsoft-365").length})
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </Link>
           </div>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {PRODUCTS.filter((p) => p.name.includes("365")).map((product) => (
+            {PRODUCTS.filter((p) => p.category === "microsoft-365").map((product) => (
               <ProductCard key={product.name} product={product} />
             ))}
           </div>
