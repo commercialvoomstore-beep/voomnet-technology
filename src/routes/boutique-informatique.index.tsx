@@ -159,6 +159,18 @@ const PRODUCTS = [
     category: "logiciels",
   },
   {
+    name: "Windows 10 Enterprise VDA",
+    image: "/images/windows-10-enterprise-vda.png",
+    price: "239 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise VDA pour 1 poste. Accès bureau virtuel (VDI), idéal pour les postes de travail virtualisés en entreprise.",
+    badge: "VDA",
+    badgeColor: "bg-fuchsia-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft Windows 10 Pro for Workstation",
     image: "/images/windows-10-pro-workstation.png",
     price: "219 000",
