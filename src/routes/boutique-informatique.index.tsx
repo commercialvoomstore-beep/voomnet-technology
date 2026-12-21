@@ -360,6 +360,71 @@ const PRODUCTS = [
     link: "/logiciel-office-365",
     category: "microsoft-365",
   },
+  {
+    name: "Microsoft Project Professionnel 2019",
+    slug: "project-2019-pro",
+    image: "/images/microsoft-project-2019.svg",
+    price: "69 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Project 2019 Pro. Planification de projets, diagrammes de Gantt, gestion des ressources et suivi des tâches.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Project Professionnel 2024",
+    slug: "project-2024-pro",
+    image: "/images/microsoft-project-2024.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Project 2024 Pro. Dernière version : planification avancée, diagrammes de Gantt, rapports visuels, gestion multi-projets.",
+    badge: "Nouveau",
+    badgeColor: "bg-blue-600",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Visio 2016 Professionnel",
+    slug: "visio-2016-pro",
+    image: "/images/microsoft-visio-2016.svg",
+    price: "69 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2016 Pro. Création de diagrammes professionnels, organigrammes, plans réseau et schémas techniques.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Visio 2019 Professional",
+    slug: "visio-2019-pro",
+    image: "/images/microsoft-visio-2019.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2019 Pro. Diagrammes, organigrammes, plans de réseau, modèles BPMN et schémas techniques avancés.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
+  {
+    name: "Microsoft Visio Professionnel 2024",
+    slug: "visio-2024-pro",
+    image: "/images/microsoft-visio-2024.svg",
+    price: "99 000",
+    period: "",
+    description:
+      "Licence perpétuelle Microsoft Visio 2024 Pro. Dernière version : diagrammes intelligents, collaboration en temps réel, modèles modernes.",
+    badge: "Nouveau",
+    badgeColor: "bg-blue-600",
+    link: "/boutique-informatique/gestion-de-projet",
+    category: "gestion-de-projet",
+  },
 ];
 
 const CATEGORIES = [
@@ -399,6 +464,19 @@ const CATEGORIES = [
       "Microsoft 365 Business Basic",
       "Microsoft 365 Business Standard",
       "Teams, Outlook, OneDrive inclus",
+    ],
+    shopUrl: "https://licences.ci",
+  },
+  {
+    icon: ShoppingBag,
+    slug: "gestion-de-projet",
+    name: "Gestion de projet",
+    description: "Microsoft Project et Visio : planification, diagrammes et gestion de projets.",
+    examples: [
+      "Project 2019 Pro à 69 000 F",
+      "Project 2024 Pro à 99 000 F",
+      "Visio 2024 Pro à 99 000 F",
+      "Diagrammes et planification",
     ],
     shopUrl: "https://licences.ci",
   },
@@ -711,8 +789,36 @@ function BoutiqueInformatiquePage() {
         </div>
       </section>
 
-      {/* Rayons / Catégories */}
+      {/* Produits vedettes — Gestion de projet */}
       <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
+              <span className="text-xs font-bold uppercase tracking-wider text-primary">
+                Gestion de projets
+              </span>
+              <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
+                Microsoft Project & Visio
+              </h2>
+            </div>
+            <Link
+              to="/boutique-informatique/gestion-de-projet"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir tous les produits ({PRODUCTS.filter((p) => p.category === "gestion-de-projet").length})
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {PRODUCTS.filter((p) => p.category === "gestion-de-projet").map((product) => (
+              <ProductCard key={product.name} product={product} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Rayons / Catégories */}
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
