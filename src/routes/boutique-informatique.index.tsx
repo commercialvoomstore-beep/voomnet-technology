@@ -195,6 +195,18 @@ const PRODUCTS = [
     category: "logiciels",
   },
   {
+    name: "Microsoft Windows 10 Enterprise LTSC 2021",
+    image: "/images/windows-10-enterprise-ltsc-2021.png",
+    price: "349 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise LTSC 2021 pour 1 poste. Dernière version Long-Term Servicing Channel, 5 ans de support, stabilité maximale.",
+    badge: "LTSC 2021",
+    badgeColor: "bg-blue-800",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft Windows 10 Pro for Workstation",
     image: "/images/windows-10-pro-workstation.png",
     price: "219 000",
