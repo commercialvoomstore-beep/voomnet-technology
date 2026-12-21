@@ -86,6 +86,54 @@ const PRODUCTS: Product[] = [
     category: "logiciels",
   },
   {
+    name: "Microsoft Windows 10 Pro N & KN",
+    image: "/images/windows-10-pro-n-kn.png",
+    price: "49 000",
+    period: "HT",
+    description:
+      "Licence authentique Windows 10 Pro N & KN pour 1 poste. Version allégée sans Windows Media Player ni apps multimédia intégrées.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise",
+    image: "/images/windows-10-enterprise.webp",
+    price: "79 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise pour 1 poste. Sécurité renforcée, gestion avancée des appareils, Windows Defender ATP, AppLocker.",
+    badge: "Entreprise",
+    badgeColor: "bg-sky-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise N",
+    image: "/images/windows-10-enterprise-n.png",
+    price: "79 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N pour 1 poste. Version Enterprise sans Windows Media Player ni apps multimédia intégrées.",
+    badge: "Entreprise N",
+    badgeColor: "bg-sky-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise LTSB 2015",
+    image: "/images/windows-10-enterprise-ltsb.png",
+    price: "159 000",
+    period: "HT",
+    description:
+      "Licence authentique Windows 10 Enterprise LTSB 2015 pour 1 poste. Branche de maintenance à long terme, stabilité maximale pour environnements critiques.",
+    badge: "Long terme",
+    badgeColor: "bg-indigo-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft Windows 10 Enterprise N LTSC 2019",
     image: "/images/windows-10-enterprise-ltsc.png",
     price: "279 000",
@@ -94,6 +142,54 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Enterprise N LTSC 2019 pour 1 poste. Stabilité maximale, support étendu 10 ans, sans mises à jour de fonctionnalités.",
     badge: "Entreprise",
     badgeColor: "bg-orange-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Windows 10 Enterprise VDA",
+    image: "/images/windows-10-enterprise-vda.png",
+    price: "239 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise VDA pour 1 poste. Accès bureau virtuel (VDI), idéal pour les postes de travail virtualisés en entreprise.",
+    badge: "VDA",
+    badgeColor: "bg-fuchsia-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise N LTSB 2015",
+    image: "/images/windows-10-enterprise-n-ltsb.png",
+    price: "159 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise N LTSB 2015 pour 1 poste. Version N sans multimédia + branche de maintenance longue durée.",
+    badge: "LTSB N",
+    badgeColor: "bg-indigo-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 Enterprise LTSC 2021",
+    image: "/images/windows-10-enterprise-ltsc-2021.png",
+    price: "349 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 Enterprise LTSC 2021 pour 1 poste. Dernière version Long-Term Servicing Channel, 5 ans de support, stabilité maximale.",
+    badge: "LTSC 2021",
+    badgeColor: "bg-blue-800",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
+    name: "Microsoft Windows 10 IoT Enterprise 2019 LTSC",
+    image: "/images/windows-10-iot-enterprise-ltsc-2019.png",
+    price: "119 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 IoT Enterprise 2019 LTSC pour 1 poste. Conçu pour les appareils IoT, bornes, kiosques et systèmes embarqués. Support longue durée.",
+    badge: "IoT",
+    badgeColor: "bg-teal-600",
     link: "/boutique-informatique/logiciels",
     category: "logiciels",
   },
@@ -543,24 +639,36 @@ function CategoriePage() {
       </section>
 
       {/* Products grid */}
-      {products.length > 0 && (
-        <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-7xl">
-            <div className="mb-10">
+      <section className="bg-background px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+            <div>
               <span className="text-xs font-bold uppercase tracking-wider text-primary">
-                Nos produits
+                {products.length > 0 ? `${products.length} produit${products.length > 1 ? "s" : ""}` : "Catalogue"}
               </span>
               <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
                 {cat.name}
               </h2>
             </div>
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <a
+              href={cat.shopUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline"
+            >
+              Voir tout sur {new URL(cat.shopUrl).hostname}
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </a>
+          </div>
+
+          {products.length > 0 ? (
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {products.map((product) => (
                 <article
                   key={product.name}
                   className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
                 >
-                  <div className="relative aspect-square overflow-hidden bg-white p-8">
+                  <div className="relative aspect-square overflow-hidden bg-white p-6">
                     {product.badge && (
                       <span
                         className={`absolute top-3 left-3 z-10 rounded-lg px-3 py-1 text-xs font-bold text-white ${product.badgeColor}`}
@@ -577,7 +685,7 @@ function CategoriePage() {
                     />
                   </div>
                   <div className="flex flex-1 flex-col p-5">
-                    <h3 className="font-display text-base font-bold text-foreground">
+                    <h3 className="font-display text-sm font-bold text-foreground leading-snug">
                       {product.name}
                     </h3>
                     <p className="mt-1.5 flex-1 text-xs leading-relaxed text-muted-foreground">
@@ -609,42 +717,80 @@ function CategoriePage() {
                 </article>
               ))}
             </div>
-          </div>
-        </section>
-      )}
+          ) : (
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              {cat.examples.map((ex) => (
+                <article
+                  key={ex}
+                  className="group flex flex-col rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+                >
+                  <div className="flex flex-1 flex-col p-6">
+                    <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                      <cat.icon className="h-5 w-5" aria-hidden="true" />
+                    </div>
+                    <h3 className="font-display text-sm font-bold text-foreground">
+                      {ex}
+                    </h3>
+                    <div className="mt-3 flex items-baseline gap-1">
+                      <span className="font-display text-lg font-extrabold text-primary">
+                        Sur devis
+                      </span>
+                    </div>
+                    <div className="mt-4 flex gap-2">
+                      <a
+                        href={`https://wa.me/2250100949494?text=Bonjour%20Voomnet%2C%20je%20souhaite%20un%20devis%20pour%20${encodeURIComponent(ex)}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex flex-1 items-center justify-center gap-2 rounded-xl bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-transform hover:-translate-y-0.5"
+                      >
+                        <ShoppingCart className="h-4 w-4" aria-hidden="true" />
+                        Demander un devis
+                      </a>
+                      <a
+                        href={cat.shopUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-center rounded-xl border border-border px-3 py-2.5 text-sm font-semibold text-muted-foreground transition-colors hover:border-primary hover:text-primary"
+                      >
+                        <ShoppingBag className="h-4 w-4" aria-hidden="true" />
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
 
-      {/* What we offer (examples) */}
+      {/* Marques & garantie */}
       <section className="bg-muted px-4 py-16 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-5xl">
           <h2 className="mb-8 text-center font-display text-2xl font-extrabold text-foreground sm:text-3xl">
-            Ce que nous proposons
+            Pourquoi acheter chez Voomnet ?
           </h2>
-          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-            {cat.examples.map((ex) => (
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { icon: BadgeCheck, title: "Produits authentiques", desc: "Matériel neuf, garanti constructeur. Pas de contrefaçon." },
+              { icon: Truck, title: "Livraison & installation", desc: "Livré et installé par nos techniciens certifiés à Abidjan." },
+              { icon: Headset, title: "Support technique", desc: "Assistance téléphonique, e-mail et intervention sur site." },
+              { icon: CreditCard, title: "Paiement flexible", desc: "Virement, Mobile Money, chèque. Facturation en F CFA." },
+            ].map((item) => (
               <div
-                key={ex}
-                className="flex items-center gap-3 rounded-xl border border-border bg-card p-4 shadow-sm"
+                key={item.title}
+                className="flex flex-col items-center rounded-2xl border border-border bg-card p-5 text-center shadow-sm"
               >
-                <CheckCircle2
-                  className="h-5 w-5 flex-shrink-0 text-primary"
-                  aria-hidden="true"
-                />
-                <span className="text-sm font-medium text-foreground">
-                  {ex}
-                </span>
+                <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary">
+                  <item.icon className="h-5 w-5" aria-hidden="true" />
+                </div>
+                <h3 className="font-display text-sm font-bold text-foreground">
+                  {item.title}
+                </h3>
+                <p className="mt-1.5 text-xs leading-relaxed text-muted-foreground">
+                  {item.desc}
+                </p>
               </div>
             ))}
-          </div>
-          <div className="mt-8 text-center">
-            <a
-              href={cat.shopUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-xl bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg transition-transform hover:-translate-y-0.5"
-            >
-              <ShoppingBag className="h-4 w-4" aria-hidden="true" />
-              Voir tout le catalogue
-            </a>
           </div>
         </div>
       </section>
