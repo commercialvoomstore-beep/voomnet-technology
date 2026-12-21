@@ -53,7 +53,7 @@ export const Route = createFileRoute("/sitemap.xml")({
             { cat: "windows-server", slugs: ["windows-server-standard-2019", "windows-server-standard-2022", "windows-server-2022-rds-50-user", "windows-server-2022-rds-50-device", "windows-server-2022-datacenter", "windows-server-2022-essentials", "windows-server-2022-datacenter-addon", "windows-server-2025-datacenter", "windows-server-2019-user-cal", "core-cal-suite-device-2019", "enterprise-cal-suite-device-2019"] },
             { cat: "logiciel-de-caisse", slugs: ["lotus-pecas-alacarte", "lotus-pecas-onset", "lotus-pecas-retail", "lotus-pecas-beauty", "lotus-pecas-alacarte-pizzeria", "lotus-pecas-onset-boulangerie", "lotus-pecas-onset-glacier", "lotus-pecas-retail-boucherie", "lotus-pecas-retail-supermarche", "lotus-pecas-retail-distributeur", "lotus-pecas-retail-fleuriste", "lotus-pecas-beauty-coiffure", "lotus-pecas-beauty-spa"] },
             { cat: "microsoft-system-center", slugs: ["system-center-2025-datacenter", "enterprise-cal-suite-device-2022", "enterprise-cal-suite-device-2019-sc", "enterprise-cal-suite-device-2016"] },
-            { cat: "autodesk", slugs: ["autodesk-aec-collection", "autodesk-maya", "autocad-1an", "autocad-3ans"] },
+            { cat: "autodesk", slugs: ["autodesk-aec-collection", "autodesk-maya", "autodesk-autocad-1an", "autodesk-autocad-3ans"] },
             { cat: "multimedia", slugs: ["coreldraw-graphics-suite-365", "sketchup-pro-2025"] },
             { cat: "fortinet", slugs: ["fortigate-50g-sfp-rma", "fortigate-71f-forticonverter", "fortigate-71f-upgrade-elite", "fortigate-30g-forticare-premium"] },
           ].flatMap(({ cat, slugs }) =>
