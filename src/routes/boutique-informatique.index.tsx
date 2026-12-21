@@ -342,102 +342,6 @@ const PRODUCTS = [
 
 const CATEGORIES = [
   {
-    icon: Laptop,
-    slug: "ordinateurs",
-    name: "Ordinateurs & PC portables",
-    description: "PC portables HP, Dell, Lenovo, Asus. Stations de travail et tout-en-un.",
-    examples: [
-      "PC portable HP ProBook & EliteBook",
-      "Dell Latitude & OptiPlex",
-      "Lenovo ThinkPad & ThinkCentre",
-      "Stations de travail CAO/DAO",
-      "Mini PC et Thin Client",
-    ],
-    shopUrl: "https://magasininformatique.ci",
-  },
-  {
-    icon: Server,
-    slug: "serveurs",
-    name: "Serveurs & stockage",
-    description: "Serveurs rack & tour, NAS Synology & QNAP, SSD & HDD entreprise.",
-    examples: [
-      "Serveurs Dell PowerEdge",
-      "HPE ProLiant",
-      "NAS Synology & QNAP",
-      "Disques SSD et HDD entreprise",
-      "Baies de stockage",
-    ],
-    shopUrl: "https://voomstore.ci",
-  },
-  {
-    icon: Network,
-    slug: "reseau",
-    name: "Réseau & câblage",
-    description: "Switches, routeurs, Wi-Fi, câbles Cat6/Cat6A, baies de brassage.",
-    examples: [
-      "Switches Cisco, HP Aruba, TP-Link",
-      "Routeurs et firewalls",
-      "Points d'accès Wi-Fi Ubiquiti, Ruckus",
-      "Câbles réseau Cat6 et Cat6A",
-      "Baies et panneaux de brassage",
-    ],
-    shopUrl: "https://voomstore.ci",
-  },
-  {
-    icon: Shield,
-    slug: "securite",
-    name: "Sécurité & vidéosurveillance",
-    description: "Caméras IP Hikvision, NVR, contrôle d'accès, alarmes, détection incendie.",
-    examples: [
-      "Caméras IP Hikvision, Dahua",
-      "Enregistreurs NVR 4 à 32 voies",
-      "Lecteurs biométriques",
-      "Alarmes et détecteurs",
-      "Centrales incendie",
-    ],
-    shopUrl: "https://voomstore.ci",
-  },
-  {
-    icon: HardDrive,
-    slug: "onduleurs",
-    name: "Onduleurs & énergie",
-    description: "Onduleurs APC, Eaton, CyberPower. Batteries et régulateurs de tension.",
-    examples: [
-      "Onduleurs APC, Eaton, CyberPower",
-      "UPS rack et tour",
-      "Batteries de remplacement",
-      "Régulateurs de tension",
-      "Prises parafoudre",
-    ],
-    shopUrl: "https://onduleurs.ci",
-  },
-  {
-    icon: Printer,
-    slug: "imprimantes",
-    name: "Imprimantes & périphériques",
-    description: "Imprimantes laser, multifonctions, scanners, vidéoprojecteurs, écrans.",
-    examples: [
-      "Imprimantes HP LaserJet & OfficeJet",
-      "Multifonctions Brother, Canon",
-      "Scanners professionnels",
-      "Vidéoprojecteurs Epson, BenQ",
-      "Écrans et claviers",
-    ],
-    shopUrl: "https://magasininformatique.ci",
-  },
-  {
-    icon: Cpu,
-    slug: "logiciels",
-    name: "Logiciels & licences",
-    description: "Windows 10 Pro, Microsoft 365, licences serveur et bureautique. Clés officielles.",
-    examples: [
-      "Windows 10 Pro 32/64 bits dès 29 000 F",
-      "Microsoft 365 Business",
-      "Pack USB + licence Windows",
-    ],
-    shopUrl: "https://licences.ci",
-  },
-  {
     icon: ShoppingBag,
     slug: "windows-10",
     name: "Microsoft Windows 10",
@@ -791,10 +695,10 @@ function BoutiqueInformatiquePage() {
           <div className="mb-10 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-primary">
-                Nos rayons
+                Nos catégories
               </span>
               <h2 className="mt-1 font-display text-2xl font-extrabold text-foreground sm:text-3xl">
-                Catalogue matériel informatique
+                Catalogue logiciels & licences
               </h2>
             </div>
             <Link
