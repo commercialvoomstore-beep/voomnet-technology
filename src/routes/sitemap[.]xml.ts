@@ -45,6 +45,17 @@ export const Route = createFileRoute("/sitemap.xml")({
             changefreq: "weekly" as const,
             priority: "0.8",
           })),
+          ...[
+            { cat: "windows-10", slugs: ["windows-10-pro", "windows-10-pro-usb", "windows-10-education", "windows-10-pro-n-kn", "windows-10-enterprise", "windows-10-enterprise-n", "windows-10-enterprise-ltsb-2015", "windows-10-enterprise-n-ltsc-2019", "windows-10-enterprise-vda", "windows-10-enterprise-n-ltsb-2015", "windows-10-enterprise-ltsc-2021", "windows-10-iot-enterprise-ltsc-2019", "windows-10-pro-workstation"] },
+            { cat: "microsoft-office", slugs: ["office-2021-pro-plus", "office-2021-ltsc-mac", "office-2021-home-student-mac", "office-2024-pro-plus", "office-2024-ltsc-mac", "office-2024-home-business"] },
+            { cat: "microsoft-365", slugs: ["microsoft-365-business-basic", "microsoft-365-business-premium", "microsoft-365-business-standard"] },
+          ].flatMap(({ cat, slugs }) =>
+            slugs.map((slug) => ({
+              path: `/boutique-informatique/${cat}/${slug}`,
+              changefreq: "weekly" as const,
+              priority: "0.7",
+            })),
+          ),
           { path: "/infrastructure-reseaux", changefreq: "weekly", priority: "0.9" },
           ...NETWORK_SERVICES.map((service) => ({
             path: `/infrastructure-reseaux/${service.slug}`,
