@@ -50,9 +50,9 @@ export const Route = createFileRoute("/sitemap.xml")({
             { cat: "microsoft-office", slugs: ["office-2021-pro-plus", "office-2021-ltsc-mac", "office-2021-home-student-mac", "office-2024-pro-plus", "office-2024-ltsc-mac", "office-2024-home-business"] },
             { cat: "microsoft-365", slugs: ["microsoft-365-business-basic", "microsoft-365-business-premium", "microsoft-365-business-standard"] },
             { cat: "gestion-de-projet", slugs: ["project-2019-pro", "project-2024-pro", "visio-2016-pro", "visio-2019-pro", "visio-2024-pro"] },
-            { cat: "windows-server", slugs: ["windows-server-standard-2019", "windows-server-standard-2022", "windows-server-2022-rds-50-user", "windows-server-2022-rds-50-device", "windows-server-2022-datacenter"] },
-            { cat: "logiciel-de-caisse", slugs: ["lotus-pecas-alacarte", "lotus-pecas-onset", "lotus-pecas-retail", "lotus-pecas-beauty"] },
-            { cat: "microsoft-system-center", slugs: ["system-center-2025-datacenter"] },
+            { cat: "windows-server", slugs: ["windows-server-standard-2019", "windows-server-standard-2022", "windows-server-2022-rds-50-user", "windows-server-2022-rds-50-device", "windows-server-2022-datacenter", "windows-server-2022-essentials", "windows-server-2022-datacenter-addon", "windows-server-2025-datacenter", "windows-server-2019-user-cal", "core-cal-suite-device-2019", "enterprise-cal-suite-device-2019"] },
+            { cat: "logiciel-de-caisse", slugs: ["lotus-pecas-alacarte", "lotus-pecas-onset", "lotus-pecas-retail", "lotus-pecas-beauty", "lotus-pecas-alacarte-pizzeria", "lotus-pecas-onset-boulangerie", "lotus-pecas-onset-glacier", "lotus-pecas-retail-boucherie", "lotus-pecas-retail-supermarche", "lotus-pecas-retail-distributeur", "lotus-pecas-retail-fleuriste", "lotus-pecas-beauty-coiffure", "lotus-pecas-beauty-spa"] },
+            { cat: "microsoft-system-center", slugs: ["system-center-2025-datacenter", "enterprise-cal-suite-device-2022", "enterprise-cal-suite-device-2019-sc", "enterprise-cal-suite-device-2016"] },
           ].flatMap(({ cat, slugs }) =>
             slugs.map((slug) => ({
               path: `/boutique-informatique/${cat}/${slug}`,
