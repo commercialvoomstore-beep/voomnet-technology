@@ -26,7 +26,7 @@ const BASE_URL = "https://voomnettechnology.ci";
 const TITLE =
   "Boutique Informatique Abidjan - PC, Serveurs, Microsoft 365 & Réseau";
 const DESCRIPTION =
-  "Boutique informatique à Abidjan : PC, serveurs, onduleurs, Microsoft 365 dès 639 000 F CFA (Business Basic, Standard, Premium), réseau et sécurité. Livraison et installation en Côte d'Ivoire.";
+  "Boutique informatique à Abidjan : PC, serveurs, onduleurs, Microsoft 365 dès 329 000 F CFA (Business Premium, Basic, Standard), réseau et sécurité. Livraison et installation en Côte d'Ivoire.";
 
 export const Route = createFileRoute("/boutique-informatique")({
   head: () => ({
@@ -87,7 +87,7 @@ const PRODUCTS = [
   {
     name: "Microsoft 365 Business Premium",
     image: "/images/microsoft-365-business-premium.webp",
-    price: "1 129 000",
+    price: "329 000",
     period: "/utilisateur/an",
     description:
       "Toutes les apps Office + sécurité avancée, gestion des appareils et protection contre les menaces.",
@@ -274,7 +274,7 @@ const FAQ = [
   },
   {
     q: "Quel est le prix de Microsoft 365 à Abidjan ?",
-    a: "Chez Voomnet Technology : Microsoft 365 Business Basic à 639 000 F CFA, Business Premium à 1 129 000 F CFA et Business Standard à 2 489 000 F CFA par utilisateur et par an. Licences officielles Microsoft avec Outlook, Teams, Word, Excel, PowerPoint, OneDrive et SharePoint. Activation immédiate et support technique inclus.",
+    a: "Chez Voomnet Technology : Microsoft 365 Business Premium à 329 000 F CFA, Business Basic à 639 000 F CFA et Business Standard à 2 489 000 F CFA par utilisateur et par an. Licences officielles Microsoft avec Outlook, Teams, Word, Excel, PowerPoint, OneDrive et SharePoint. Activation immédiate et support technique inclus.",
   },
 ];
 
