@@ -86,6 +86,18 @@ const PRODUCTS: Product[] = [
     category: "logiciels",
   },
   {
+    name: "Microsoft Windows 10 Pro N & KN",
+    image: "/images/windows-10-pro-n-kn.png",
+    price: "49 000",
+    period: "HT",
+    description:
+      "Licence authentique Windows 10 Pro N & KN pour 1 poste. Version allégée sans Windows Media Player ni apps multimédia intégrées.",
+    badge: null,
+    badgeColor: "",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft Windows 10 Enterprise",
     image: "/images/windows-10-enterprise.webp",
     price: "79 000",
