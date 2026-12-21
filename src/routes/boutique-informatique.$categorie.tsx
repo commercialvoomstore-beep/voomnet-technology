@@ -58,8 +58,8 @@ const PRODUCTS: Product[] = [
       "Licence officielle Windows 10 Pro 32/64 bits. Idéal pour les entreprises : BitLocker, Bureau à distance, Hyper-V, jonction domaine.",
     badge: "Meilleur prix",
     badgeColor: "bg-green-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Clé USB Bootable + Licence Windows 10 Professionnel",
@@ -70,8 +70,8 @@ const PRODUCTS: Product[] = [
       "Pack complet : clé USB bootable d'installation + clé de licence officielle Windows 10 Pro. Installation facile, prêt à l'emploi.",
     badge: "Pack complet",
     badgeColor: "bg-purple-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Education",
@@ -82,8 +82,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Education pour 1 poste. Fonctionnalités Enterprise pour les établissements scolaires et universités.",
     badge: "Éducation",
     badgeColor: "bg-violet-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Pro N & KN",
@@ -94,8 +94,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Pro N & KN pour 1 poste. Version allégée sans Windows Media Player ni apps multimédia intégrées.",
     badge: null,
     badgeColor: "",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise",
@@ -106,8 +106,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Enterprise pour 1 poste. Sécurité renforcée, gestion avancée des appareils, Windows Defender ATP, AppLocker.",
     badge: "Entreprise",
     badgeColor: "bg-sky-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise N",
@@ -118,8 +118,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Enterprise N pour 1 poste. Version Enterprise sans Windows Media Player ni apps multimédia intégrées.",
     badge: "Entreprise N",
     badgeColor: "bg-sky-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise LTSB 2015",
@@ -130,8 +130,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Enterprise LTSB 2015 pour 1 poste. Branche de maintenance à long terme, stabilité maximale pour environnements critiques.",
     badge: "Long terme",
     badgeColor: "bg-indigo-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise N LTSC 2019",
@@ -142,8 +142,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Enterprise N LTSC 2019 pour 1 poste. Stabilité maximale, support étendu 10 ans, sans mises à jour de fonctionnalités.",
     badge: "Entreprise",
     badgeColor: "bg-orange-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Windows 10 Enterprise VDA",
@@ -154,8 +154,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Enterprise VDA pour 1 poste. Accès bureau virtuel (VDI), idéal pour les postes de travail virtualisés en entreprise.",
     badge: "VDA",
     badgeColor: "bg-fuchsia-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise N LTSB 2015",
@@ -166,8 +166,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Enterprise N LTSB 2015 pour 1 poste. Version N sans multimédia + branche de maintenance longue durée.",
     badge: "LTSB N",
     badgeColor: "bg-indigo-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Enterprise LTSC 2021",
@@ -178,8 +178,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Enterprise LTSC 2021 pour 1 poste. Dernière version Long-Term Servicing Channel, 5 ans de support, stabilité maximale.",
     badge: "LTSC 2021",
     badgeColor: "bg-blue-800",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 IoT Enterprise 2019 LTSC",
@@ -190,8 +190,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 IoT Enterprise 2019 LTSC pour 1 poste. Conçu pour les appareils IoT, bornes, kiosques et systèmes embarqués. Support longue durée.",
     badge: "IoT",
     badgeColor: "bg-teal-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Windows 10 Pro for Workstation",
@@ -202,8 +202,8 @@ const PRODUCTS: Product[] = [
       "Licence authentique Windows 10 Pro for Workstation pour 1 poste. Conçu pour les charges de travail avancées : ReFS, mémoire persistante, 4 CPU max.",
     badge: "Workstation",
     badgeColor: "bg-violet-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/windows-10",
+    category: "windows-10",
   },
   {
     name: "Microsoft Office 2021 Professional Plus",
@@ -214,8 +214,8 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle Office 2021 Pro Plus. Word, Excel, PowerPoint, Outlook, Access, Publisher, Teams. Co-création en temps réel, 1 PC.",
     badge: "Populaire",
     badgeColor: "bg-primary",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2021 LTSC Standard pour Mac",
@@ -226,8 +226,8 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle Office 2021 LTSC Standard pour Mac. Word, Excel, PowerPoint, Outlook. Support longue durée pour environnements stables.",
     badge: "Mac",
     badgeColor: "bg-gray-700",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2021 Home and Student Mac",
@@ -238,8 +238,8 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle Office 2021 Home & Student pour Mac. Word, Excel, PowerPoint. Idéal pour les étudiants et usage personnel.",
     badge: "Étudiant",
     badgeColor: "bg-violet-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2024 Professional Plus",
@@ -250,8 +250,8 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle Office 2024 Pro Plus. Dernière version : Word, Excel, PowerPoint, Outlook, Access, Publisher. Fonctionnalités IA Copilot-ready, 1 PC.",
     badge: "Nouveau",
     badgeColor: "bg-blue-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2024 LTSC Standard pour Mac",
@@ -262,8 +262,8 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle Office 2024 LTSC Standard pour Mac. Word, Excel, PowerPoint, Outlook. Support longue durée, dernière version.",
     badge: "Mac",
     badgeColor: "bg-gray-700",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft Office 2024 Home & Business Windows",
@@ -274,8 +274,8 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle Office 2024 Home & Business pour Windows. Word, Excel, PowerPoint, Outlook, OneNote. Usage professionnel et personnel.",
     badge: "Home & Business",
     badgeColor: "bg-amber-600",
-    link: "/boutique-informatique/logiciels",
-    category: "logiciels",
+    link: "/boutique-informatique/microsoft-office",
+    category: "microsoft-office",
   },
   {
     name: "Microsoft 365 Business Basic",
@@ -287,7 +287,7 @@ const PRODUCTS: Product[] = [
     badge: null,
     badgeColor: "",
     link: "/logiciel-office-365",
-    category: "logiciels",
+    category: "microsoft-365",
   },
   {
     name: "Microsoft 365 Business Premium",
@@ -299,7 +299,7 @@ const PRODUCTS: Product[] = [
     badge: "Sécurité avancée",
     badgeColor: "bg-blue-600",
     link: "/logiciel-office-365",
-    category: "logiciels",
+    category: "microsoft-365",
   },
   {
     name: "Microsoft 365 Business Standard",
@@ -311,7 +311,7 @@ const PRODUCTS: Product[] = [
     badge: "Populaire",
     badgeColor: "bg-primary",
     link: "/logiciel-office-365",
-    category: "logiciels",
+    category: "microsoft-365",
   },
 ];
 
@@ -563,6 +563,112 @@ const CATEGORIES: Category[] = [
       {
         q: "Les licences sont-elles officielles et garanties ?",
         a: "Oui, toutes nos licences sont officielles Microsoft, neuves et authentiques. Activation immédiate via le compte Microsoft de votre entreprise. Support technique inclus pour l'installation.",
+      },
+    ],
+  },
+  {
+    icon: ShoppingBag,
+    slug: "windows-10",
+    name: "Microsoft Windows 10",
+    metaTitle:
+      "Licence Windows 10 Pro Abidjan dès 29 000 F CFA - Enterprise, LTSC",
+    metaDescription:
+      "Achat licence Windows 10 Pro à Abidjan dès 29 000 F CFA. Windows 10 Enterprise, LTSC, Education, IoT. Clés officielles Microsoft, activation immédiate. Livraison Côte d'Ivoire.",
+    heroTitle: "Licences Microsoft Windows 10",
+    heroDescription:
+      "Windows 10 Pro dès 29 000 F CFA, Enterprise à 79 000, LTSC 2021 à 349 000. Licences officielles Microsoft pour entreprises, administrations et établissements scolaires.",
+    description:
+      "Toutes les éditions Windows 10 : Pro, Enterprise, LTSC, Education, IoT.",
+    examples: [
+      "Windows 10 Pro 32/64 bits dès 29 000 F",
+      "Pack USB + licence à 49 000 F",
+      "Windows 10 Enterprise dès 79 000 F",
+      "Windows 10 LTSC 2021 à 349 000 F",
+      "Windows 10 IoT Enterprise",
+    ],
+    shopUrl: "https://licences.ci",
+    faq: [
+      {
+        q: "Quel est le prix de Windows 10 Pro à Abidjan ?",
+        a: "Chez Voomnet Technology, la licence Windows 10 Professionnel (Pro) 32/64 bits est à 29 000 F CFA. Le pack complet avec clé USB bootable d'installation est à 49 000 F CFA. Licences officielles Microsoft, activation immédiate.",
+      },
+      {
+        q: "Quelle différence entre Windows 10 Pro et Enterprise ?",
+        a: "Windows 10 Pro (29 000 F CFA) convient aux PME avec BitLocker, Bureau à distance et jonction domaine. Windows 10 Enterprise (79 000 F CFA) ajoute Windows Defender ATP, AppLocker et la gestion avancée des appareils pour les grandes organisations.",
+      },
+      {
+        q: "Qu'est-ce que Windows 10 LTSC et pour qui ?",
+        a: "LTSC (Long-Term Servicing Channel) est une édition ultra-stable sans mises à jour de fonctionnalités, avec 5 à 10 ans de support. Idéale pour les postes critiques, bornes, kiosques et environnements industriels.",
+      },
+    ],
+  },
+  {
+    icon: ShoppingBag,
+    slug: "microsoft-office",
+    name: "Microsoft Office",
+    metaTitle:
+      "Microsoft Office Abidjan - Office 2021 & 2024 Pro Plus | Prix F CFA",
+    metaDescription:
+      "Achat licence Microsoft Office à Abidjan : Office 2021 Pro Plus à 29 000 F CFA, Office 2024 Pro Plus à 59 000 F CFA. Versions Windows et Mac. Licences perpétuelles officielles.",
+    heroTitle: "Licences Microsoft Office perpétuelles",
+    heroDescription:
+      "Office 2021 Pro Plus à 29 000 F CFA, Office 2024 Pro Plus à 59 000 F CFA. Licences perpétuelles Word, Excel, PowerPoint, Outlook. Versions Windows et Mac disponibles.",
+    description:
+      "Microsoft Office 2021 et 2024 : licences perpétuelles Windows et Mac.",
+    examples: [
+      "Office 2021 Pro Plus à 29 000 F",
+      "Office 2024 Pro Plus à 59 000 F",
+      "Office 2021 LTSC Mac à 39 000 F",
+      "Office 2024 Home & Business à 259 000 F",
+    ],
+    shopUrl: "https://licences.ci",
+    faq: [
+      {
+        q: "Quel est le prix de Microsoft Office à Abidjan ?",
+        a: "Microsoft Office 2021 Professional Plus est à 29 000 F CFA et Office 2024 Professional Plus à 59 000 F CFA. Ce sont des licences perpétuelles (achat unique, pas d'abonnement). Clé envoyée par e-mail, activation immédiate.",
+      },
+      {
+        q: "Quelle différence entre Office 2021 et Office 2024 ?",
+        a: "Office 2024 est la dernière version avec des fonctionnalités améliorées, une meilleure intégration IA et des performances optimisées. Office 2021 reste un excellent choix à moindre coût. Les deux sont des licences perpétuelles.",
+      },
+      {
+        q: "Avez-vous des licences Office pour Mac ?",
+        a: "Oui, nous proposons Office 2021 LTSC Standard pour Mac à 39 000 F CFA, Office 2021 Home & Student Mac à 129 000 F CFA et Office 2024 LTSC Standard pour Mac à 59 000 F CFA.",
+      },
+    ],
+  },
+  {
+    icon: ShoppingBag,
+    slug: "microsoft-365",
+    name: "Microsoft 365 Business",
+    metaTitle:
+      "Microsoft 365 Abidjan - Business Basic, Standard & Premium | Prix",
+    metaDescription:
+      "Abonnement Microsoft 365 Business à Abidjan : Basic, Standard et Premium. Teams, Outlook, Word, Excel, OneDrive. Prix en F CFA, activation immédiate.",
+    heroTitle: "Abonnements Microsoft 365 Business",
+    heroDescription:
+      "Microsoft 365 Business Premium à 329 000 F CFA/an, Basic à 639 000 F CFA/an, Standard à 2 489 000 F CFA/an par utilisateur. Teams, Outlook, Word, Excel, OneDrive inclus.",
+    description:
+      "Microsoft 365 Business : abonnements annuels avec Teams, Outlook, OneDrive.",
+    examples: [
+      "Microsoft 365 Business Premium",
+      "Microsoft 365 Business Basic",
+      "Microsoft 365 Business Standard",
+      "Teams, Outlook, OneDrive inclus",
+    ],
+    shopUrl: "https://licences.ci",
+    faq: [
+      {
+        q: "Quel est le prix de Microsoft 365 à Abidjan ?",
+        a: "Microsoft 365 Business Premium à 329 000 F CFA, Business Basic à 639 000 F CFA et Business Standard à 2 489 000 F CFA par utilisateur et par an. Activation immédiate et support technique inclus.",
+      },
+      {
+        q: "Quelle formule Microsoft 365 choisir ?",
+        a: "Business Basic pour Teams et les apps en ligne. Business Standard pour les apps Office bureau + Teams. Business Premium ajoute la sécurité avancée et la gestion des appareils. Contactez-nous pour un conseil personnalisé.",
+      },
+      {
+        q: "Microsoft 365 inclut-il Teams ?",
+        a: "Oui, toutes les formules Microsoft 365 Business incluent Microsoft Teams pour la visioconférence, le chat et la collaboration. OneDrive 1 To et SharePoint sont aussi inclus.",
       },
     ],
   },
