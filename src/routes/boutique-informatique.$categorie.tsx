@@ -182,6 +182,18 @@ const PRODUCTS: Product[] = [
     category: "logiciels",
   },
   {
+    name: "Microsoft Windows 10 IoT Enterprise 2019 LTSC",
+    image: "/images/windows-10-iot-enterprise-ltsc-2019.png",
+    price: "119 000",
+    period: "",
+    description:
+      "Licence authentique Windows 10 IoT Enterprise 2019 LTSC pour 1 poste. Conçu pour les appareils IoT, bornes, kiosques et systèmes embarqués. Support longue durée.",
+    badge: "IoT",
+    badgeColor: "bg-teal-600",
+    link: "/boutique-informatique/logiciels",
+    category: "logiciels",
+  },
+  {
     name: "Microsoft Windows 10 Pro for Workstation",
     image: "/images/windows-10-pro-workstation.png",
     price: "219 000",
