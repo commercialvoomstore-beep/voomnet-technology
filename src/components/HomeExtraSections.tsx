@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import {
   BadgeCheck,
   Building2,
@@ -182,7 +182,7 @@ export function HomeExtraSections() {
               </p>
               <div className="mt-8 flex flex-col gap-4 sm:flex-row">
                 <Link
-                  to="/infogerance"
+                  href="/infogerance"
                   className="inline-flex items-center justify-center rounded-xl bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/30 transition-transform hover:-translate-y-0.5"
                 >
                   Voir les domaines d&#x27;intervention
@@ -222,7 +222,7 @@ export function HomeExtraSections() {
                 Vos questions sur nos services IT
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Une autre question ? <Link to="/contact" className="font-semibold text-primary hover:underline">Écrivez-nous</Link>{" "}
+                Une autre question ? <Link href="/contact" className="font-semibold text-primary hover:underline">Écrivez-nous</Link>{" "}
                 ou appelez-nous, un ingénieur vous répond.
               </p>
             </div>
@@ -254,20 +254,20 @@ export function HomeExtraSections() {
           </p>
           <div className="mt-9 flex flex-col justify-center gap-4 sm:flex-row">
             <Link
-              to="/contact"
+              href="/contact"
               className="inline-flex items-center justify-center rounded-xl bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/30 transition-transform hover:-translate-y-0.5"
             >
               Demander mon audit gratuit
             </Link>
             <Link
-              to="/formation"
+              href="/formation"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-card px-7 py-3.5 font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
             >
               <GraduationCap className="h-4 w-4 text-primary" aria-hidden="true" />
               Découvrir nos formations
             </Link>
             <Link
-              to="/web-seo"
+              href="/web-seo"
               className="inline-flex items-center justify-center gap-2 rounded-xl border border-border bg-card px-7 py-3.5 font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
             >
               <Search className="h-4 w-4 text-primary" aria-hidden="true" />

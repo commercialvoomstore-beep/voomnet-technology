@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import {
   ArrowRight,
   ChartLine,
@@ -33,8 +33,7 @@ export function ITDomainsGrid() {
         return (
           <Link
             key={domain.slug}
-            to="/Infogerance/$domaine"
-            params={{ domaine: domain.slug }}
+            href={`/infogerance/${domain.slug}`}
             className="group flex flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
           >
             <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">

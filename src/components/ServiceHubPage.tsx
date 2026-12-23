@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import { ArrowRight, type LucideIcon, PhoneCall, ShieldCheck } from "lucide-react";
 import type { ReactNode } from "react";
 import { FaqList } from "@/components/FaqList";
@@ -71,7 +71,7 @@ export function ServiceHubPage({
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
             <Link
-              to="/contact"
+              href="/contact"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-7 py-3.5 font-semibold text-primary-foreground shadow-lg shadow-primary/30 transition-transform hover:-translate-y-0.5"
             >
               {heroCta} <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -123,7 +123,7 @@ export function ServiceHubPage({
               return (
                 <li key={service.slug}>
                   <Link
-                    to={`${basePath}/${service.slug}` as string}
+                    href={`${basePath}/${service.slug}` as string}
                     className="group flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
                   >
                     <span className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
@@ -221,7 +221,7 @@ export function ServiceHubPage({
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link
-                to="/contact"
+                href="/contact"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-secondary px-7 py-3.5 font-semibold text-secondary-foreground shadow-lg transition-transform hover:-translate-y-0.5"
               >
                 Demander un devis <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -242,9 +242,9 @@ export function ServiceHubPage({
   );
 }
 
-export function InlineLink({ to, children }: { to: string; children: ReactNode }) {
+export function InlineLink({ href, children }: { href: string; children: ReactNode }) {
   return (
-    <Link to={to} className="font-semibold text-primary hover:underline">
+    <Link href={href} className="font-semibold text-primary hover:underline">
       {children}
     </Link>
   );

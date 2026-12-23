@@ -1,4 +1,7 @@
-import { Link, useRouterState } from "@tanstack/react-router";
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, PhoneCall, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
@@ -15,7 +18,7 @@ const NAV_ITEMS = [
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const pathname = usePathname();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -39,7 +42,7 @@ export function SiteHeader() {
       >
         <div className="mx-auto flex h-24 max-w-7xl gap-3 items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
           <Link
-            to="/"
+            href="/"
             className="flex flex-shrink-0 items-center"
             aria-label="Voomnet Technology - Accueil"
           >
@@ -55,7 +58,7 @@ export function SiteHeader() {
             {NAV_ITEMS.map((item) => (
               <Link
                 key={item.href}
-                to={item.href}
+                href={item.href}
                 className={`rounded-md px-1 py-2 text-[14.5px] 2xl:px-1.5 font-medium whitespace-nowrap transition-colors ${
                   pathname === item.href
                     ? "text-primary dark:text-primary"
@@ -76,7 +79,7 @@ export function SiteHeader() {
               <span className="hidden 2xl:inline">+225 01 00 94 94 94</span>
             </a>
             <Link
-              to="/contact"
+              href="/contact"
               className="whitespace-nowrap rounded-lg bg-secondary px-5 py-2.5 text-sm font-semibold text-secondary-foreground shadow-md transition-colors hover:bg-primary hover:text-primary-foreground dark:bg-primary dark:text-primary-foreground dark:hover:bg-primary/85"
             >
               Demander un devis
@@ -106,7 +109,7 @@ export function SiteHeader() {
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.href}
-              to={item.href}
+              href={item.href}
               className={`rounded-lg px-4 py-3 text-base font-medium transition-colors ${
                 pathname === item.href
                   ? "bg-primary/15 text-primary"
@@ -124,7 +127,7 @@ export function SiteHeader() {
             +225 01 00 94 94 94
           </a>
           <Link
-            to="/contact"
+            href="/contact"
             className="mt-2 rounded-lg bg-primary px-4 py-3 text-center text-base font-semibold text-primary-foreground shadow-md"
           >
             Demander un devis
