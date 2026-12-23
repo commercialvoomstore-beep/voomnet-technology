@@ -2,9 +2,6 @@
 
 import { useState } from "react";
 
-const FORM_ENDPOINT = "https://api.web3forms.com/submit";
-const WEB3FORMS_ACCESS_KEY = "6c1c9ca3-b2cc-4a4f-ae0d-be8402487d46";
-
 export function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [email, setEmail] = useState("");
@@ -14,13 +11,14 @@ export function ContactForm() {
     const form = event.currentTarget;
     setStatus("sending");
     try {
-      const response = await fetch(FORM_ENDPOINT, {
+      const data = Object.fromEntries(new FormData(form));
+      const response = await fetch("/api/contact", {
         method: "POST",
-        headers: { Accept: "application/json" },
-        body: new FormData(form),
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
       });
-      const result = (await response.json()) as { success?: boolean };
-      if (!response.ok || !result.success) throw new Error(`Web3Forms error ${response.status}`);
+      const result = await response.json();
+      if (!response.ok || !result.success) throw new Error("Send failed");
       setStatus("success");
       form.reset();
       setEmail("");
@@ -70,13 +68,7 @@ export function ContactForm() {
             </div>
 
             <div className="bg-card p-8 sm:p-10 lg:col-span-3">
-              <form className="space-y-5" action={FORM_ENDPOINT} method="POST" onSubmit={handleSubmit}>
-                <input type="hidden" name="access_key" value={WEB3FORMS_ACCESS_KEY} />
-                <input type="hidden" name="subject" value="Nouvelle demande de devis - voomnettechnology.ci" />
-                <input type="hidden" name="from_name" value="Site Voomnet Technology" />
-                <input type="hidden" name="replyto" value={email} />
-                <input type="checkbox" name="botcheck" className="hidden" style={{ display: "none" }} tabIndex={-1} aria-hidden="true" />
-
+              <form className="space-y-5" onSubmit={handleSubmit}>
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label htmlFor="name" className="mb-1.5 block text-sm font-medium text-foreground">Nom / Prénom *</label>
