@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     site: "@voomnet",
   },
   icons: {
-    icon: "/favicon.png",
+    icon: "/favicon.ico",
   },
 };
 
