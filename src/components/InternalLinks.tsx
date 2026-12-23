@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
 type InternalLink = {
@@ -131,7 +131,7 @@ export function InternalLinks({
           {links.map((link) => (
             <li key={link.to}>
               <Link
-                to={link.to}
+                href={link.to}
                 className="group flex h-full flex-col rounded-2xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:border-primary hover:shadow-lg"
               >
                 <span className="flex items-center justify-between gap-3 font-display text-lg font-bold text-foreground">

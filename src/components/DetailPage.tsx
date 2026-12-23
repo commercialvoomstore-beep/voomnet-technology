@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import Link from "next/link";
 import { ArrowLeft, ArrowRight, Check, PhoneCall } from "lucide-react";
 import type { ReactNode } from "react";
 
@@ -45,7 +45,7 @@ export function DetailPage({
             {crumbs.map((c, i) => (
               <span key={c.to} className="flex items-center gap-2">
                 {i > 0 && <span aria-hidden="true">/</span>}
-                <Link to={c.to} className="transition-colors hover:text-primary">
+                <Link href={c.to} className="transition-colors hover:text-primary">
                   {c.label}
                 </Link>
               </span>
@@ -86,7 +86,7 @@ export function DetailPage({
 
           <div className="mt-12">
             <Link
-              to={backTo}
+              href={backTo}
               className="inline-flex items-center gap-2 text-sm font-semibold text-primary transition-colors hover:text-foreground"
             >
               <ArrowLeft className="h-4 w-4" aria-hidden="true" />
@@ -110,7 +110,7 @@ export function DetailPage({
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <Link
-                to="/contact"
+                href="/contact"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-secondary px-7 py-3.5 font-semibold text-secondary-foreground shadow-lg transition-transform hover:-translate-y-0.5"
               >
                 Demander un devis <ArrowRight className="h-4 w-4" aria-hidden="true" />
