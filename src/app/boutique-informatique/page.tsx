@@ -1245,9 +1245,9 @@ function ProductCard({ product }: { product: (typeof PRODUCTS)[number] }) {
 
 
 export const metadata: Metadata = {
-  title: "Boutique Informatique Abidjan - PC, Serveurs, Microsoft 365 & Réseau",
-  description: "Achetez vos licences Microsoft, serveurs, PC portables et matériel réseau à Abidjan. 74 produits, livraison en Côte d'Ivoire.",
-  openGraph: { title: "Boutique Informatique Abidjan", description: "Achetez vos licences Microsoft, serveurs, PC portables et matériel réseau à Abidjan.", type: "website", url: "https://voomnettechnology.ci/boutique-informatique" },
+  title: "Vente de Logiciels à Abidjan | Windows, Office, AutoCAD, Fortinet",
+  description: "Vente de logiciels et licences à Abidjan : Windows 10 dès 29 000 F, Office 2024, Microsoft 365, Windows Server, AutoCAD, Lotus Pecas. Activation immédiate, livraison Côte d'Ivoire.",
+  openGraph: { title: "Vente de Logiciels à Abidjan | Licences Microsoft, Autodesk, Fortinet", description: "Vente de logiciels et licences à Abidjan : Windows, Office, Microsoft 365, Windows Server, AutoCAD, Fortinet. Prix compétitifs, activation immédiate.", type: "website", url: "https://voomnettechnology.ci/boutique-informatique" },
   alternates: { canonical: "https://voomnettechnology.ci/boutique-informatique" },
 };
 
