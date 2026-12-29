@@ -68,9 +68,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 PC",
     ],
     metaTitle:
-      "Windows 10 Pro 32/64 bits - 29 000 F CFA | Licence officielle Abidjan",
+      "Acheter Windows 10 Pro 29 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Achetez Windows 10 Pro à 29 000 F CFA à Abidjan. Licence officielle Microsoft, BitLocker, Bureau à distance, Hyper-V. Activation immédiate.",
+      "Windows 10 Pro licence officielle à 29 000 FCFA, en stock. Activation immédiate, BitLocker, Hyper-V inclus. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Clé USB Bootable + Licence Windows 10 Professionnel",
@@ -92,9 +92,9 @@ const PRODUCTS: Product[] = [
       "Boot UEFI et Legacy supporté",
     ],
     metaTitle:
-      "Pack USB + Licence Windows 10 Pro - 49 000 F CFA | Licence officielle Abidjan",
+      "Pack USB Windows 10 Pro 49 000 FCFA | Abidjan Côte d'Ivoire",
     metaDescription:
-      "Pack complet USB + licence Windows 10 Pro à 49 000 F CFA à Abidjan. Clé bootable + activation. Installation facile, prêt à l'emploi.",
+      "Pack clé USB bootable + licence Windows 10 Pro à 49 000 FCFA. Prêt à l'emploi, installation facile. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 Education",
@@ -116,9 +116,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Education - 39 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 Education 39 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 Education à 39 000 F CFA à Abidjan. Licence pour écoles et universités avec fonctionnalités Enterprise. Activation immédiate.",
+      "Acheter Windows 10 Education à 39 000 FCFA. Licence pour écoles et universités en Côte d'Ivoire. Activation immédiate, livraison Abidjan.",
   },
   {
     name: "Microsoft Windows 10 Pro N & KN",
@@ -140,9 +140,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Pro N & KN - 49 000 F CFA HT | Licence officielle Abidjan",
+      "Windows 10 Pro N KN 49 000 FCFA HT | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 Pro N & KN à 49 000 F CFA HT à Abidjan. Version allégée sans multimédia, BitLocker, Bureau à distance. Licence officielle.",
+      "Windows 10 Pro N & KN licence officielle à 49 000 FCFA HT. Version allégée, BitLocker, Bureau à distance. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 Enterprise",
@@ -165,9 +165,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Enterprise - 79 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 Enterprise 79 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 Enterprise à 79 000 F CFA à Abidjan. Sécurité renforcée, Defender ATP, AppLocker, Credential Guard. Licence officielle Microsoft.",
+      "Acheter Windows 10 Enterprise à 79 000 FCFA. Sécurité renforcée, Defender ATP, AppLocker. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 Enterprise N",
@@ -190,9 +190,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Enterprise N - 79 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 Enterprise N 79 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 Enterprise N à 79 000 F CFA à Abidjan. Version sans multimédia avec Defender ATP, AppLocker. Licence officielle Microsoft.",
+      "Windows 10 Enterprise N à 79 000 FCFA, version sans multimédia. Defender ATP, AppLocker inclus. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 Enterprise LTSB 2015",
@@ -214,9 +214,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Enterprise LTSB 2015 - 159 000 F CFA HT | Licence officielle Abidjan",
+      "Windows 10 LTSB 2015 159 000 FCFA HT | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 Enterprise LTSB 2015 à 159 000 F CFA HT à Abidjan. Stabilité maximale, 10 ans de support. Licence officielle pour postes critiques.",
+      "Windows 10 Enterprise LTSB 2015 à 159 000 FCFA HT. Stabilité maximale, 10 ans de support. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 Enterprise N LTSC 2019",
@@ -238,9 +238,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Enterprise N LTSC 2019 - 279 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 LTSC 2019 279 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 Enterprise N LTSC 2019 à 279 000 F CFA à Abidjan. Support 10 ans, stabilité maximale. Licence officielle pour environnements critiques.",
+      "Windows 10 Enterprise N LTSC 2019 à 279 000 FCFA. Support 10 ans, postes critiques. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Windows 10 Enterprise VDA",
@@ -262,9 +262,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Enterprise VDA - 239 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 VDA 239 000 FCFA | Bureau virtuel Abidjan CI",
     metaDescription:
-      "Windows 10 Enterprise VDA à 239 000 F CFA à Abidjan. Accès bureau virtuel VDI, virtualisation. Licence officielle Microsoft.",
+      "Windows 10 Enterprise VDA à 239 000 FCFA. Accès bureau virtuel VDI pour entreprises. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 Enterprise N LTSB 2015",
@@ -286,9 +286,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Enterprise N LTSB 2015 - 159 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 N LTSB 2015 159 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 Enterprise N LTSB 2015 à 159 000 F CFA à Abidjan. Version N sans multimédia, support longue durée. Licence officielle.",
+      "Windows 10 Enterprise N LTSB 2015 à 159 000 FCFA. Version N sans multimédia, support 10 ans. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 Enterprise LTSC 2021",
@@ -310,9 +310,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Enterprise LTSC 2021 - 349 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 LTSC 2021 349 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 Enterprise LTSC 2021 à 349 000 F CFA à Abidjan. Dernière version LTSC, 5 ans de support. Licence officielle Microsoft.",
+      "Acheter Windows 10 Enterprise LTSC 2021 à 349 000 FCFA. Dernière version LTSC, 5 ans de support. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 IoT Enterprise 2019 LTSC",
@@ -334,9 +334,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 IoT Enterprise LTSC 2019 - 119 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 IoT LTSC 2019 119 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Windows 10 IoT Enterprise LTSC 2019 à 119 000 F CFA à Abidjan. Pour bornes, kiosques et IoT. Licence officielle, support longue durée.",
+      "Windows 10 IoT Enterprise LTSC 2019 à 119 000 FCFA. Bornes, kiosques, systèmes embarqués. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Windows 10 Pro for Workstation",
@@ -358,9 +358,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 poste",
     ],
     metaTitle:
-      "Windows 10 Pro for Workstation - 219 000 F CFA | Licence officielle Abidjan",
+      "Windows 10 Pro Workstation 219 000 FCFA | Abidjan CI",
     metaDescription:
-      "Windows 10 Pro Workstation à 219 000 F CFA à Abidjan. ReFS, 4 CPU, 6 To RAM. Licence officielle pour stations de travail avancées.",
+      "Windows 10 Pro Workstation à 219 000 FCFA. ReFS, 4 CPU, 6 To RAM. Licence officielle pour stations avancées, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Office 2021 Professional Plus",
@@ -382,9 +382,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 PC",
     ],
     metaTitle:
-      "Office 2021 Professional Plus - 29 000 F CFA | Licence officielle Abidjan",
+      "Acheter Office 2021 Pro Plus 29 000 FCFA | Abidjan CI",
     metaDescription:
-      "Microsoft Office 2021 Pro Plus à 29 000 F CFA à Abidjan. Word, Excel, PowerPoint, Outlook, Teams. Licence perpétuelle, activation immédiate.",
+      "Office 2021 Pro Plus à 29 000 FCFA, meilleur prix en Côte d'Ivoire. Word, Excel, Outlook, Teams. Licence perpétuelle, livraison Abidjan.",
   },
   {
     name: "Microsoft Office 2021 LTSC Standard pour Mac",
@@ -406,9 +406,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 Mac",
     ],
     metaTitle:
-      "Office 2021 LTSC Standard Mac - 39 000 F CFA | Licence officielle Abidjan",
+      "Office 2021 LTSC Mac 39 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Office 2021 LTSC Standard pour Mac à 39 000 F CFA à Abidjan. Word, Excel, PowerPoint, Outlook. Licence perpétuelle, support longue durée.",
+      "Office 2021 LTSC Standard pour Mac à 39 000 FCFA. Word, Excel, Outlook. Licence perpétuelle officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Office 2021 Home and Student Mac",
@@ -430,9 +430,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 Mac",
     ],
     metaTitle:
-      "Office 2021 Home & Student Mac - 129 000 F CFA | Licence officielle Abidjan",
+      "Office 2021 Home Student Mac 129 000 FCFA | Abidjan CI",
     metaDescription:
-      "Office 2021 Home & Student Mac à 129 000 F CFA à Abidjan. Word, Excel, PowerPoint pour étudiants. Licence perpétuelle officielle.",
+      "Office 2021 Home & Student Mac à 129 000 FCFA. Word, Excel, PowerPoint pour étudiants. Licence perpétuelle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Office 2024 Professional Plus",
@@ -454,9 +454,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 PC",
     ],
     metaTitle:
-      "Office 2024 Professional Plus - 59 000 F CFA | Licence officielle Abidjan",
+      "Acheter Office 2024 Pro Plus 59 000 FCFA | Abidjan CI",
     metaDescription:
-      "Microsoft Office 2024 Pro Plus à 59 000 F CFA à Abidjan. Dernière version avec IA Copilot-ready. Licence perpétuelle, activation immédiate.",
+      "Office 2024 Pro Plus à 59 000 FCFA, dernière version avec IA Copilot. Licence perpétuelle officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Office 2024 LTSC Standard pour Mac",
@@ -478,9 +478,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 Mac",
     ],
     metaTitle:
-      "Office 2024 LTSC Standard Mac - 59 000 F CFA | Licence officielle Abidjan",
+      "Office 2024 LTSC Mac 59 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Office 2024 LTSC Standard pour Mac à 59 000 F CFA à Abidjan. Dernière version, support longue durée. Licence perpétuelle officielle.",
+      "Office 2024 LTSC Standard pour Mac à 59 000 FCFA. Dernière version, support longue durée. Licence perpétuelle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Office 2024 Home & Business Windows",
@@ -502,9 +502,9 @@ const PRODUCTS: Product[] = [
       "Licence pour 1 PC",
     ],
     metaTitle:
-      "Office 2024 Home & Business - 259 000 F CFA | Licence officielle Abidjan",
+      "Office 2024 Home Business 259 000 FCFA | Abidjan CI",
     metaDescription:
-      "Office 2024 Home & Business à 259 000 F CFA à Abidjan. Word, Excel, PowerPoint, Outlook, OneNote. Licence perpétuelle officielle.",
+      "Office 2024 Home & Business à 259 000 FCFA. Word, Excel, Outlook, OneNote. Licence perpétuelle officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft 365 Business Basic",
@@ -526,9 +526,9 @@ const PRODUCTS: Product[] = [
       "Par utilisateur par an",
     ],
     metaTitle:
-      "Microsoft 365 Business Basic - 639 000 F CFA/an | Abidjan Côte d'Ivoire",
+      "Microsoft 365 Business Basic 639 000 FCFA/an | Abidjan CI",
     metaDescription:
-      "Microsoft 365 Business Basic à 639 000 F CFA/an à Abidjan. Teams, Outlook, OneDrive 1 To, SharePoint. Activation immédiate.",
+      "Acheter Microsoft 365 Business Basic à 639 000 FCFA/an. Teams, Outlook, OneDrive 1 To. Activation immédiate, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft 365 Business Premium",
@@ -550,9 +550,9 @@ const PRODUCTS: Product[] = [
       "Par utilisateur par an",
     ],
     metaTitle:
-      "Microsoft 365 Business Premium - 329 000 F CFA/an | Abidjan Côte d'Ivoire",
+      "Microsoft 365 Business Premium 329 000 FCFA/an | Abidjan CI",
     metaDescription:
-      "Microsoft 365 Business Premium à 329 000 F CFA/an à Abidjan. Apps Office + sécurité avancée Defender et Intune. Activation immédiate.",
+      "Microsoft 365 Business Premium à 329 000 FCFA/an. Office + sécurité Defender, Intune. Activation immédiate, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft 365 Business Standard",
@@ -574,9 +574,9 @@ const PRODUCTS: Product[] = [
       "Par utilisateur par an",
     ],
     metaTitle:
-      "Microsoft 365 Business Standard - 2 489 000 F CFA/an | Abidjan Côte d'Ivoire",
+      "Microsoft 365 Business Standard 2 489 000 FCFA/an | Abidjan CI",
     metaDescription:
-      "Microsoft 365 Business Standard à 2 489 000 F CFA/an à Abidjan. Suite Office complète + Teams, OneDrive, SharePoint. Activation immédiate.",
+      "Microsoft 365 Business Standard à 2 489 000 FCFA/an. Suite Office + Teams, OneDrive, SharePoint. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Project Professionnel 2019",
@@ -598,9 +598,9 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle pour 1 PC",
     ],
     metaTitle:
-      "Microsoft Project 2019 Pro - 69 000 F CFA | Licence officielle Abidjan",
+      "Acheter Project 2019 Pro 69 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Achetez Microsoft Project 2019 Pro à 69 000 F CFA à Abidjan. Planification, Gantt, gestion des ressources. Licence perpétuelle officielle, activation immédiate.",
+      "Microsoft Project 2019 Pro à 69 000 FCFA. Planification, Gantt, gestion des ressources. Licence perpétuelle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Project Professionnel 2024 (Licence compte)",
@@ -623,9 +623,9 @@ const PRODUCTS: Product[] = [
       "Collaboration améliorée",
     ],
     metaTitle:
-      "Microsoft Project 2024 Pro Licence compte - 399 000 F CFA | Abidjan",
+      "Acheter Project 2024 Pro 399 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Achetez Microsoft Project 2024 Pro licence compte à 399 000 F CFA à Abidjan. Dernière version, planification avancée. Licence officielle, activation immédiate.",
+      "Microsoft Project 2024 Pro à 399 000 FCFA, dernière version. Planification avancée, licence compte. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Visio 2016 Professionnel",
@@ -647,9 +647,9 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle pour 1 PC",
     ],
     metaTitle:
-      "Microsoft Visio 2016 Pro - 69 000 F CFA | Licence officielle Abidjan",
+      "Acheter Visio 2016 Pro 69 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Achetez Microsoft Visio 2016 Pro à 69 000 F CFA à Abidjan. Diagrammes, organigrammes, plans réseau. Licence perpétuelle officielle, activation immédiate.",
+      "Microsoft Visio 2016 Pro à 69 000 FCFA. Diagrammes, organigrammes, plans réseau. Licence perpétuelle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Visio 2019 Professional",
@@ -671,9 +671,9 @@ const PRODUCTS: Product[] = [
       "Licence perpétuelle pour 1 PC",
     ],
     metaTitle:
-      "Microsoft Visio 2019 Pro - 99 000 F CFA | Licence officielle Abidjan",
+      "Acheter Visio 2019 Pro 99 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Achetez Microsoft Visio 2019 Pro à 99 000 F CFA à Abidjan. Diagrammes BPMN, organigrammes, plans réseau. Licence perpétuelle officielle, activation immédiate.",
+      "Microsoft Visio 2019 Pro à 99 000 FCFA. Diagrammes BPMN, organigrammes, plans réseau. Licence perpétuelle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Visio Professionnel 2024 (Licence compte)",
@@ -696,9 +696,9 @@ const PRODUCTS: Product[] = [
       "Intégration Microsoft 365",
     ],
     metaTitle:
-      "Microsoft Visio 2024 Pro Licence compte - 399 000 F CFA | Abidjan",
+      "Acheter Visio 2024 Pro 399 000 FCFA | Licence Abidjan CI",
     metaDescription:
-      "Achetez Microsoft Visio 2024 Pro licence compte à 399 000 F CFA à Abidjan. Dernière version, diagrammes intelligents. Licence officielle, activation immédiate.",
+      "Microsoft Visio 2024 Pro à 399 000 FCFA, dernière version. Diagrammes intelligents, licence compte. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Project 2021 Professional (Licence poste)",
@@ -711,8 +711,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "",
     category: "gestion-de-projet",
     features: ["Licence poste (liée au PC)", "Planification de projets", "Diagrammes de Gantt", "Gestion des ressources", "Suivi des tâches et jalons", "Rapports et tableaux de bord"],
-    metaTitle: "Microsoft Project 2021 Pro Licence poste - 99 000 F CFA | Abidjan",
-    metaDescription: "Microsoft Project 2021 Pro licence poste à 99 000 F CFA à Abidjan. Planification, Gantt, gestion des ressources. Activation immédiate.",
+    metaTitle: "Acheter Project 2021 Pro 99 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Microsoft Project 2021 Pro licence poste à 99 000 FCFA. Planification, Gantt, gestion ressources. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Project 2021 Professional (Licence compte)",
@@ -725,8 +725,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-indigo-600",
     category: "gestion-de-projet",
     features: ["Licence compte (liée au compte Microsoft)", "Transférable entre PC", "Planification avancée", "Diagrammes de Gantt", "Gestion multi-projets", "Rapports visuels"],
-    metaTitle: "Microsoft Project 2021 Pro Licence compte - 299 000 F CFA | Abidjan",
-    metaDescription: "Microsoft Project 2021 Pro licence compte à 299 000 F CFA à Abidjan. Licence transférable, planification avancée. Activation immédiate.",
+    metaTitle: "Project 2021 Pro Licence compte 299 000 FCFA | Abidjan CI",
+    metaDescription: "Microsoft Project 2021 Pro licence compte à 299 000 FCFA. Transférable, planification avancée. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Visio 2021 Professional (Licence poste)",
@@ -739,8 +739,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "",
     category: "gestion-de-projet",
     features: ["Licence poste (liée au PC)", "Diagrammes professionnels", "Organigrammes et flux", "Plans réseau", "Schémas techniques", "Bibliothèque de formes étendue"],
-    metaTitle: "Microsoft Visio 2021 Pro Licence poste - 99 000 F CFA | Abidjan",
-    metaDescription: "Microsoft Visio 2021 Pro licence poste à 99 000 F CFA à Abidjan. Diagrammes, organigrammes, plans réseau. Activation immédiate.",
+    metaTitle: "Acheter Visio 2021 Pro 99 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Microsoft Visio 2021 Pro licence poste à 99 000 FCFA. Diagrammes, organigrammes, plans réseau. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Microsoft Visio 2021 Professional (Licence compte)",
@@ -753,8 +753,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-indigo-600",
     category: "gestion-de-projet",
     features: ["Licence compte (liée au compte Microsoft)", "Transférable entre PC", "Diagrammes avancés", "Modèles BPMN et UML", "Plans réseau et organigrammes", "Collaboration et partage"],
-    metaTitle: "Microsoft Visio 2021 Pro Licence compte - 299 000 F CFA | Abidjan",
-    metaDescription: "Microsoft Visio 2021 Pro licence compte à 299 000 F CFA à Abidjan. Licence transférable, diagrammes avancés. Activation immédiate.",
+    metaTitle: "Visio 2021 Pro Licence compte 299 000 FCFA | Abidjan CI",
+    metaDescription: "Microsoft Visio 2021 Pro licence compte à 299 000 FCFA. Transférable, diagrammes avancés. Livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Autodesk AEC Collection — Licence Authentique",
@@ -767,8 +767,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-cyan-600",
     category: "autodesk",
     features: ["Revit pour modélisation BIM", "AutoCAD inclus", "Civil 3D pour génie civil", "Navisworks pour coordination", "InfraWorks pour conception", "Licence authentique Autodesk"],
-    metaTitle: "Autodesk AEC Collection - 1 099 000 F CFA | Licence Abidjan",
-    metaDescription: "Autodesk AEC Collection à 1 099 000 F CFA à Abidjan. Revit, AutoCAD, Civil 3D, Navisworks. Licence authentique pour architecture et ingénierie.",
+    metaTitle: "Autodesk AEC Collection 1 099 000 FCFA | Abidjan CI",
+    metaDescription: "Autodesk AEC Collection à 1 099 000 FCFA. Revit, AutoCAD, Civil 3D, Navisworks. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Autodesk Maya — Licence Authentique",
@@ -781,8 +781,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-cyan-600",
     category: "autodesk",
     features: ["Modélisation 3D avancée", "Animation et rigging", "Effets visuels (VFX)", "Rendu Arnold intégré", "Simulation dynamique", "Standard industrie cinéma et jeux"],
-    metaTitle: "Autodesk Maya - 1 668 000 F CFA | Licence Abidjan",
-    metaDescription: "Autodesk Maya à 1 668 000 F CFA à Abidjan. Modélisation 3D, animation, VFX. Licence authentique, standard de l'industrie.",
+    metaTitle: "Autodesk Maya 1 668 000 FCFA | Animation 3D Abidjan CI",
+    metaDescription: "Autodesk Maya à 1 668 000 FCFA. Animation 3D, modélisation, VFX. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Autodesk AutoCAD — Licence Authentique (1 an)",
@@ -795,8 +795,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-red-600",
     category: "autodesk",
     features: ["Conception 2D et 3D", "Dessin technique professionnel", "Plans d'architecture", "Modélisation 3D", "Mises à jour incluses", "Support technique Autodesk"],
-    metaTitle: "Autodesk AutoCAD 1 an - 899 000 F CFA | Licence Abidjan",
-    metaDescription: "Autodesk AutoCAD licence 1 an à 899 000 F CFA à Abidjan. Conception 2D/3D, dessin technique. Licence authentique, activation immédiate.",
+    metaTitle: "AutoCAD 1 an 899 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Autodesk AutoCAD licence 1 an à 899 000 FCFA. Conception 2D/3D, dessin technique. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Autodesk AutoCAD — Licence Authentique (3 ans)",
@@ -809,8 +809,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-red-600",
     category: "autodesk",
     features: ["Licence 3 ans économique", "Conception 2D et 3D", "Dessin technique professionnel", "Mises à jour pendant 3 ans", "Support technique Autodesk", "Meilleur rapport qualité-prix"],
-    metaTitle: "Autodesk AutoCAD 3 ans - 1 499 000 F CFA | Licence Abidjan",
-    metaDescription: "Autodesk AutoCAD licence 3 ans à 1 499 000 F CFA à Abidjan. Meilleur prix pour bureaux d'études. Licence authentique.",
+    metaTitle: "AutoCAD 3 ans 1 499 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Autodesk AutoCAD licence 3 ans à 1 499 000 FCFA. Meilleur prix bureaux d'études. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "CorelDRAW Graphics Suite 365 Professional",
@@ -823,8 +823,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-green-600",
     category: "multimedia",
     features: ["Illustration vectorielle", "Mise en page professionnelle", "Retouche photo intégrée", "Typographie avancée", "Export multi-formats", "Alternative à Adobe Illustrator"],
-    metaTitle: "CorelDRAW Graphics Suite 365 - 299 000 F CFA | Abidjan",
-    metaDescription: "CorelDRAW Graphics Suite 365 à 299 000 F CFA à Abidjan. Illustration vectorielle, mise en page, retouche photo. Licence professionnelle.",
+    metaTitle: "CorelDRAW Graphics Suite 365 299 000 FCFA | Abidjan CI",
+    metaDescription: "CorelDRAW Graphics Suite 365 à 299 000 FCFA. Design graphique, illustration vectorielle, retouche. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "SketchUp Pro 2025",
@@ -837,8 +837,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-blue-600",
     category: "multimedia",
     features: ["Modélisation 3D intuitive", "Architecture et design d'intérieur", "Aménagement paysager", "Plans 2D et coupes", "Rendu 3D photoréaliste", "Bibliothèque 3D Warehouse"],
-    metaTitle: "SketchUp Pro 2025 - 299 000 F CFA | Licence Abidjan",
-    metaDescription: "SketchUp Pro 2025 à 299 000 F CFA à Abidjan. Modélisation 3D, architecture, design d'intérieur. Licence officielle.",
+    metaTitle: "SketchUp Pro 2025 299 000 FCFA | Modélisation 3D Abidjan CI",
+    metaDescription: "SketchUp Pro 2025 à 299 000 FCFA. Modélisation 3D architecture et design. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "FortiGate-50G-SFP — Service RMA sécurisé",
@@ -851,8 +851,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-red-600",
     category: "fortinet",
     features: ["Remplacement matériel garanti", "Continuité de service réseau", "Prise en charge rapide", "Couverture panne matérielle", "Support Fortinet"],
-    metaTitle: "FortiGate-50G-SFP RMA - 59 000 F CFA HT | Abidjan",
-    metaDescription: "Service RMA FortiGate-50G-SFP à 59 000 F CFA HT à Abidjan. Remplacement matériel garanti, continuité de service réseau.",
+    metaTitle: "FortiGate-50G RMA 59 000 FCFA HT | Sécurité Abidjan CI",
+    metaDescription: "Service RMA FortiGate-50G-SFP à 59 000 FCFA HT. Remplacement matériel garanti. Sécurité réseau entreprise Côte d'Ivoire.",
   },
   {
     name: "FortiGate-71F — FortiConverter Service",
@@ -865,8 +865,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-orange-600",
     category: "fortinet",
     features: ["Conversion de configuration automatique", "Migration depuis pare-feu tiers", "Cisco, Palo Alto, Check Point supportés", "Conversion vers FortiOS", "Service ponctuel"],
-    metaTitle: "FortiGate-71F FortiConverter - 69 000 F CFA HT | Abidjan",
-    metaDescription: "FortiConverter FortiGate-71F à 69 000 F CFA HT à Abidjan. Migration automatique depuis Cisco, Palo Alto, Check Point vers FortiOS.",
+    metaTitle: "FortiGate-71F FortiConverter 69 000 FCFA HT | Abidjan CI",
+    metaDescription: "FortiConverter FortiGate-71F à 69 000 FCFA HT. Migration Cisco, Palo Alto vers FortiOS. Sécurité réseau entreprise Côte d'Ivoire.",
   },
   {
     name: "FortiGate-71F — Upgrade FortiCare Premium à Elite",
@@ -879,8 +879,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-purple-600",
     category: "fortinet",
     features: ["Upgrade Premium vers Elite", "SLA amélioré", "Support prioritaire Fortinet", "Temps de réponse réduit", "FortiCare Premium requis"],
-    metaTitle: "FortiGate-71F Upgrade Elite - 69 000 F CFA HT | Abidjan",
-    metaDescription: "Upgrade FortiCare Premium à Elite pour FortiGate-71F à 69 000 F CFA HT à Abidjan. SLA amélioré, support prioritaire.",
+    metaTitle: "FortiGate-71F Upgrade Elite 69 000 FCFA HT | Abidjan CI",
+    metaDescription: "Upgrade FortiGate-71F Premium vers Elite à 69 000 FCFA HT. SLA amélioré, support 24/7. Sécurité réseau entreprise Côte d'Ivoire.",
   },
   {
     name: "FortiGate-30G — Support FortiCare Premium",
@@ -893,8 +893,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-blue-600",
     category: "fortinet",
     features: ["Mises à jour firmware FortiOS", "Support technique 24/7", "Remplacement matériel avancé", "Accès FortiGuard", "Couverture complète"],
-    metaTitle: "FortiGate-30G FortiCare Premium - 109 000 F CFA HT | Abidjan",
-    metaDescription: "Support FortiCare Premium FortiGate-30G à 109 000 F CFA HT à Abidjan. Mises à jour, support 24/7, remplacement matériel.",
+    metaTitle: "FortiGate-30G FortiCare Premium 109 000 FCFA HT | Abidjan CI",
+    metaDescription: "FortiCare Premium FortiGate-30G à 109 000 FCFA HT. Support 24/7, remplacement matériel. Sécurité réseau entreprise Côte d'Ivoire.",
   },
   {
     name: "Windows Server Standard 2019",
@@ -915,10 +915,8 @@ const PRODUCTS: Product[] = [
       "Windows Server 2019 avec Hyper-V",
       "Lien de téléchargement officiel",
     ],
-    metaTitle:
-      "Windows Server Standard 2019 - 199 000 F CFA | Licence officielle Abidjan",
-    metaDescription:
-      "Licence Windows Server Standard 2019 à 199 000 F CFA à Abidjan. Clé officielle Microsoft, virtualisation 2 VM incluses. Activation immédiate.",
+    metaTitle: "Windows Server 2019 Standard 199 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Acheter Windows Server 2019 Standard à 199 000 FCFA. 16 cœurs, Hyper-V, virtualisation 2 VM. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Windows Server Standard 2022",
@@ -939,10 +937,8 @@ const PRODUCTS: Product[] = [
       "Azure Arc management",
       "Licence pour 1 serveur",
     ],
-    metaTitle:
-      "Windows Server Standard 2022 - 199 000 F CFA | Licence officielle Abidjan",
-    metaDescription:
-      "Licence Windows Server Standard 2022 à 199 000 F CFA à Abidjan. Secured-core, conteneurs, Azure Arc. Clé officielle, activation immédiate.",
+    metaTitle: "Windows Server 2022 Standard 199 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Acheter Windows Server 2022 Standard à 199 000 FCFA. Secured-core, conteneurs, Azure Arc. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Windows Server 2022 RDS 50 User CALs",
@@ -963,10 +959,8 @@ const PRODUCTS: Product[] = [
       "Licence par utilisateur",
       "Support multi-session",
     ],
-    metaTitle:
-      "Windows Server 2022 RDS 50 User CALs - 399 000 F CFA | Abidjan",
-    metaDescription:
-      "Pack 50 User CALs RDS Windows Server 2022 à 399 000 F CFA à Abidjan. Services Bureau à distance, RemoteApp. Licence officielle.",
+    metaTitle: "Windows Server 2022 RDS 50 User 399 000 FCFA | Abidjan CI",
+    metaDescription: "50 CAL utilisateur RDS Windows Server 2022 à 399 000 FCFA. Bureau à distance, RemoteApp. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Windows Server 2022 RDS 50 Device CALs",
@@ -987,10 +981,8 @@ const PRODUCTS: Product[] = [
       "Licence par appareil",
       "Idéal postes partagés",
     ],
-    metaTitle:
-      "Windows Server 2022 RDS 50 Device CALs - 399 000 F CFA | Abidjan",
-    metaDescription:
-      "Pack 50 Device CALs RDS Windows Server 2022 à 399 000 F CFA à Abidjan. Services Bureau à distance par appareil. Licence officielle.",
+    metaTitle: "Windows Server 2022 RDS 50 Device 399 000 FCFA | Abidjan CI",
+    metaDescription: "50 CAL appareil RDS Windows Server 2022 à 399 000 FCFA. Bureau à distance par appareil. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Windows Server 2022 DataCenter 24 Cores",
@@ -1011,10 +1003,8 @@ const PRODUCTS: Product[] = [
       "Storage Spaces Direct",
       "Conteneurs Hyper-V et Windows",
     ],
-    metaTitle:
-      "Windows Server 2022 Datacenter 24 Cores - 1 699 000 F CFA | Abidjan",
-    metaDescription:
-      "Windows Server 2022 Datacenter 24 cœurs à 1 699 000 F CFA à Abidjan. Virtualisation illimitée, Azure Arc. Licence officielle Microsoft.",
+    metaTitle: "Windows Server 2022 Datacenter 1 699 000 FCFA | Abidjan CI",
+    metaDescription: "Windows Server 2022 Datacenter 24 cœurs à 1 699 000 FCFA. Virtualisation illimitée, Azure Arc. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Alacarte (Restauration)",
@@ -1035,10 +1025,8 @@ const PRODUCTS: Product[] = [
       "Rapports de vente détaillés",
       "Licence 3 ans installation incluse",
     ],
-    metaTitle:
-      "Logiciel de Caisse Lotus Pecas Alacarte - 499 000 F CFA | Abidjan",
-    metaDescription:
-      "Logiciel de caisse Lotus Pecas Alacarte à 499 000 F CFA à Abidjan. Restaurant, café, restauration. Licence 3 ans, installation et formation.",
+    metaTitle: "Caisse Lotus Pecas Restaurant 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse Lotus Pecas Alacarte à 499 000 FCFA. Restaurant, café. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Onset (Restauration rapide)",
@@ -1059,10 +1047,8 @@ const PRODUCTS: Product[] = [
       "Rapports et statistiques",
       "Licence 3 ans installation incluse",
     ],
-    metaTitle:
-      "Logiciel de Caisse Lotus Pecas Onset - 499 000 F CFA | Abidjan",
-    metaDescription:
-      "Logiciel de caisse Lotus Pecas Onset à 499 000 F CFA à Abidjan. Restauration rapide, boulangerie. Licence 3 ans, installation et formation.",
+    metaTitle: "Caisse Lotus Pecas Resto rapide 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse Lotus Pecas Onset à 499 000 FCFA. Restauration rapide, boulangerie. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Retail (Commerce de détail)",
@@ -1083,10 +1069,8 @@ const PRODUCTS: Product[] = [
       "Rapports et inventaires",
       "Licence 3 ans installation incluse",
     ],
-    metaTitle:
-      "Logiciel de Caisse Lotus Pecas Retail - 499 000 F CFA | Abidjan",
-    metaDescription:
-      "Logiciel de caisse Lotus Pecas Retail à 499 000 F CFA à Abidjan. Supermarché, commerce de détail. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Lotus Pecas Commerce 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse Lotus Pecas Retail à 499 000 FCFA. Supermarché, commerce de détail. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Beauty (Coiffure & bien-être)",
@@ -1107,10 +1091,8 @@ const PRODUCTS: Product[] = [
       "Rapports et statistiques",
       "Licence 3 ans installation incluse",
     ],
-    metaTitle:
-      "Logiciel de Caisse Lotus Pecas Beauty - 499 000 F CFA | Abidjan",
-    metaDescription:
-      "Logiciel de caisse Lotus Pecas Beauty à 499 000 F CFA à Abidjan. Salon de coiffure, institut beauté. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Lotus Pecas Beauté 499 000 FCFA | Salon Abidjan CI",
+    metaDescription: "Logiciel de caisse Lotus Pecas Beauty à 499 000 FCFA. Salon coiffure, beauté, spa. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft System Center 2025 Datacenter 2 Core",
@@ -1131,10 +1113,8 @@ const PRODUCTS: Product[] = [
       "Cloud hybride Azure Arc",
       "Licence perpétuelle 2 cœurs",
     ],
-    metaTitle:
-      "Microsoft System Center 2025 Datacenter - 2 259 000 F CFA | Abidjan",
-    metaDescription:
-      "Microsoft System Center 2025 Datacenter 2 cœurs à 2 259 000 F CFA à Abidjan. Gestion serveurs, monitoring, cloud hybride. Licence officielle.",
+    metaTitle: "System Center 2025 Datacenter 2 259 000 FCFA | Abidjan CI",
+    metaDescription: "Microsoft System Center 2025 Datacenter à 2 259 000 FCFA. SCOM, DPM, Orchestrator. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Windows Server 2022 Essentials",
@@ -1147,8 +1127,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-green-600",
     category: "windows-server",
     features: ["Jusqu'à 25 utilisateurs", "Jusqu'à 50 appareils", "Rôles serveur essentiels", "Sauvegarde intégrée", "Pas de licence CAL requise", "Licence pour 1 serveur"],
-    metaTitle: "Windows Server 2022 Essentials - 429 000 F CFA | Licence PME Abidjan",
-    metaDescription: "Windows Server 2022 Essentials à 429 000 F CFA à Abidjan. Jusqu'à 25 utilisateurs, 50 appareils. Idéal PME. Licence officielle Microsoft.",
+    metaTitle: "Windows Server 2022 Essentials 429 000 FCFA | PME Abidjan CI",
+    metaDescription: "Windows Server 2022 Essentials à 429 000 FCFA, idéal PME. 25 utilisateurs, 50 appareils. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Windows Server 2022 Datacenter Core AddOn",
@@ -1161,8 +1141,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-indigo-600",
     category: "windows-server",
     features: ["Extension licence Datacenter existante", "Ajout de cœurs supplémentaires", "Pack 2, 4 ou 16 cœurs", "Virtualisation illimitée étendue", "Compatible Server 2022", "Licence perpétuelle"],
-    metaTitle: "Windows Server 2022 Datacenter Core AddOn - 779 000 F CFA | Abidjan",
-    metaDescription: "Extension Windows Server 2022 Datacenter Core AddOn à 779 000 F CFA à Abidjan. Ajoutez des cœurs à votre licence existante. Clé officielle Microsoft.",
+    metaTitle: "Windows Server 2022 Datacenter Add-on 779 000 FCFA | Abidjan CI",
+    metaDescription: "Extension Windows Server 2022 Datacenter à 779 000 FCFA. Cœurs supplémentaires. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Windows Server 2025 Datacenter 2 Core",
@@ -1175,8 +1155,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-blue-600",
     category: "windows-server",
     features: ["Dernière version Windows Server 2025", "Virtualisation illimitée", "Azure Arc management intégré", "Hotpatch mises à jour sans redémarrage", "Secured-core server", "Licence perpétuelle 2 cœurs"],
-    metaTitle: "Windows Server 2025 Datacenter 2 Core - 799 000 F CFA | Abidjan",
-    metaDescription: "Windows Server 2025 Datacenter 2 cœurs à 799 000 F CFA à Abidjan. Dernière version, virtualisation illimitée, Azure Arc. Licence officielle Microsoft.",
+    metaTitle: "Windows Server 2025 Datacenter 799 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Acheter Windows Server 2025 Datacenter à 799 000 FCFA. Dernière version, virtualisation illimitée. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Windows Server 2019 User CAL",
@@ -1189,7 +1169,7 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-teal-600",
     category: "windows-server",
     features: ["Licence par utilisateur", "Accès depuis tout appareil", "Compatible Windows Server 2019", "Services fichiers et impression", "Active Directory et DNS", "Licence perpétuelle"],
-    metaTitle: "Windows Server 2019 User CAL - 29 000 F CFA | Licence officielle Abidjan",
+    metaTitle: "Windows Server 2019 User CAL 29 000 FCFA | Abidjan CI",
     metaDescription: "CAL utilisateur Windows Server 2019 à 29 000 F CFA à Abidjan. Accès serveur par utilisateur. Licence officielle Microsoft, activation immédiate.",
   },
   {
@@ -1203,7 +1183,7 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-amber-600",
     category: "windows-server",
     features: ["Accès Windows Server 2019", "Exchange Server inclus", "SharePoint Server inclus", "Skype for Business inclus", "Licence par appareil", "Licence perpétuelle"],
-    metaTitle: "Core CAL Suite Device 2019 - 79 000 F CFA | Licence officielle Abidjan",
+    metaTitle: "Core CAL Suite Device 2019 79 000 FCFA | Licence Abidjan CI",
     metaDescription: "Microsoft Core CAL Suite Device 2019 à 79 000 F CFA à Abidjan. Accès Windows Server, Exchange, SharePoint. Licence officielle par appareil.",
   },
   {
@@ -1217,8 +1197,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-purple-600",
     category: "windows-server",
     features: ["Tous les services Core CAL Suite", "System Center inclus", "Protection avancée serveurs", "Licence par appareil", "Software Assurance inclus", "Licence perpétuelle"],
-    metaTitle: "Enterprise Core CAL Suite Device 2019 - 159 000 F CFA | Abidjan",
-    metaDescription: "Microsoft Enterprise Core CAL Suite Device 2019 à 159 000 F CFA à Abidjan. Accès complet serveurs Microsoft + System Center. Licence officielle.",
+    metaTitle: "Enterprise CAL Suite 2019 159 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Enterprise Core CAL Suite Device 2019 à 159 000 FCFA. Accès complet serveurs Microsoft + System Center. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Alacarte Pizzeria",
@@ -1231,8 +1211,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-red-600",
     category: "logiciel-de-caisse",
     features: ["Gestion des commandes pizza", "Plan de salle et tables", "Gestion des livraisons", "Multi-paiements intégrés", "Rapports de vente", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Pizzeria Lotus Pecas - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse Lotus Pecas pour pizzeria à 499 000 F CFA à Abidjan. Commandes, tables, livraisons. Licence 3 ans, installation et formation.",
+    metaTitle: "Caisse Pizzeria Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse Lotus Pecas pizzeria à 499 000 FCFA. Commandes, tables, livraisons. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Onset Boulangerie & Confiserie",
@@ -1245,8 +1225,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-yellow-700",
     category: "logiciel-de-caisse",
     features: ["Vente rapide au comptoir", "Gestion stock ingrédients", "Suivi production journalière", "Multi-paiements intégrés", "Rapports et statistiques", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Boulangerie Lotus Pecas Onset - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse pour boulangerie Lotus Pecas Onset à 499 000 F CFA à Abidjan. Vente rapide, gestion stock. Licence 3 ans, installation et formation.",
+    metaTitle: "Caisse Boulangerie Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse boulangerie Lotus Pecas à 499 000 FCFA. Vente rapide, gestion stock. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Onset Glacier",
@@ -1259,8 +1239,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-cyan-600",
     category: "logiciel-de-caisse",
     features: ["Gestion parfums et portions", "Vente rapide au comptoir", "Suivi des stocks glaces", "Multi-paiements intégrés", "Rapports de vente", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Glacier Lotus Pecas Onset - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse pour glacier Lotus Pecas Onset à 499 000 F CFA à Abidjan. Vente rapide, gestion parfums. Licence 3 ans, installation et formation.",
+    metaTitle: "Caisse Glacier Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse glacier Lotus Pecas à 499 000 FCFA. Vente rapide, gestion parfums. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Retail Boucherie & Charcuterie",
@@ -1273,8 +1253,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-red-700",
     category: "logiciel-de-caisse",
     features: ["Pesée intégrée au comptoir", "Traçabilité des viandes", "Gestion de stock avancée", "Multi-paiements intégrés", "Rapports et inventaires", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Boucherie Lotus Pecas Retail - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse pour boucherie Lotus Pecas Retail à 499 000 F CFA à Abidjan. Pesée, traçabilité viande. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Boucherie Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse boucherie Lotus Pecas à 499 000 FCFA. Pesée, traçabilité viande. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Retail Supermarché",
@@ -1287,8 +1267,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-green-700",
     category: "logiciel-de-caisse",
     features: ["Multi-caisses synchronisées", "Lecture code-barres rapide", "Fidélisation clients intégrée", "Gestion de stock temps réel", "Rapports et inventaires", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Supermarché Lotus Pecas Retail - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse supermarché Lotus Pecas Retail à 499 000 F CFA à Abidjan. Multi-caisses, code-barres. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Supermarché Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse supermarché Lotus Pecas à 499 000 FCFA. Multi-caisses, code-barres. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Retail Distributeur",
@@ -1301,8 +1281,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-emerald-600",
     category: "logiciel-de-caisse",
     features: ["Gestion grossiste avancée", "Bons de commande intégrés", "Traçabilité des lots", "Multi-paiements intégrés", "Rapports et statistiques", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Distributeur Lotus Pecas Retail - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse distributeur Lotus Pecas Retail à 499 000 F CFA à Abidjan. Gestion grossiste, traçabilité. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Distributeur Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse distributeur Lotus Pecas à 499 000 FCFA. Gestion grossiste, traçabilité. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Retail Fleuriste",
@@ -1315,8 +1295,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-rose-600",
     category: "logiciel-de-caisse",
     features: ["Gestion bouquets et compositions", "Suivi stock de fleurs", "Fidélisation clients", "Multi-paiements intégrés", "Rapports de vente", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Fleuriste Lotus Pecas Retail - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse fleuriste Lotus Pecas Retail à 499 000 F CFA à Abidjan. Gestion bouquets, stock fleurs. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Fleuriste Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse fleuriste Lotus Pecas à 499 000 FCFA. Gestion bouquets, stock fleurs. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Beauty Coiffure",
@@ -1329,8 +1309,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-fuchsia-600",
     category: "logiciel-de-caisse",
     features: ["Planning rendez-vous coiffure", "Fiches clients détaillées", "Gestion produits capillaires", "Fidélisation clients", "Rapports et statistiques", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Coiffure Lotus Pecas Beauty - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse salon coiffure Lotus Pecas Beauty à 499 000 F CFA à Abidjan. Planning, fiches clients. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Coiffure Lotus Pecas 499 000 FCFA | Salon Abidjan CI",
+    metaDescription: "Logiciel de caisse coiffure Lotus Pecas à 499 000 FCFA. Planning, fiches clients. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Beauty Spa & Bien-être",
@@ -1343,8 +1323,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-violet-600",
     category: "logiciel-de-caisse",
     features: ["Planning soins et massages", "Gestion des thérapeutes", "Fiches clients bien-être", "Fidélisation et abonnements", "Rapports et statistiques", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Spa Lotus Pecas Beauty - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse spa et bien-être Lotus Pecas Beauty à 499 000 F CFA à Abidjan. Planning soins, fidélisation. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Spa Lotus Pecas 499 000 FCFA | Bien-être Abidjan CI",
+    metaDescription: "Logiciel de caisse spa Lotus Pecas à 499 000 FCFA. Planning soins, fidélisation. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Alacarte Bar à Chicha",
@@ -1357,8 +1337,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-purple-600",
     category: "logiciel-de-caisse",
     features: ["Gestion tables et commandes chicha", "Suivi stocks tabacs et charbon", "Gestion boissons et cocktails", "Ambiance lounge et réservations", "Rapports de ventes détaillés", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Bar à Chicha Lotus Pecas - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse bar à chicha Lotus Pecas Alacarte à 499 000 F CFA à Abidjan. Gestion tables, stocks tabacs, boissons. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Bar Chicha Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse bar chicha Lotus Pecas à 499 000 FCFA. Gestion tables, stocks. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Retail Magasin de Meubles",
@@ -1371,8 +1351,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-yellow-600",
     category: "logiciel-de-caisse",
     features: ["Gestion articles volumineux", "Suivi livraisons et commandes", "Devis et factures personnalisés", "Catalogue meubles et décoration", "Gestion stocks et fournisseurs", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Magasin Meubles Lotus Pecas - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse magasin de meubles Lotus Pecas Retail à 499 000 F CFA à Abidjan. Gestion articles, livraisons, devis. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Magasin Meubles Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse meubles Lotus Pecas à 499 000 FCFA. Gestion articles, livraisons, devis. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Retail Magasin de Vêtements",
@@ -1385,8 +1365,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-green-600",
     category: "logiciel-de-caisse",
     features: ["Gestion tailles et couleurs", "Suivi collections et saisons", "Programme fidélité clients", "Code-barres et étiquetage", "Rapports ventes par catégorie", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Magasin Vêtements Lotus Pecas - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse magasin de vêtements Lotus Pecas Retail à 499 000 F CFA à Abidjan. Gestion tailles, couleurs, fidélité. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Prêt-à-porter Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse vêtements Lotus Pecas à 499 000 FCFA. Gestion tailles, couleurs, fidélité. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Onset Café",
@@ -1399,8 +1379,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-amber-700",
     category: "logiciel-de-caisse",
     features: ["Gestion boissons chaudes et froides", "Menu pâtisseries et viennoiseries", "Formules petit-déjeuner et goûter", "Encaissement rapide comptoir", "Suivi stocks et réapprovisionnement", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Café Lotus Pecas Onset - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse café et coffee shop Lotus Pecas Onset à 499 000 F CFA à Abidjan. Gestion boissons, pâtisseries, formules. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Café Coffee Shop Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse café Lotus Pecas à 499 000 FCFA. Boissons, pâtisseries, formules. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Lotus Pecas Beauty Salon de Massage",
@@ -1413,8 +1393,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-pink-600",
     category: "logiciel-de-caisse",
     features: ["Planning masseurs et cabines", "Gestion prestations et durées", "Fiches clients et préférences", "Fidélisation et abonnements", "Rapports activité par masseur", "Licence 3 ans installation incluse"],
-    metaTitle: "Logiciel de Caisse Salon Massage Lotus Pecas - 499 000 F CFA | Abidjan",
-    metaDescription: "Logiciel de caisse salon de massage Lotus Pecas Beauty à 499 000 F CFA à Abidjan. Planning masseurs, fidélisation. Licence 3 ans, installation incluse.",
+    metaTitle: "Caisse Salon Massage Lotus Pecas 499 000 FCFA | Abidjan CI",
+    metaDescription: "Logiciel de caisse massage Lotus Pecas à 499 000 FCFA. Planning masseurs, fidélisation. Licence 3 ans, installation incluse. Livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Enterprise Core CAL Suite Device 2022",
@@ -1427,8 +1407,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-blue-600",
     category: "microsoft-system-center",
     features: ["Windows Server 2022 inclus", "Exchange Server inclus", "SharePoint Server inclus", "Skype for Business inclus", "System Center inclus", "Licence perpétuelle par appareil"],
-    metaTitle: "Enterprise Core CAL Suite Device 2022 - 189 000 F CFA | Abidjan",
-    metaDescription: "Microsoft Enterprise Core CAL Suite Device 2022 à 189 000 F CFA à Abidjan. Accès complet Windows Server, Exchange, SharePoint, System Center. Licence officielle.",
+    metaTitle: "Enterprise CAL Suite 2022 189 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Enterprise Core CAL Suite Device 2022 à 189 000 FCFA. Accès Windows Server, Exchange, SharePoint. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Enterprise Core CAL Suite Device 2019",
@@ -1441,8 +1421,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-teal-600",
     category: "microsoft-system-center",
     features: ["Windows Server 2019 inclus", "Exchange Server inclus", "SharePoint Server inclus", "Skype for Business inclus", "System Center inclus", "Licence perpétuelle par appareil"],
-    metaTitle: "Enterprise Core CAL Suite Device 2019 - 159 000 F CFA | Abidjan",
-    metaDescription: "Microsoft Enterprise Core CAL Suite Device 2019 à 159 000 F CFA à Abidjan. Accès Windows Server, Exchange, SharePoint, System Center. Licence officielle.",
+    metaTitle: "Enterprise CAL Suite 2019 SC 159 000 FCFA | Abidjan CI",
+    metaDescription: "Enterprise Core CAL Suite Device 2019 à 159 000 FCFA. Accès serveurs Microsoft + System Center. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Microsoft Enterprise Core CAL Suite Device 2016",
@@ -1455,8 +1435,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-gray-600",
     category: "microsoft-system-center",
     features: ["Windows Server 2016 inclus", "Exchange Server inclus", "SharePoint Server inclus", "Skype for Business inclus", "System Center inclus", "Licence perpétuelle par appareil"],
-    metaTitle: "Enterprise Core CAL Suite Device 2016 - 129 000 F CFA | Abidjan",
-    metaDescription: "Microsoft Enterprise Core CAL Suite Device 2016 à 129 000 F CFA à Abidjan. Accès serveurs Microsoft + System Center. Licence officielle par appareil.",
+    metaTitle: "Enterprise CAL Suite 2016 129 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Enterprise Core CAL Suite Device 2016 à 129 000 FCFA. Accès serveurs Microsoft + System Center. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "Autodesk AEC Collection - Licence Authentique",
@@ -1469,8 +1449,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-teal-600",
     category: "autodesk",
     features: ["Revit inclus", "AutoCAD inclus", "Civil 3D inclus", "Navisworks inclus", "InfraWorks inclus", "Licence 1 an renouvelable", "Mises à jour incluses", "Support Autodesk"],
-    metaTitle: "Autodesk AEC Collection - 1 099 000 F CFA | Abidjan",
-    metaDescription: "Autodesk AEC Collection à 1 099 000 F CFA à Abidjan. Revit, AutoCAD, Civil 3D, Navisworks. Licence officielle pour architecture et construction.",
+    metaTitle: "Autodesk AEC Collection 1 099 000 FCFA | Abidjan CI",
+    metaDescription: "Autodesk AEC Collection à 1 099 000 FCFA. Revit, AutoCAD, Civil 3D, Navisworks. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Autodesk Maya - Licence Authentique",
@@ -1483,8 +1463,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-cyan-600",
     category: "autodesk",
     features: ["Modélisation 3D avancée", "Animation par keyframes et procédurale", "Simulation dynamique", "Rendu Arnold intégré", "Scripting MEL et Python", "Licence 1 an renouvelable", "Mises à jour incluses"],
-    metaTitle: "Autodesk Maya - 1 668 000 F CFA | Abidjan",
-    metaDescription: "Autodesk Maya à 1 668 000 F CFA à Abidjan. Animation 3D, modélisation, simulation. Licence officielle, standard de l'industrie.",
+    metaTitle: "Autodesk Maya 1 668 000 FCFA | Animation 3D Abidjan CI",
+    metaDescription: "Autodesk Maya à 1 668 000 FCFA. Animation 3D, modélisation, simulation. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Autodesk AutoCAD - Licence 1 an",
@@ -1497,8 +1477,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-red-600",
     category: "autodesk",
     features: ["Dessin 2D précis", "Modélisation 3D", "Jeux d'outils spécialisés", "AutoCAD Web et Mobile", "Collaboration cloud", "Licence 1 an", "Mises à jour incluses"],
-    metaTitle: "Autodesk AutoCAD 1 an - 899 000 F CFA | Abidjan",
-    metaDescription: "Autodesk AutoCAD licence 1 an à 899 000 F CFA à Abidjan. Dessin 2D et 3D professionnel. Licence officielle, activation immédiate.",
+    metaTitle: "AutoCAD 1 an 899 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Autodesk AutoCAD licence 1 an à 899 000 FCFA. Dessin 2D et 3D professionnel. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "Autodesk AutoCAD - Licence 3 ans",
@@ -1511,8 +1491,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-red-700",
     category: "autodesk",
     features: ["Dessin 2D précis", "Modélisation 3D", "Jeux d'outils spécialisés", "AutoCAD Web et Mobile", "Collaboration cloud", "Licence 3 ans économique", "Mises à jour incluses"],
-    metaTitle: "Autodesk AutoCAD 3 ans - 1 499 000 F CFA | Abidjan",
-    metaDescription: "Autodesk AutoCAD licence 3 ans à 1 499 000 F CFA à Abidjan. Économisez sur l'abonnement longue durée. Licence officielle.",
+    metaTitle: "AutoCAD 3 ans 1 499 000 FCFA | Licence Abidjan CI",
+    metaDescription: "Autodesk AutoCAD licence 3 ans à 1 499 000 FCFA. Économisez sur l'abonnement longue durée. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "CorelDRAW Graphics Suite 365",
@@ -1525,8 +1505,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-green-600",
     category: "multimedia",
     features: ["CorelDRAW illustration vectorielle", "Corel PHOTO-PAINT retouche", "Mise en page professionnelle", "Typographie avancée", "Collaboration en ligne", "Licence abonnement 1 an", "Mises à jour incluses"],
-    metaTitle: "CorelDRAW Graphics Suite 365 - 299 000 F CFA | Abidjan",
-    metaDescription: "CorelDRAW Graphics Suite 365 à 299 000 F CFA à Abidjan. Design graphique professionnel, illustration vectorielle, retouche photo. Licence officielle.",
+    metaTitle: "CorelDRAW Graphics Suite 365 299 000 FCFA | Abidjan CI",
+    metaDescription: "CorelDRAW Graphics Suite 365 à 299 000 FCFA. Design graphique, illustration vectorielle, retouche photo. Licence officielle, livraison Côte d'Ivoire.",
   },
   {
     name: "SketchUp Pro 2025",
@@ -1539,8 +1519,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-blue-600",
     category: "multimedia",
     features: ["Modélisation 3D intuitive", "LayOut documentation 2D", "3D Warehouse bibliothèque", "Rendu réaliste", "Extensions et plugins", "Licence abonnement 1 an", "SketchUp Web inclus"],
-    metaTitle: "SketchUp Pro 2025 - 299 000 F CFA | Abidjan",
-    metaDescription: "SketchUp Pro 2025 à 299 000 F CFA à Abidjan. Modélisation 3D pour architecture et design. Licence officielle, activation immédiate.",
+    metaTitle: "SketchUp Pro 2025 299 000 FCFA | Modélisation 3D Abidjan CI",
+    metaDescription: "SketchUp Pro 2025 à 299 000 FCFA. Modélisation 3D architecture et design. Licence officielle, livraison Abidjan & Côte d'Ivoire.",
   },
   {
     name: "FortiGate-50G-SFP – Service RMA",
@@ -1553,8 +1533,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-red-600",
     category: "fortinet",
     features: ["Remplacement matériel garanti", "Support technique Fortinet", "Couverture panne matérielle", "Renouvellement annuel", "FortiGate-50G compatible"],
-    metaTitle: "FortiGate-50G-SFP RMA - 59 000 F CFA | Abidjan",
-    metaDescription: "Service RMA FortiGate-50G-SFP à 59 000 F CFA à Abidjan. Remplacement matériel garanti, support Fortinet. Protection réseau entreprise.",
+    metaTitle: "FortiGate-50G RMA 59 000 FCFA | Sécurité réseau Abidjan CI",
+    metaDescription: "Service RMA FortiGate-50G-SFP à 59 000 FCFA. Remplacement matériel garanti, support Fortinet. Sécurité réseau entreprise Côte d'Ivoire.",
   },
   {
     name: "FortiGate-71F – FortiConverter Service",
@@ -1567,8 +1547,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-orange-600",
     category: "fortinet",
     features: ["Conversion configuration automatique", "Migration depuis pare-feu tiers", "Service ponctuel", "Support technique inclus", "FortiGate-71F compatible"],
-    metaTitle: "FortiGate-71F FortiConverter - 69 000 F CFA | Abidjan",
-    metaDescription: "FortiConverter FortiGate-71F à 69 000 F CFA à Abidjan. Migration simplifiée depuis un pare-feu tiers. Service ponctuel de conversion.",
+    metaTitle: "FortiGate-71F FortiConverter 69 000 FCFA | Abidjan CI",
+    metaDescription: "FortiConverter FortiGate-71F à 69 000 FCFA. Migration pare-feu tiers vers FortiGate. Sécurité réseau entreprise Côte d'Ivoire.",
   },
   {
     name: "FortiGate-71F – Upgrade Premium vers Elite",
@@ -1581,8 +1561,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-purple-600",
     category: "fortinet",
     features: ["Upgrade Premium → Elite", "Temps de réponse accéléré", "Support renforcé 24/7", "FortiCare Premium requis", "Renouvellement annuel"],
-    metaTitle: "FortiGate-71F Upgrade Elite - 69 000 F CFA | Abidjan",
-    metaDescription: "Upgrade FortiGate-71F Premium vers Elite à 69 000 F CFA à Abidjan. Support renforcé, temps de réponse accéléré. Fortinet officiel.",
+    metaTitle: "FortiGate-71F Upgrade Elite 69 000 FCFA | Abidjan CI",
+    metaDescription: "Upgrade FortiGate-71F Premium vers Elite à 69 000 FCFA. Support renforcé 24/7. Sécurité réseau entreprise Côte d'Ivoire.",
   },
   {
     name: "FortiGate-30G – FortiCare Premium",
@@ -1595,8 +1575,8 @@ const PRODUCTS: Product[] = [
     badgeColor: "bg-blue-700",
     category: "fortinet",
     features: ["Support technique 24/7", "Remplacement matériel RMA", "Mises à jour firmware", "Accès portail FortiCare", "FortiGate-30G compatible", "Renouvellement annuel"],
-    metaTitle: "FortiGate-30G FortiCare Premium - 109 000 F CFA | Abidjan",
-    metaDescription: "FortiCare Premium FortiGate-30G à 109 000 F CFA à Abidjan. Support 24/7, remplacement matériel, mises à jour. Fortinet officiel.",
+    metaTitle: "FortiGate-30G FortiCare Premium 109 000 FCFA | Abidjan CI",
+    metaDescription: "FortiCare Premium FortiGate-30G à 109 000 FCFA. Support 24/7, remplacement matériel. Sécurité réseau entreprise Côte d'Ivoire.",
   },
 ];
 
