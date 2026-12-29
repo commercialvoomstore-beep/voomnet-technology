@@ -1245,9 +1245,9 @@ function ProductCard({ product }: { product: (typeof PRODUCTS)[number] }) {
 
 
 export const metadata: Metadata = {
-  title: "Vente de Logiciels à Abidjan | Windows, Office, AutoCAD, Fortinet",
-  description: "Vente de logiciels et licences à Abidjan : Windows 10 dès 29 000 F, Office 2024, Microsoft 365, Windows Server, AutoCAD, Lotus Pecas. Activation immédiate, livraison Côte d'Ivoire.",
-  openGraph: { title: "Vente de Logiciels à Abidjan | Licences Microsoft, Autodesk, Fortinet", description: "Vente de logiciels et licences à Abidjan : Windows, Office, Microsoft 365, Windows Server, AutoCAD, Fortinet. Prix compétitifs, activation immédiate.", type: "website", url: "https://voomnettechnology.ci/boutique-informatique" },
+  title: "Logiciel & Licence Abidjan | Windows, Office, Microsoft 365 - Prix F CFA",
+  description: "Acheter logiciel et licence à Abidjan : Windows 10 Pro dès 29 000 F, Office 2024, Microsoft 365, Windows Server, AutoCAD, Lotus Pecas. Clés officielles, activation immédiate, livraison Côte d'Ivoire.",
+  openGraph: { title: "Logiciel & Licence Abidjan | Windows, Office, Microsoft 365", description: "Acheter logiciel et licence à Abidjan : Windows 10 Pro, Office 2024, Microsoft 365, Windows Server, AutoCAD. Prix en F CFA, activation immédiate.", type: "website", url: "https://voomnettechnology.ci/boutique-informatique" },
   alternates: { canonical: "https://voomnettechnology.ci/boutique-informatique" },
 };
 
