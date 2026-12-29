@@ -569,7 +569,7 @@ const PRODUCTS = [
   {
     name: "Windows Server Standard 2019",
     slug: "windows-server-standard-2019",
-    image: "/images/windows-server-2019.svg",
+    image: "/images/windows-server-2019-standard.webp",
     price: "199 000",
     period: "",
     description:
@@ -582,7 +582,7 @@ const PRODUCTS = [
   {
     name: "Windows Server Standard 2022",
     slug: "windows-server-standard-2022",
-    image: "/images/windows-server-2022.svg",
+    image: "/images/windows-server-2022-standard.webp",
     price: "199 000",
     period: "",
     description:
@@ -595,7 +595,7 @@ const PRODUCTS = [
   {
     name: "Windows Server 2022 RDS 50 User CALs",
     slug: "windows-server-2022-rds-50-user",
-    image: "/images/windows-server-2022-rds.svg",
+    image: "/images/windows-server-2022-rds-user.webp",
     price: "399 000",
     period: "",
     description:
@@ -608,7 +608,7 @@ const PRODUCTS = [
   {
     name: "Windows Server 2022 RDS 50 Device CALs",
     slug: "windows-server-2022-rds-50-device",
-    image: "/images/windows-server-2022-rds.svg",
+    image: "/images/windows-server-2022-rds-device.webp",
     price: "399 000",
     period: "",
     description:
@@ -621,7 +621,7 @@ const PRODUCTS = [
   {
     name: "Windows Server 2022 DataCenter 24 Cores",
     slug: "windows-server-2022-datacenter",
-    image: "/images/windows-server-2022-datacenter.svg",
+    image: "/images/windows-server-2022-datacenter.webp",
     price: "1 699 000",
     period: "",
     description:
@@ -699,7 +699,7 @@ const PRODUCTS = [
   {
     name: "Windows Server 2022 Essentials",
     slug: "windows-server-2022-essentials",
-    image: "/images/windows-server-2022.svg",
+    image: "/images/windows-server-2022-essentials.webp",
     price: "429 000",
     period: "",
     description: "Licence Windows Server 2022 Essentials pour PME. Jusqu'à 25 utilisateurs et 50 appareils. Idéal pour les petites entreprises sans infrastructure complexe.",
@@ -711,7 +711,7 @@ const PRODUCTS = [
   {
     name: "Windows Server 2022 Datacenter Core AddOn",
     slug: "windows-server-2022-datacenter-addon",
-    image: "/images/windows-server-2022-datacenter.svg",
+    image: "/images/windows-server-2022-datacenter-addon.webp",
     price: "779 000",
     period: "",
     description: "Extension de licence Windows Server 2022 Datacenter Core AddOn. Ajoutez des cœurs supplémentaires à votre licence Datacenter existante.",
@@ -723,7 +723,7 @@ const PRODUCTS = [
   {
     name: "Windows Server 2025 Datacenter 2 Core",
     slug: "windows-server-2025-datacenter",
-    image: "/images/windows-server-2025.svg",
+    image: "/images/windows-server-2025-datacenter.webp",
     price: "799 000",
     period: "",
     description: "Licence Windows Server 2025 Datacenter pour 2 cœurs physiques. Dernière version : virtualisation illimitée, Azure Arc, Hotpatch, cloud hybride.",
@@ -735,7 +735,7 @@ const PRODUCTS = [
   {
     name: "Windows Server 2019 User CAL",
     slug: "windows-server-2019-user-cal",
-    image: "/images/windows-server-2019.svg",
+    image: "/images/windows-server-2019-user-cal.webp",
     price: "29 000",
     period: "",
     description: "Licence d'accès client utilisateur (User CAL) pour Windows Server 2019. Permet à un utilisateur d'accéder aux services serveur depuis n'importe quel appareil.",
@@ -747,7 +747,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Core CAL Suite Device 2019",
     slug: "core-cal-suite-device-2019",
-    image: "/images/windows-server-2019.svg",
+    image: "/images/core-cal-suite-device-2019.webp",
     price: "79 000",
     period: "",
     description: "Microsoft Core CAL Suite Device 2019 pour 1 appareil. Accès unifié : Windows Server, Exchange, SharePoint, Skype for Business.",
@@ -759,7 +759,7 @@ const PRODUCTS = [
   {
     name: "Microsoft Enterprise Core CAL Suite Device 2019",
     slug: "enterprise-cal-suite-device-2019",
-    image: "/images/enterprise-cal-suite-2019.webp",
+    image: "/images/enterprise-cal-suite-device-2019.webp",
     price: "159 000",
     period: "",
     description: "Microsoft Enterprise Core CAL Suite Device 2019 pour 1 appareil. Accès complet : Windows Server, Exchange, SharePoint, Skype for Business, System Center.",
