@@ -581,7 +581,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Project Professionnel 2019",
     slug: "project-2019-pro",
-    image: "/images/microsoft-project-2019.svg",
+    image: "/images/microsoft-project-2019.webp",
     price: "69 000",
     period: "",
     description:
@@ -605,7 +605,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Project Professionnel 2024 (Licence compte)",
     slug: "project-2024-pro",
-    image: "/images/microsoft-project-2024.png",
+    image: "/images/microsoft-project-2024.webp",
     price: "399 000",
     period: "",
     description:
@@ -630,7 +630,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Visio 2016 Professionnel",
     slug: "visio-2016-pro",
-    image: "/images/microsoft-visio-2016.svg",
+    image: "/images/microsoft-visio-2016.webp",
     price: "69 000",
     period: "",
     description:
@@ -654,7 +654,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Microsoft Visio 2019 Professional",
     slug: "visio-2019-pro",
-    image: "/images/microsoft-visio-2019.svg",
+    image: "/images/microsoft-visio-2019.webp",
     price: "99 000",
     period: "",
     description:
